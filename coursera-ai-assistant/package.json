@@ -1,0 +1,19 @@
+{
+  "name": "coursera-ai-assistant",
+  "version": "1.0.0",
+  "description": "Coursera AI Study Assistant for guided learning and AI explanation support",
+  "main": "src/index.js",
+  "type": "module",
+  "scripts": {
+    "start": "node src/index.js",
+    "dev": "node src/index.js"
+  },
+  "engines": {
+    "node": ">=18"
+  },
+  "dependencies": {
+    "axios": "^1.7.7",
+    "dotenv": "^16.4.5",
+    "playwright": "^1.48.2"
+  }
+}

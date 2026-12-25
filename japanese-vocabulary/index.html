@@ -1,0 +1,77 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Ứng dụng học từ vựng tiếng Nhật với flashcard, quiz và nhập dữ liệu.">
+  <title>日本語 Vocabulary</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Plus+Jakarta+Sans:wght@500;600;700;800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css">
+  <style>
+    .answers { display: grid; grid-template-columns: 1fr; gap: 12px; max-width: 620px; margin: 30px auto 0; }
+    .answer-row { display: grid; grid-template-columns: 32px minmax(0, 1fr); gap: 10px; align-items: center; }
+    .answer-letter { color: var(--muted); font-weight: 800; text-align: right; }
+    .answer-button { display: block; width: 100%; text-align: left; background: #fff; border: 2px solid var(--line); border-radius: 10px; box-shadow: 0 3px 8px rgba(27, 54, 51, .04); padding: 15px 18px; transition: .2s; }
+    .answer-button:hover { background: var(--coral-soft); border-color: var(--coral); transform: translateY(-1px); }
+    .answer-button.correct { background: var(--mint); border-color: #80c8b2; }
+    .answer-button.incorrect { background: var(--coral-soft); border-color: var(--coral); color: #a44333; }
+    #flash-hiragana-front { font-size: 60px; }
+    .card-navigation { display: flex; flex-wrap: wrap; justify-content: flex-end; gap: 6px; }
+  </style>
+  <script src="https://cdn.sheetjs.com/xlsx-0.20.3/package/dist/xlsx.full.min.js"></script>
+  <script type="module" src="app.js"></script>
+</head>
+<body>
+  <div class="app-shell">
+    <aside class="sidebar">
+      <a class="brand" href="#learn" data-view="learn" aria-label="Trang học từ vựng">
+        <span class="brand-mark">日</span>
+        <span><strong>日本語</strong><small>Vocabulary Lab</small></span>
+      </a>
+      <nav class="nav-list" aria-label="Điều hướng chính">
+        <button class="nav-item active" data-view="learn"><span>◉</span> Học từ</button>
+        <button class="nav-item" data-view="quiz"><span>✦</span> Trắc nghiệm</button>
+        <button class="nav-item" data-view="wrong"><span>↺</span> Từ sai <b id="wrong-count">0</b></button>
+        <button class="nav-item" data-view="stats"><span>▥</span> Thống kê</button>
+        <button class="nav-item" data-view="import"><span>＋</span> Nhập từ vựng</button>
+      </nav>
+      <div class="sidebar-footer">
+        <div class="streak"><span>✦</span><div><strong id="streak-value">0 ngày</strong><small>Chuỗi học tập</small></div></div>
+        <button class="text-button" id="clear-data">Xóa toàn bộ dữ liệu</button>
+      </div>
+    </aside>
+
+    <main class="main-content">
+      <header class="topbar">
+        <div><p class="eyebrow">KHU VỰC HỌC TẬP</p><h1 id="page-title">Học từ vựng</h1></div>
+        <div class="top-actions"><span class="date-label" id="today-label"></span><button class="icon-button" id="theme-toggle" title="Đổi giao diện">☼</button></div>
+      </header>
+
+      <section class="view active" id="view-learn">
+        <div class="welcome-row"><div><h2>Tiếp tục hành trình của bạn.</h2><p>Ôn một ít mỗi ngày, nhớ lâu hơn.</p></div><div class="total-chip"><strong id="learn-total">0</strong><span>từ đang học</span></div></div>
+        <div class="study-layout">
+          <div class="flashcard-panel">
+            <div class="section-heading"><div><span class="section-kicker">FLASHCARD</span><h3>Ôn tập theo thứ tự</h3></div><div class="card-navigation"><button class="ghost-button" id="previous-card">← Từ trước</button><button class="ghost-button" id="next-card">Từ tiếp theo →</button></div></div>
+            <div class="flashcard-wrap" id="flashcard-wrap"><article class="flashcard" id="flashcard" tabindex="0"><div class="card-face card-front"><span class="card-label">KANJI</span><strong id="flash-kanji">学校</strong><span id="flash-hiragana-front">がっこう</span><small>Chạm để lật thẻ</small></div><div class="card-face card-back"><span class="card-label">NGHĨA TIẾNG VIỆT</span><strong id="flash-hiragana">がっこう</strong><span id="flash-meaning">trường học</span><small id="flash-category">N5</small></div></article></div>
+            <div class="flash-actions"><button class="review-button miss" id="flash-miss">Không nhớ</button><button class="review-button know" id="flash-know">Nhớ rồi</button></div>
+          </div>
+          <div class="vocab-panel"><div class="section-heading"><div><span class="section-kicker">THƯ VIỆN TỪ</span><h3>Danh sách của bạn</h3></div><button class="small-button" data-view="import">＋ Thêm từ</button></div><div class="filters"><label class="search-box"><span>⌕</span><input id="vocab-search" placeholder="Tìm kanji, kana hoặc nghĩa..." type="search"></label><select id="category-filter"><option value="">Tất cả cấp độ</option></select></div><div class="vocab-list" id="vocab-list"></div></div>
+        </div>
+      </section>
+
+      <section class="view" id="view-quiz">
+        <div class="quiz-setup" id="quiz-setup"><div class="section-kicker">LUYỆN TẬP CÓ MỤC TIÊU</div><h2>Kiểm tra trí nhớ</h2><p>Chọn cấu hình phù hợp với buổi học hôm nay.</p><div class="setup-grid"><label>Số câu<select id="quiz-count"><option value="5">5 câu</option><option value="10">10 câu</option><option value="20">20 câu</option><option value="30">30 câu</option><option value="50">50 câu</option><option value="all">Tất cả</option></select></label><label>Dạng câu hỏi<select id="quiz-type"><option value="random">Random tất cả</option><option value="meaning">Kanji → Nghĩa</option><option value="kanji">Nghĩa → Kanji</option><option value="reading">Kanji → Hiragana</option><option value="reading-meaning">Hiragana → Nghĩa</option></select></label><label class="toggle-label"><span>Ưu tiên từ hay sai<small>Tăng tần suất từ cần ôn</small></span><input type="checkbox" id="prioritize-wrong"><i></i></label></div><button class="primary-button wide" id="start-quiz">Bắt đầu quiz <span>→</span></button></div>
+        <div class="quiz-stage hidden" id="quiz-stage"><div class="quiz-meta"><span id="question-counter">Câu 1 / 5</span><span id="quiz-score">0 đúng</span></div><div class="progress-track"><div id="quiz-progress"></div></div><div class="question-card"><span class="section-kicker" id="question-type-label">CHỌN NGHĨA ĐÚNG</span><h2 id="question-prompt">学校</h2><p id="question-hint">Đáp án phù hợp là gì?</p><div class="answers" id="answers"></div><div class="feedback hidden" id="feedback"></div></div><div class="quiz-bottom"><button class="ghost-button" id="quit-quiz">← Cấu hình lại</button><button class="primary-button" id="next-question" disabled>Câu tiếp theo →</button></div></div>
+        <div class="quiz-result hidden" id="quiz-result"><div class="result-icon">✓</div><span class="section-kicker">BUỔI HỌC HOÀN TẤT</span><h2>Rất tốt, bạn đã hoàn thành!</h2><p id="result-message"></p><div class="result-stats"><div><strong id="result-total">0</strong><span>Tổng câu</span></div><div><strong id="result-correct">0</strong><span>Đúng</span></div><div><strong id="result-wrong">0</strong><span>Sai</span></div><div><strong id="result-percent">0%</strong><span>Điểm</span></div></div><div class="result-actions"><button class="ghost-button" id="retry-quiz">Làm lại</button><button class="primary-button" id="review-wrong">Ôn câu sai</button></div></div>
+      </section>
+
+      <section class="view" id="view-wrong"><div class="page-intro"><div><span class="section-kicker">CẦN ÔN LẠI</span><h2>Từ sai của bạn</h2><p>Những từ này sẽ quen mặt hơn sau vài lần gặp lại.</p></div><button class="primary-button" id="wrong-quiz">Ôn từ sai →</button></div><div class="wrong-list" id="wrong-list"></div></section>
+      <section class="view" id="view-stats"><div class="page-intro"><div><span class="section-kicker">TỔNG QUAN TIẾN ĐỘ</span><h2>Thống kê học tập</h2><p>Một góc nhìn nhỏ để thấy nỗ lực của bạn đang tích lũy.</p></div></div><div class="stat-grid"><div class="stat-card coral"><span>Tổng từ vựng</span><strong id="stat-words">0</strong><small>từ trong thư viện</small></div><div class="stat-card mint"><span>Quiz đã làm</span><strong id="stat-quizzes">0</strong><small>buổi học hoàn tất</small></div><div class="stat-card yellow"><span>Tổng câu hỏi</span><strong id="stat-questions">0</strong><small>lần trả lời</small></div><div class="stat-card dark"><span>Accuracy</span><strong id="stat-accuracy">0%</strong><small id="stat-accuracy-note">Cứ tiến từng bước</small></div></div><div class="stats-detail"><div><span class="section-kicker">TỶ LỆ TRẢ LỜI</span><h3>Đúng và cần ôn</h3><div class="bar-row"><span>Đúng</span><div><i id="correct-bar"></i></div><b id="correct-number">0</b></div><div class="bar-row"><span>Sai</span><div><i id="wrong-bar"></i></div><b id="wrong-number">0</b></div></div><div class="recent-history"><span class="section-kicker">GẦN ĐÂY</span><h3>Lịch sử quiz</h3><div id="history-list"></div></div></div></section>
+      <section class="view" id="view-import"><div class="page-intro"><div><span class="section-kicker">MỞ RỘNG THƯ VIỆN</span><h2>Nhập từ vựng</h2><p>Đưa dữ liệu của bạn vào và bắt đầu học ngay.</p></div><div class="export-actions"><button class="ghost-button" id="export-csv">↓ Xuất CSV</button><button class="ghost-button" id="export-json">↓ Xuất JSON</button></div></div><div class="import-grid"><div class="import-card"><div class="upload-icon">↑</div><h3>Chọn file từ vựng</h3><p>CSV, Excel, JSON hoặc TXT. Hệ thống sẽ tự nhận diện cột.</p><label class="upload-button">Chọn file từ vựng<input type="file" id="file-input" accept=".csv,.xlsx,.xls,.json,.txt"></label><a class="template-link" id="download-template" href="#">↓ Tải file mẫu CSV</a><div class="import-status" id="import-status"></div></div><div class="manual-card"><span class="section-kicker">NHẬP NHANH</span><h3>Thêm từng từ</h3><form id="manual-form"><div class="form-row"><label>Kanji<input name="kanji" placeholder="学校"></label><label>Hiragana *<input name="hiragana" placeholder="がっこう" required></label></div><label>Nghĩa tiếng Việt *<input name="meaning" placeholder="trường học" required></label><label>Category<input name="category" placeholder="N5"></label><button class="primary-button" type="submit">Thêm từ vào thư viện →</button></form></div></div><div class="preview-section hidden" id="preview-section"><div class="section-heading"><div><span class="section-kicker">XEM TRƯỚC</span><h3 id="preview-title">0 từ hợp lệ</h3></div><div><button class="ghost-button" id="replace-import">Thay thế danh sách</button><button class="primary-button" id="append-import">Thêm vào danh sách</button></div></div><div class="preview-table-wrap"><table><thead><tr><th>Kanji</th><th>Hiragana</th><th>Nghĩa</th><th>Category</th></tr></thead><tbody id="preview-body"></tbody></table></div></div></section>
+    </main>
+  </div>
+  <dialog id="edit-dialog"><form method="dialog" id="edit-form"><div class="dialog-header"><h3>Sửa từ vựng</h3><button value="cancel" class="close-button">×</button></div><input type="hidden" name="id"><label>Kanji<input name="kanji"></label><label>Hiragana *<input name="hiragana" required></label><label>Nghĩa *<input name="meaning" required></label><label>Category<input name="category"></label><button class="primary-button wide" value="save">Lưu thay đổi</button></form></dialog>
+</body>
+</html>

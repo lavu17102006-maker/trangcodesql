@@ -1,0 +1,8578 @@
+[
+  {
+    "page": 1,
+    "reason": "unrecognized_layout"
+  },
+  {
+    "page": 2,
+    "reason": "unrecognized_layout"
+  },
+  {
+    "page": 3,
+    "crop": [
+      618,
+      327,
+      1687,
+      905
+    ],
+    "reason": "intro_or_capture"
+  },
+  {
+    "page": 4,
+    "crop": [
+      618,
+      327,
+      1687,
+      905
+    ],
+    "reason": "intro_or_capture"
+  },
+  {
+    "page": 5,
+    "crop": [
+      618,
+      327,
+      1687,
+      905
+    ],
+    "reason": "intro_or_capture"
+  },
+  {
+    "page": 6,
+    "crop": [
+      618,
+      327,
+      1687,
+      905
+    ],
+    "reason": "intro_or_capture"
+  },
+  {
+    "page": 7,
+    "crop": [
+      618,
+      327,
+      1687,
+      905
+    ],
+    "reason": "intro_or_capture"
+  },
+  {
+    "page": 8,
+    "crop": [
+      618,
+      327,
+      1687,
+      905
+    ],
+    "option_candidates": [
+      "A",
+      "B"
+    ],
+    "answer_candidates": [
+      "B"
+    ],
+    "note_ocr": "B",
+    "note_text": "B",
+    "image_hash": "f37c06f000cb7795f65f3ff2f4ac0a1bf8dd5a83cf3470fb71843ad4c81e5885",
+    "text_hash": "7a791306d9fdecfca78cbe034c6d58054d08b8db7fee773c8274358f9e83c7d9",
+    "issues": []
+  },
+  {
+    "page": 9,
+    "crop": [
+      618,
+      327,
+      1687,
+      905
+    ],
+    "option_candidates": [
+      "A",
+      "B"
+    ],
+    "answer_candidates": [
+      "A"
+    ],
+    "note_ocr": "A",
+    "note_text": "A",
+    "image_hash": "840857f6d9de8c472b9b12fea0e217f92e11e2a9772d3995ae06780ddbf40b57",
+    "text_hash": "0b784376862f63f93819884ba14a6db6e280fecd4221532724efdab13dc88f21",
+    "issues": []
+  },
+  {
+    "page": 10,
+    "crop": [
+      618,
+      327,
+      1687,
+      905
+    ],
+    "option_candidates": [
+      "A",
+      "B"
+    ],
+    "answer_candidates": [
+      "A"
+    ],
+    "note_ocr": "A",
+    "note_text": "",
+    "image_hash": "5d0fef566bef39ebb002d221a6fc25b5dcad735b777a39eaa13d9e77fef178e0",
+    "text_hash": "0f8e4b0e319cc03107ce9d2b796248ac9cf9a641fe4a56b838e2f92c00bd3cd7",
+    "issues": []
+  },
+  {
+    "page": 11,
+    "crop": [
+      618,
+      327,
+      1687,
+      905
+    ],
+    "option_candidates": [
+      "A",
+      "B"
+    ],
+    "answer_candidates": [
+      "A"
+    ],
+    "note_ocr": "A",
+    "note_text": "",
+    "image_hash": "ab5b48a6ac77c2caf29d06e7c193bb6506188c07a8a3b826d3374db78509f91f",
+    "text_hash": "d330d1d4f7d0174c9597c13ab3e23b84fc5012d362b58a585678a80d822a290a",
+    "issues": []
+  },
+  {
+    "page": 12,
+    "crop": [
+      618,
+      327,
+      1687,
+      905
+    ],
+    "option_candidates": [
+      "A",
+      "B"
+    ],
+    "answer_candidates": [
+      "B"
+    ],
+    "note_ocr": "B",
+    "note_text": "",
+    "image_hash": "5eebee7475e87fc03d031cad395b12c6207cf5b90b605ec45f1b01c3a6c3d960",
+    "text_hash": "",
+    "issues": []
+  },
+  {
+    "page": 13,
+    "crop": [
+      618,
+      327,
+      1687,
+      905
+    ],
+    "option_candidates": [
+      "A",
+      "B"
+    ],
+    "answer_candidates": [
+      "B"
+    ],
+    "note_ocr": "B",
+    "note_text": "",
+    "image_hash": "3665cbd3b7042eaaab8669610996d718f56729535126b6da2e85f9940605a4c6",
+    "text_hash": "fe5bc64766fbeddc2a9f3bd2a0056d47a7f29d0f225194b0608ee55804763000",
+    "issues": []
+  },
+  {
+    "page": 14,
+    "crop": [
+      618,
+      327,
+      1687,
+      905
+    ],
+    "option_candidates": [
+      "A",
+      "B"
+    ],
+    "answer_candidates": [
+      "A"
+    ],
+    "note_ocr": "A",
+    "note_text": "",
+    "image_hash": "7d11c20b9d8ab647ef99a0c809746ef597d52ab2db863c82e3a3684a638a43df",
+    "text_hash": "ea3be331db9f325db440468413a0e418c1a6eb5db90925fb2e30af5642523c8c",
+    "issues": []
+  },
+  {
+    "page": 15,
+    "crop": [
+      618,
+      327,
+      1687,
+      905
+    ],
+    "option_candidates": [
+      "A",
+      "B"
+    ],
+    "answer_candidates": [
+      "A"
+    ],
+    "note_ocr": "A",
+    "note_text": "",
+    "image_hash": "5d6afec4da1dbf9bd96ea27708126828b4faceeb528a3b3893355663db0fdd88",
+    "text_hash": "9b28d5411ff96ba2f404d76f8ece0decce99d45adbfc99013ca7185ad822df28",
+    "issues": []
+  },
+  {
+    "page": 16,
+    "crop": [
+      618,
+      327,
+      1687,
+      905
+    ],
+    "option_candidates": [
+      "A",
+      "B"
+    ],
+    "answer_candidates": [
+      "A"
+    ],
+    "note_ocr": "A",
+    "note_text": "",
+    "image_hash": "06dbbcd4c752eee7ea4c0c7d45e6d2b40b2aef795dae4cd06b714d955f8476e9",
+    "text_hash": "ddee0a8a2fab98658474f8e0879839c153ce09a743e8c2cfcd3b47b2eb477406",
+    "issues": []
+  },
+  {
+    "page": 17,
+    "crop": [
+      618,
+      327,
+      1687,
+      905
+    ],
+    "reason": "blank_or_divider"
+  },
+  {
+    "page": 18,
+    "crop": [
+      618,
+      327,
+      1687,
+      905
+    ],
+    "option_candidates": [
+      "A",
+      "B",
+      "C",
+      "D",
+      "E"
+    ],
+    "answer_candidates": [
+      "A"
+    ],
+    "note_ocr": "A",
+    "note_text": "",
+    "image_hash": "e923dd91e4268a84dddac1454ce6e68859e9a451660f19f0d4f3cf24da520124",
+    "text_hash": "d5311fd265b356deca18564e96177c6de00744927ded3e6eb083eb7c6c81c2f1",
+    "issues": []
+  },
+  {
+    "page": 19,
+    "crop": [
+      618,
+      327,
+      1687,
+      905
+    ],
+    "reason": "not_question"
+  },
+  {
+    "page": 20,
+    "crop": [
+      618,
+      327,
+      1687,
+      905
+    ],
+    "option_candidates": [
+      "A",
+      "B",
+      "C",
+      "D"
+    ],
+    "answer_candidates": [
+      "B"
+    ],
+    "note_ocr": "B",
+    "note_text": "",
+    "image_hash": "198e2b63393bc251becc98cba8616dbde29b69ab7c64fc760d51c6cc02a943e5",
+    "text_hash": "f014d917970c3dfa961a297a86b62cc8c375687287fda5bee9a52735c2003e54",
+    "issues": []
+  },
+  {
+    "page": 21,
+    "crop": [
+      618,
+      327,
+      1687,
+      905
+    ],
+    "option_candidates": [
+      "A",
+      "B",
+      "C",
+      "D",
+      "E"
+    ],
+    "answer_candidates": [
+      "D"
+    ],
+    "note_ocr": "D",
+    "note_text": "",
+    "image_hash": "45fec17324dcb2f8c4e675fef1b55cc267c16089b04588caeb8f5e01b4564f75",
+    "text_hash": "fb40050c8309b823959b4b903f1be6ca442987427f08c30f88a0d6979e344e96",
+    "issues": []
+  },
+  {
+    "page": 22,
+    "crop": [
+      618,
+      327,
+      1687,
+      905
+    ],
+    "option_candidates": [
+      "A",
+      "B",
+      "C",
+      "D",
+      "E"
+    ],
+    "answer_candidates": [
+      "B"
+    ],
+    "note_ocr": "B",
+    "note_text": "",
+    "image_hash": "6cdef0a17d20c692d80ba2e9a15ad5bbc37948281755f4ec1401338c5c69088d",
+    "text_hash": "dc07b8aa53466a04614bb0cc4a87de3089fd8a0aa3ae9609d37ba388f9f3cc1e",
+    "issues": []
+  },
+  {
+    "page": 23,
+    "crop": [
+      618,
+      327,
+      1687,
+      905
+    ],
+    "option_candidates": [
+      "A",
+      "B",
+      "C",
+      "D",
+      "E"
+    ],
+    "answer_candidates": [
+      "A"
+    ],
+    "note_ocr": "A",
+    "note_text": "",
+    "image_hash": "69f44627fec0baa3a2bc71e321f7ec592f96a9090953aba73be94bcec7699b8b",
+    "text_hash": "544c5346d0b14aa674ad11ac4b0398873d223997934ad42cb2c948bcc336bbb9",
+    "issues": []
+  },
+  {
+    "page": 24,
+    "crop": [
+      618,
+      327,
+      1687,
+      905
+    ],
+    "option_candidates": [
+      "A",
+      "B",
+      "C",
+      "D"
+    ],
+    "answer_candidates": [
+      "D"
+    ],
+    "note_ocr": "D",
+    "note_text": "",
+    "image_hash": "32deeb7bb61583b0c2ef3e54d33915d4f396d5eda8e36554c02622dc60c58ebf",
+    "text_hash": "e63676682ab590f1f81b74262c4d94f64d45d83da33355525f1c8d38abac849a",
+    "issues": []
+  },
+  {
+    "page": 25,
+    "crop": [
+      618,
+      327,
+      1687,
+      905
+    ],
+    "option_candidates": [
+      "A",
+      "B",
+      "C",
+      "D"
+    ],
+    "answer_candidates": [
+      "C"
+    ],
+    "note_ocr": "C",
+    "note_text": "",
+    "image_hash": "d6e91cd25f639e134c2ce3ff6828fed2efc0a3e23b99ded58a29835c38097102",
+    "text_hash": "fdfc3d7b21746c267eeccca058afad335cfb10d4bab5367f8bda2405ba27d825",
+    "issues": []
+  },
+  {
+    "page": 26,
+    "crop": [
+      618,
+      327,
+      1687,
+      905
+    ],
+    "option_candidates": [
+      "A",
+      "B",
+      "C",
+      "D"
+    ],
+    "answer_candidates": [
+      "B"
+    ],
+    "note_ocr": "B",
+    "note_text": "",
+    "image_hash": "4fe7466676d1c81f1d48edfe7a5ec74b87ac0bb66fc9331196c6d1578ce1ad9c",
+    "text_hash": "987ae9624e46c0b92c7cb88e5ce281ce933957870c22086887f9f1b411464159",
+    "issues": []
+  },
+  {
+    "page": 27,
+    "crop": [
+      618,
+      327,
+      1687,
+      905
+    ],
+    "option_candidates": [
+      "A",
+      "B",
+      "C",
+      "D"
+    ],
+    "answer_candidates": [
+      "A"
+    ],
+    "note_ocr": "A",
+    "note_text": "",
+    "image_hash": "b854bf7da3b651f210efda8891d9ad696958fe405d676b2e9fc85e2cc5f4f489",
+    "text_hash": "dddedc0e0df5f1b5de8fbf000c0e5e3aa60ae7a90af696bfcf69123df24cf877",
+    "issues": []
+  },
+  {
+    "page": 28,
+    "crop": [
+      618,
+      327,
+      1687,
+      905
+    ],
+    "option_candidates": [
+      "A",
+      "B",
+      "C",
+      "D",
+      "E"
+    ],
+    "answer_candidates": [
+      "B"
+    ],
+    "note_ocr": "B",
+    "note_text": "",
+    "image_hash": "01b178aca846827600a43f75a5f757f67e15338ea3378e756768acd7010e7163",
+    "text_hash": "81bea5ef43cc9e5b8d48c8c818192bea5af8d266a29909f5d4a19167c8347c9f",
+    "issues": []
+  },
+  {
+    "page": 29,
+    "crop": [
+      618,
+      327,
+      1687,
+      905
+    ],
+    "option_candidates": [
+      "A",
+      "B",
+      "C",
+      "D"
+    ],
+    "answer_candidates": [
+      "A"
+    ],
+    "note_ocr": "A",
+    "note_text": "",
+    "image_hash": "74c6f4eea25deb3187f33ae8af51c79ddb4f065ba5e6738c70e03d18cccecf8a",
+    "text_hash": "a6568890312dfe2d29ac55b99c83abb89cb8235598b6675843516053669a4e2a",
+    "issues": []
+  },
+  {
+    "page": 30,
+    "crop": [
+      618,
+      327,
+      1687,
+      905
+    ],
+    "option_candidates": [
+      "A",
+      "B",
+      "C",
+      "D"
+    ],
+    "answer_candidates": [
+      "B"
+    ],
+    "note_ocr": "B",
+    "note_text": "B",
+    "image_hash": "ae080bb60c2da3e0e5f01af0ba423f862b4afa5226330a02feeb4af8db380465",
+    "text_hash": "19d2f347433c2ef80441e7c9c6413ca69bc28c8cca7da2824bd91d5dc6b2d412",
+    "issues": []
+  },
+  {
+    "page": 31,
+    "crop": [
+      618,
+      327,
+      1687,
+      905
+    ],
+    "option_candidates": [
+      "A",
+      "B",
+      "C",
+      "D"
+    ],
+    "answer_candidates": [
+      "A"
+    ],
+    "note_ocr": "A",
+    "note_text": "",
+    "image_hash": "a35baa0e61a6166a79be7bbc5e3b9b56ef741c769e05b05388d70033ecda8c30",
+    "text_hash": "d6cd46a11857cd5f3de0db033515596ff23c812c1587586ba90867cb1a0e1ca5",
+    "issues": []
+  },
+  {
+    "page": 32,
+    "crop": [
+      618,
+      327,
+      1687,
+      905
+    ],
+    "option_candidates": [
+      "A",
+      "B",
+      "C",
+      "D",
+      "E"
+    ],
+    "answer_candidates": [
+      "D"
+    ],
+    "note_ocr": "D",
+    "note_text": "",
+    "image_hash": "65fb18725f16f5f9c1f5b2825da3d0b944af60930af817579f698841c0c578cd",
+    "text_hash": "539fce3b69e627302ca6b55e26262345626775b4cbd9020515a7c5f98592bd18",
+    "issues": []
+  },
+  {
+    "page": 33,
+    "crop": [
+      618,
+      327,
+      1687,
+      905
+    ],
+    "option_candidates": [
+      "A",
+      "B",
+      "C",
+      "D"
+    ],
+    "answer_candidates": [
+      "C"
+    ],
+    "note_ocr": "C",
+    "note_text": "",
+    "image_hash": "824f96edce934feb03b5f897e2a31b48bc41dc5af37ed0a2a3b9d4f3fa4cebf5",
+    "text_hash": "66bd01c574f496ee753775edbba3d91135fdd6957a560b89029198d5e0caa8e4",
+    "issues": []
+  },
+  {
+    "page": 34,
+    "crop": [
+      618,
+      327,
+      1687,
+      905
+    ],
+    "option_candidates": [
+      "A",
+      "B",
+      "C",
+      "D"
+    ],
+    "answer_candidates": [
+      "A"
+    ],
+    "note_ocr": "A",
+    "note_text": "",
+    "image_hash": "65b739e26214eedcfce992589b7847a847eb234c9cf32300a2c878ae7d14e2e5",
+    "text_hash": "aca34c75e65557f61a03ff1332acd4b0916fffec3d75f2db50ad047309aed215",
+    "issues": []
+  },
+  {
+    "page": 35,
+    "crop": [
+      618,
+      327,
+      1687,
+      905
+    ],
+    "option_candidates": [
+      "A",
+      "B",
+      "C",
+      "D"
+    ],
+    "answer_candidates": [
+      "D"
+    ],
+    "note_ocr": "D",
+    "note_text": "D",
+    "image_hash": "e0efdd058fc2d8fb420eac33c2b0a37d97fff1d32f08cbb15c556b61ab81743a",
+    "text_hash": "d10e02c43e3b6896682dab308f7945b35af53a5b24b64c4711e8129e6f6fa17d",
+    "issues": []
+  },
+  {
+    "page": 36,
+    "crop": [
+      618,
+      327,
+      1687,
+      905
+    ],
+    "option_candidates": [
+      "A",
+      "B",
+      "C",
+      "D"
+    ],
+    "answer_candidates": [
+      "D"
+    ],
+    "note_ocr": "D",
+    "note_text": "",
+    "image_hash": "f65e81c9b6b0bea7a4e789cbc3c0ac1429ba523f80f53c91e3baac78f632be4d",
+    "text_hash": "b0fdd21f900f9f239832bc5b79e5533ded64b7de0c58d510b767266f14e9d22f",
+    "issues": []
+  },
+  {
+    "page": 37,
+    "crop": [
+      618,
+      327,
+      1687,
+      905
+    ],
+    "option_candidates": [
+      "A",
+      "B",
+      "C",
+      "D"
+    ],
+    "answer_candidates": [
+      "D"
+    ],
+    "note_ocr": "D",
+    "note_text": "",
+    "image_hash": "a5ddf8cc4cf3f57ec7affce3290f4fee225922c938f923313835794ea793efb1",
+    "text_hash": "5ef0300b1e2bc26f624d9c9695f2b113c4ae9128859b3a5465e2899a80671591",
+    "issues": []
+  },
+  {
+    "page": 38,
+    "crop": [
+      618,
+      327,
+      1687,
+      905
+    ],
+    "option_candidates": [
+      "A",
+      "B",
+      "C",
+      "D"
+    ],
+    "answer_candidates": [
+      "D"
+    ],
+    "note_ocr": "D",
+    "note_text": "",
+    "image_hash": "0254e1758306a186fb8c619a60a14fd98b7745a58fbb81bb3d883d1d4316f74d",
+    "text_hash": "692b9a1fbc4e273eb7e8eac28449cab3430ce3f6a86952bcae25fc9aab9d661a",
+    "issues": []
+  },
+  {
+    "page": 39,
+    "crop": [
+      618,
+      327,
+      1687,
+      905
+    ],
+    "option_candidates": [
+      "A",
+      "B",
+      "C",
+      "D"
+    ],
+    "answer_candidates": [
+      "C"
+    ],
+    "note_ocr": "C",
+    "note_text": "",
+    "image_hash": "8c218e6ffa2a3f72cdd723e3fe803e4f704c45e6c60f6adb71e12df88ba56413",
+    "text_hash": "0ffdb9e8ea75c88a0023ad814dabea1a90519c9374602f9c9d5ec25ee993d4a3",
+    "issues": []
+  },
+  {
+    "page": 40,
+    "crop": [
+      618,
+      327,
+      1687,
+      905
+    ],
+    "option_candidates": [
+      "A",
+      "B",
+      "C",
+      "D"
+    ],
+    "answer_candidates": [
+      "D"
+    ],
+    "note_ocr": "D",
+    "note_text": "",
+    "image_hash": "785c9e425946e026bb2669c4dd26ccf3b14b1e6efe8801330cd8bbe0ecdb8128",
+    "text_hash": "740161cfc2f56f4fcebfe5e7f4a8f94ae920500c8b30081d5f8be1e6511fe355",
+    "issues": []
+  },
+  {
+    "page": 41,
+    "crop": [
+      618,
+      327,
+      1687,
+      905
+    ],
+    "option_candidates": [
+      "A",
+      "B",
+      "C",
+      "D"
+    ],
+    "answer_candidates": [
+      "B"
+    ],
+    "note_ocr": "B",
+    "note_text": "",
+    "image_hash": "e977cb9e8093c2bbbee94b6fee57b42804e351df040d7f659f1782942fc428ea",
+    "text_hash": "7f0fcfbd4b0026106fe08eb9b467bfbaffc89faa06749329275bd89f36f1f76a",
+    "issues": []
+  },
+  {
+    "page": 42,
+    "crop": [
+      618,
+      327,
+      1687,
+      905
+    ],
+    "option_candidates": [
+      "A",
+      "B",
+      "C",
+      "D"
+    ],
+    "answer_candidates": [
+      "D"
+    ],
+    "note_ocr": "D",
+    "note_text": "",
+    "image_hash": "6c61e7646a2dec27b1d1984cf25a37bc5f1148dad50af375c6db21f7b7d421cd",
+    "text_hash": "68c1e01a9026fdefc755f1dbcca1a6d078df5ff2e70a1104967d82b235a1e186",
+    "issues": []
+  },
+  {
+    "page": 43,
+    "crop": [
+      618,
+      327,
+      1687,
+      905
+    ],
+    "option_candidates": [
+      "A",
+      "B",
+      "C",
+      "D"
+    ],
+    "answer_candidates": [
+      "D"
+    ],
+    "note_ocr": "D",
+    "note_text": "",
+    "image_hash": "93531bbc3712d5b64dda8191b50ebee2e8c523bb307091ed58105368ce35f6c9",
+    "text_hash": "e63676682ab590f1f81b74262c4d94f64d45d83da33355525f1c8d38abac849a",
+    "issues": []
+  },
+  {
+    "page": 44,
+    "crop": [
+      618,
+      327,
+      1687,
+      905
+    ],
+    "option_candidates": [
+      "A",
+      "B",
+      "C",
+      "D"
+    ],
+    "answer_candidates": [
+      "A"
+    ],
+    "note_ocr": "A ~ — > _",
+    "note_text": "A \nNoi dung nao sau day KHONG phai [a ky thuat kiém tht? tinh (static testing technique)?",
+    "image_hash": "275acbc5aeb4d2b162bd1479f86a62dbf4d052d920760e8df1eec90ce436fd33",
+    "text_hash": "41661a41233f61a4ed4600ee5a399531777ce13c25f369cb5b686d56393e8e1d",
+    "issues": []
+  },
+  {
+    "page": 45,
+    "crop": [
+      618,
+      327,
+      1687,
+      905
+    ],
+    "option_candidates": [
+      "A",
+      "B",
+      "C",
+      "D"
+    ],
+    "answer_candidates": [
+      "D"
+    ],
+    "note_ocr": "D",
+    "note_text": "",
+    "image_hash": "f2f52dad30e64ac65164f55f949b306482a67602e4b55b0cb964c5cd0b01c056",
+    "text_hash": "d97b37d51f4569a9af3f3223cfb0c050db470712586323e015189c91c772c425",
+    "issues": []
+  },
+  {
+    "page": 46,
+    "crop": [
+      618,
+      327,
+      1687,
+      905
+    ],
+    "option_candidates": [],
+    "answer_candidates": [
+      "E"
+    ],
+    "note_ocr": "E",
+    "note_text": "",
+    "image_hash": "a9db03174a2375bc9d076197a0504139d377fbc23ba2e72f5dc033b5e7b825a6",
+    "text_hash": "f69cefac4e1925548efa1037d9a506f9dfaf503bb35884265541be4daa97d652",
+    "issues": [
+      "missing_options",
+      "unconfirmed_answer"
+    ]
+  },
+  {
+    "page": 47,
+    "crop": [
+      618,
+      327,
+      1687,
+      905
+    ],
+    "option_candidates": [
+      "A",
+      "B",
+      "C",
+      "D"
+    ],
+    "answer_candidates": [
+      "D"
+    ],
+    "note_ocr": "D",
+    "note_text": "",
+    "image_hash": "88f266dd80cbf85b71dd47f160747333d7a39efbc8029f48de29b8a210c645d5",
+    "text_hash": "b3f45d9955ffd6464c14823a98c0d7e967494741afc5d2a53b34de691cac149e",
+    "issues": []
+  },
+  {
+    "page": 48,
+    "crop": [
+      618,
+      327,
+      1687,
+      905
+    ],
+    "option_candidates": [
+      "A",
+      "B",
+      "C",
+      "D"
+    ],
+    "answer_candidates": [],
+    "note_ocr": "Tat ca déu la dap an sai, néu tuan theo cau hdi cia ngan hang dé géc clla tiéu chuan ISTQB",
+    "note_text": "TAt ca déu la dap an sai, néu tun theo cau hdi cla ngan hang dé géc ciia tiéu chuan ISTQB",
+    "image_hash": "a9cef4ee30183dc9ab476b2c3baba5cd1bbf18de1d97137ab8700d0a8368556d",
+    "text_hash": "a2c4e517dd3e03ad0d31c9bbe122a296f189950aa20ac244fe786e7abee0ae38",
+    "issues": [
+      "unconfirmed_answer"
+    ]
+  },
+  {
+    "page": 49,
+    "crop": [
+      618,
+      327,
+      1687,
+      905
+    ],
+    "option_candidates": [
+      "A",
+      "B",
+      "C",
+      "D"
+    ],
+    "answer_candidates": [
+      "B"
+    ],
+    "note_ocr": "B",
+    "note_text": "",
+    "image_hash": "7fdd05745a72a11793c8af4f5e7c2c535171ad68a4cc02b44d5179b00c48b6f7",
+    "text_hash": "87a91ea03483bb8586df950ad4d5ba2573d1df2424aa6e4447e8af93671cc266",
+    "issues": []
+  },
+  {
+    "page": 50,
+    "crop": [
+      618,
+      327,
+      1687,
+      905
+    ],
+    "option_candidates": [
+      "A",
+      "B",
+      "C",
+      "D"
+    ],
+    "answer_candidates": [
+      "C"
+    ],
+    "note_ocr": "C",
+    "note_text": "",
+    "image_hash": "b3aa121ba067a9ca873f2f4af4a4021348dd12557a754aa8902022c087d350b3",
+    "text_hash": "bfdb82e3d26426cd4ae105157284e0d294f66c896ce1e33dd6aa4fbd15ef5bc8",
+    "issues": []
+  },
+  {
+    "page": 51,
+    "crop": [
+      618,
+      327,
+      1687,
+      905
+    ],
+    "option_candidates": [
+      "A",
+      "B",
+      "C",
+      "D"
+    ],
+    "answer_candidates": [
+      "B"
+    ],
+    "note_ocr": "B",
+    "note_text": "B",
+    "image_hash": "87f661bd1f8780798466adb62a06481346af934ce5b5e55bd606c79f30e34185",
+    "text_hash": "6c6c89b193ae9dd055be43849d1209e501603908568a8db2956fbe0be89a6093",
+    "issues": []
+  },
+  {
+    "page": 52,
+    "crop": [
+      618,
+      327,
+      1687,
+      905
+    ],
+    "reason": "blank_or_divider"
+  },
+  {
+    "page": 53,
+    "crop": [
+      618,
+      327,
+      1687,
+      905
+    ],
+    "option_candidates": [
+      "A",
+      "B",
+      "C",
+      "D"
+    ],
+    "answer_candidates": [
+      "B"
+    ],
+    "note_ocr": "B",
+    "note_text": "",
+    "image_hash": "29c3216954ff5d018da2269c0b65e9f8740b2870bc4907c21eca1e132cb7d16c",
+    "text_hash": "d5d27f66988785da6f29fcae1e7156fa4e2f8b371a9d0e6a85f493245a9b424b",
+    "issues": []
+  },
+  {
+    "page": 54,
+    "crop": [
+      618,
+      327,
+      1687,
+      905
+    ],
+    "option_candidates": [
+      "A",
+      "B",
+      "C",
+      "D"
+    ],
+    "answer_candidates": [
+      "C"
+    ],
+    "note_ocr": "C",
+    "note_text": "",
+    "image_hash": "04608dabb8b4c4b274742c47386abaa2b6b534c12d3853a6e34a06f67553d30d",
+    "text_hash": "fa6318d4409ebce9ec62faddb36ff942bd9cf52526090e73564613ffb049088b",
+    "issues": []
+  },
+  {
+    "page": 55,
+    "crop": [
+      618,
+      327,
+      1687,
+      905
+    ],
+    "option_candidates": [
+      "A",
+      "B",
+      "C",
+      "D"
+    ],
+    "answer_candidates": [
+      "C"
+    ],
+    "note_ocr": "C",
+    "note_text": "",
+    "image_hash": "d210cc1b3a7abfd8da6ab35951062ba5c7797a6cd90a6dab6a360dc7c895366f",
+    "text_hash": "de223ff9b81835581b1a2b7d58357d4118cd0b72e0b0f654a617c8eb9d593e14",
+    "issues": []
+  },
+  {
+    "page": 56,
+    "crop": [
+      618,
+      327,
+      1687,
+      905
+    ],
+    "option_candidates": [
+      "A",
+      "B",
+      "C",
+      "D"
+    ],
+    "answer_candidates": [
+      "B"
+    ],
+    "note_ocr": "B",
+    "note_text": "",
+    "image_hash": "e97d174805873e6996ab50a5bee7beede2f4b897746ca734760bc3ea81d01d8b",
+    "text_hash": "e1a3e28878e8020eeff380ac52f4a7a7b4fd4fd34d89c61fdf9137653950f812",
+    "issues": []
+  },
+  {
+    "page": 57,
+    "crop": [
+      618,
+      327,
+      1687,
+      905
+    ],
+    "option_candidates": [
+      "A",
+      "B",
+      "C",
+      "D"
+    ],
+    "answer_candidates": [
+      "D"
+    ],
+    "note_ocr": "D",
+    "note_text": "",
+    "image_hash": "798e78928bab1676f433d187bd98da3abc09c702ff7ab5c6a06e7e23c477e4aa",
+    "text_hash": "4b4ab052379126a49008b673e578d9aa2bc8246320300243fc944c05a624df50",
+    "issues": []
+  },
+  {
+    "page": 58,
+    "crop": [
+      618,
+      327,
+      1687,
+      905
+    ],
+    "option_candidates": [
+      "A",
+      "B",
+      "C",
+      "D"
+    ],
+    "answer_candidates": [
+      "C"
+    ],
+    "note_ocr": "C",
+    "note_text": "",
+    "image_hash": "b3e82fe11d358d75e355bd0caf3afc31ba453e6fef79c3fb4832fe130d266193",
+    "text_hash": "ee6dc323f3de48d40b6151cec2edd28adbb69bb81fc6de2ef3c4a9ade166aa77",
+    "issues": []
+  },
+  {
+    "page": 59,
+    "crop": [
+      618,
+      327,
+      1687,
+      905
+    ],
+    "option_candidates": [
+      "A",
+      "B",
+      "C",
+      "D"
+    ],
+    "answer_candidates": [
+      "D"
+    ],
+    "note_ocr": "D",
+    "note_text": "",
+    "image_hash": "1649bb2599072d0b9d397323f4b93cea2c9982ff7b0f73b967d7b5a1a9110b36",
+    "text_hash": "3cfa09f132e836cf99eaf69a20332a1147176928e64bd5bcad3503cc17545271",
+    "issues": []
+  },
+  {
+    "page": 60,
+    "crop": [
+      618,
+      327,
+      1687,
+      905
+    ],
+    "reason": "blank_or_divider"
+  },
+  {
+    "page": 61,
+    "crop": [
+      618,
+      327,
+      1687,
+      905
+    ],
+    "option_candidates": [
+      "A",
+      "B",
+      "C",
+      "D"
+    ],
+    "answer_candidates": [
+      "A"
+    ],
+    "note_ocr": "A",
+    "note_text": "A",
+    "image_hash": "1c92c83f4dfc60810c072fb68a16ea5fdb5c7c32112d294384da88fbc9e3fd97",
+    "text_hash": "a741d2ed6661c6753ed5188c1d28864ba7892187393f80b74e8755c97a1b1c36",
+    "issues": []
+  },
+  {
+    "page": 62,
+    "crop": [
+      618,
+      327,
+      1687,
+      905
+    ],
+    "option_candidates": [
+      "A",
+      "B",
+      "C",
+      "D"
+    ],
+    "answer_candidates": [
+      "B"
+    ],
+    "note_ocr": "B",
+    "note_text": "",
+    "image_hash": "7d2a40d7539ef80890a8b5a7804caa369404da59e0252939e7048936a693ed09",
+    "text_hash": "e8a15d7076c8f5cf69f552fd02047776cff8a0d8ec54abbc839ef87f7165d151",
+    "issues": []
+  },
+  {
+    "page": 63,
+    "crop": [
+      618,
+      327,
+      1687,
+      905
+    ],
+    "option_candidates": [],
+    "answer_candidates": [
+      "B"
+    ],
+    "note_ocr": "B",
+    "note_text": "",
+    "image_hash": "f2b80b5c5c69c8b6ffc8eca165b35bb7db6cec15253e9132f328f7439221f5aa",
+    "text_hash": "5b78620efa3411d5bbef02afef432fd0f1cf4913e1158322ea52d5414a8badcd",
+    "issues": [
+      "missing_options",
+      "unconfirmed_answer"
+    ]
+  },
+  {
+    "page": 64,
+    "crop": [
+      618,
+      327,
+      1687,
+      905
+    ],
+    "option_candidates": [
+      "A",
+      "B",
+      "C",
+      "D"
+    ],
+    "answer_candidates": [
+      "C"
+    ],
+    "note_ocr": "C",
+    "note_text": "",
+    "image_hash": "6f04c96cbe1bb5de087af0f8986feecc61a019dff669b27146caa4e140d14648",
+    "text_hash": "8707b5f05a16e9719a874d2f5aacb21fd70cd764204dc0b0d4bd89c4dc559b3a",
+    "issues": []
+  },
+  {
+    "page": 65,
+    "crop": [
+      618,
+      327,
+      1687,
+      905
+    ],
+    "option_candidates": [
+      "A",
+      "B",
+      "C",
+      "D"
+    ],
+    "answer_candidates": [
+      "C"
+    ],
+    "note_ocr": "C",
+    "note_text": "",
+    "image_hash": "c438173c17a0650d1b89aed22d636a243e9c1327f61931840ce7bd30471b73a3",
+    "text_hash": "a6d1f1f3aa79fb02bdf081d674cfe599c1ef1beeec6af0fa371b83472545b6d4",
+    "issues": []
+  },
+  {
+    "page": 66,
+    "crop": [
+      618,
+      327,
+      1687,
+      905
+    ],
+    "reason": "blank_or_divider"
+  },
+  {
+    "page": 67,
+    "crop": [
+      618,
+      327,
+      1687,
+      905
+    ],
+    "option_candidates": [
+      "A",
+      "B",
+      "C",
+      "D"
+    ],
+    "answer_candidates": [
+      "D"
+    ],
+    "note_ocr": "D",
+    "note_text": "",
+    "image_hash": "43383b24a2decde4c0549d061c941305925d64214d834605660aefd462c6a8cd",
+    "text_hash": "49a3196dc30ec703edf160b40fc34b63f4aee849db3ac89c309caec9f559de9e",
+    "issues": []
+  },
+  {
+    "page": 68,
+    "crop": [
+      618,
+      327,
+      1687,
+      905
+    ],
+    "option_candidates": [
+      "A",
+      "B",
+      "C",
+      "D"
+    ],
+    "answer_candidates": [
+      "B"
+    ],
+    "note_ocr": "B",
+    "note_text": "",
+    "image_hash": "106b2d7d69f0c69385e23e41162af856366e12f7c34886bf91ccaabb9dc3b3fb",
+    "text_hash": "a1a29b9559bfaf1fda436cd15ff792716c160c4047036c0c3d70145c80f35a44",
+    "issues": []
+  },
+  {
+    "page": 69,
+    "crop": [
+      618,
+      327,
+      1687,
+      905
+    ],
+    "reason": "blank_or_divider"
+  },
+  {
+    "page": 70,
+    "crop": [
+      618,
+      327,
+      1687,
+      905
+    ],
+    "option_candidates": [
+      "A",
+      "B",
+      "C",
+      "D"
+    ],
+    "answer_candidates": [
+      "A"
+    ],
+    "note_ocr": "A",
+    "note_text": "",
+    "image_hash": "4bc6e7a0337943f13fa6c556398c31698949ee9c4701590bd962b92ade9ac813",
+    "text_hash": "132e9afd65a13bd3d9f6b1fe86159310a1e78260699c9f626e2a4b8a06315f76",
+    "issues": []
+  },
+  {
+    "page": 71,
+    "crop": [
+      618,
+      327,
+      1687,
+      905
+    ],
+    "option_candidates": [
+      "A",
+      "B",
+      "C",
+      "D"
+    ],
+    "answer_candidates": [
+      "B"
+    ],
+    "note_ocr": "B",
+    "note_text": "",
+    "image_hash": "d29f7c26cc0fcd44a1e3f2c38df64ac25c3cfc49175db89b07430e0b682f9b6f",
+    "text_hash": "4c7e08671812eae4da16e12791bfbe9d34e65088b99e71bc46d6766074cf394f",
+    "issues": []
+  },
+  {
+    "page": 72,
+    "crop": [
+      618,
+      327,
+      1687,
+      905
+    ],
+    "option_candidates": [
+      "A",
+      "B",
+      "C",
+      "D"
+    ],
+    "answer_candidates": [
+      "B"
+    ],
+    "note_ocr": "B",
+    "note_text": "B",
+    "image_hash": "c9e9e1aa41b41bd4a155c459e24845001ba12fd6aaf388110646256bcae3df9c",
+    "text_hash": "8e67297b2769ee7d3796d7f779b7362818ce7735ce90e91a07b656a9334f5fc3",
+    "issues": []
+  },
+  {
+    "page": 73,
+    "crop": [
+      618,
+      327,
+      1687,
+      905
+    ],
+    "option_candidates": [
+      "A",
+      "B",
+      "C",
+      "D"
+    ],
+    "answer_candidates": [
+      "B"
+    ],
+    "note_ocr": "B",
+    "note_text": "",
+    "image_hash": "fa521b6d0400624369eec473629e406a09ac95871dec77d7fb12652938d39c65",
+    "text_hash": "2c870a8c7f4cdea8a321d687196fc7c8828905ff6385cfcd1a6dc3f0d0cce172",
+    "issues": []
+  },
+  {
+    "page": 74,
+    "crop": [
+      618,
+      327,
+      1687,
+      905
+    ],
+    "option_candidates": [
+      "A",
+      "B",
+      "C",
+      "D"
+    ],
+    "answer_candidates": [
+      "C"
+    ],
+    "note_ocr": "C",
+    "note_text": "Cc",
+    "image_hash": "d995b9656fbe7c8c38c18e3c4d3291c0df45bc9c4a676242b14cc3321e6c815b",
+    "text_hash": "059aa2ca1cd3b47b467068d104ab6666ea7c64588c2e8ea694a233462a46064a",
+    "issues": []
+  },
+  {
+    "page": 75,
+    "crop": [
+      618,
+      327,
+      1687,
+      905
+    ],
+    "option_candidates": [
+      "A",
+      "B",
+      "C",
+      "D"
+    ],
+    "answer_candidates": [
+      "B"
+    ],
+    "note_ocr": "B",
+    "note_text": "",
+    "image_hash": "c77c16a91eeb289aadbf95e79eb4bfacfa5db32ec16d9d3959d8bf5c470d1fc4",
+    "text_hash": "576d73829f34a0d67b2ca84b9e498ee05cc813834c9da2de4c1e9df3840d6b76",
+    "issues": []
+  },
+  {
+    "page": 76,
+    "crop": [
+      618,
+      327,
+      1687,
+      905
+    ],
+    "option_candidates": [
+      "A",
+      "B",
+      "C",
+      "D"
+    ],
+    "answer_candidates": [
+      "B"
+    ],
+    "note_ocr": "B",
+    "note_text": "",
+    "image_hash": "9d12daf6ec515e2787186ad7f3645e516be75d29edd3fc1d87ad016d302df788",
+    "text_hash": "83baf8929b42fe4f93fa133d4ea16d9f089abf3bef7dbdbc02902f88b79fbf50",
+    "issues": []
+  },
+  {
+    "page": 77,
+    "crop": [
+      618,
+      327,
+      1687,
+      905
+    ],
+    "option_candidates": [
+      "A",
+      "B",
+      "C",
+      "D"
+    ],
+    "answer_candidates": [
+      "D"
+    ],
+    "note_ocr": "D",
+    "note_text": "",
+    "image_hash": "e9b09a2cddf80c3dd05eed2a19da958659837a1f2ce5d4a61b48039ace68c2ae",
+    "text_hash": "c98eafb426d55c1a6c0ef059d30f9421babbaf5885054aa9a62c0464eb7d0b00",
+    "issues": []
+  },
+  {
+    "page": 78,
+    "crop": [
+      618,
+      327,
+      1687,
+      905
+    ],
+    "option_candidates": [
+      "A",
+      "B",
+      "C",
+      "D"
+    ],
+    "answer_candidates": [
+      "B"
+    ],
+    "note_ocr": "B",
+    "note_text": "",
+    "image_hash": "a354a6838b75e8f3db258029a87c010cc0bb41d0b4bc2dcc987180da6e5c9dce",
+    "text_hash": "e46edb880efc4ed9f9e2194a9a3dc8f33b02e3d5248caedfd119619acfc464cd",
+    "issues": []
+  },
+  {
+    "page": 79,
+    "crop": [
+      618,
+      327,
+      1687,
+      905
+    ],
+    "option_candidates": [
+      "A",
+      "B",
+      "C",
+      "D"
+    ],
+    "answer_candidates": [
+      "C"
+    ],
+    "note_ocr": "C",
+    "note_text": "",
+    "image_hash": "f74b5f07c34b8553c3f7c8d71f89a925811c88f799de4f493942ed0b950b7413",
+    "text_hash": "aa10e49d3f61797a3c51705c4a0b5ff5e605cc2b7068bcf460f4eb0b965396ee",
+    "issues": []
+  },
+  {
+    "page": 80,
+    "crop": [
+      618,
+      327,
+      1687,
+      905
+    ],
+    "option_candidates": [
+      "A",
+      "B",
+      "C",
+      "D"
+    ],
+    "answer_candidates": [
+      "B"
+    ],
+    "note_ocr": "B",
+    "note_text": "",
+    "image_hash": "50c85da56fc3a538c5ec98ea3d36ff27626d73a4c342f2ab7f10e73d82aaf919",
+    "text_hash": "9e1ed7651d6796c749fd85b02e47f153d854eb108fca461999350e4807154dc2",
+    "issues": []
+  },
+  {
+    "page": 81,
+    "crop": [
+      618,
+      327,
+      1687,
+      905
+    ],
+    "option_candidates": [
+      "A",
+      "B",
+      "C",
+      "D"
+    ],
+    "answer_candidates": [
+      "D"
+    ],
+    "note_ocr": "D",
+    "note_text": "",
+    "image_hash": "2490e9b29e7fe545a2ba77513d1df7621352856e0f92bcdb9848c9697006c9b8",
+    "text_hash": "415bbce283c1ae88ec1b2b291592d1b602da274b14a339ea809c957e31746f1f",
+    "issues": []
+  },
+  {
+    "page": 82,
+    "crop": [
+      618,
+      327,
+      1687,
+      905
+    ],
+    "option_candidates": [
+      "A",
+      "B",
+      "C",
+      "D"
+    ],
+    "answer_candidates": [
+      "D"
+    ],
+    "note_ocr": "D",
+    "note_text": "",
+    "image_hash": "fe0a54e15ba6426f16e139931a4f2b31393b8528bed77482a05b75674d28b183",
+    "text_hash": "93a216123be301b169bfbd16d2e0ccf695aefebfbf36ee1bd3b93bef565f020a",
+    "issues": []
+  },
+  {
+    "page": 83,
+    "crop": [
+      618,
+      327,
+      1687,
+      905
+    ],
+    "option_candidates": [
+      "A",
+      "B",
+      "C",
+      "D"
+    ],
+    "answer_candidates": [
+      "A"
+    ],
+    "note_ocr": "A",
+    "note_text": "",
+    "image_hash": "de178899566569db0c89199e2502c4f7b09bac10cb2336246fcdafc81ba427e9",
+    "text_hash": "c1a634ca74fb4c19763bb407c746d860f954670465d1b9182051909fb3730743",
+    "issues": []
+  },
+  {
+    "page": 84,
+    "crop": [
+      618,
+      327,
+      1687,
+      905
+    ],
+    "option_candidates": [
+      "A",
+      "B",
+      "C",
+      "D"
+    ],
+    "answer_candidates": [
+      "C"
+    ],
+    "note_ocr": "C",
+    "note_text": "",
+    "image_hash": "9baca66a55d4a83ffdf3d3956e2fcf37b3450127fa5bf0b289b4e8caecfd1866",
+    "text_hash": "3f3700240b0de519661c2b203b699b98b247d9c61303be1024c770012fa780a1",
+    "issues": []
+  },
+  {
+    "page": 85,
+    "crop": [
+      618,
+      327,
+      1687,
+      905
+    ],
+    "option_candidates": [
+      "A",
+      "B",
+      "C",
+      "D"
+    ],
+    "answer_candidates": [
+      "B"
+    ],
+    "note_ocr": "B",
+    "note_text": "B",
+    "image_hash": "a7acd725c88bbe30227c00d2ad45bdaf76723cc9751f52f18e8bb71e27cb19c3",
+    "text_hash": "70195f0616c77c397d9913226b5568ecf5a59d692110176d714a081c29a1e8c2",
+    "issues": []
+  },
+  {
+    "page": 86,
+    "crop": [
+      618,
+      327,
+      1687,
+      905
+    ],
+    "option_candidates": [
+      "A",
+      "B",
+      "C",
+      "D"
+    ],
+    "answer_candidates": [
+      "C"
+    ],
+    "note_ocr": "C",
+    "note_text": "",
+    "image_hash": "b7c38af3ba4f04545967fb3fcc19de61a06e3ffde56793c5341fbfd2698e1d52",
+    "text_hash": "9b4cc641631bb570a073ae1c89a5b02f29a9ddf23fd249fe150da47661640d85",
+    "issues": []
+  },
+  {
+    "page": 87,
+    "crop": [
+      618,
+      327,
+      1687,
+      905
+    ],
+    "option_candidates": [
+      "A",
+      "B",
+      "C",
+      "D"
+    ],
+    "answer_candidates": [
+      "A"
+    ],
+    "note_ocr": "A",
+    "note_text": "A",
+    "image_hash": "73c5e7bcaf13e65502bb43ecf433c361ff242eb0c77a35ab9d8b2fabab6a6563",
+    "text_hash": "ce7cd8ab6705962cdddfbf351d324ea0942251dcb856034b13385a4ee7a674e8",
+    "issues": []
+  },
+  {
+    "page": 88,
+    "crop": [
+      618,
+      327,
+      1687,
+      905
+    ],
+    "option_candidates": [
+      "A",
+      "B",
+      "C",
+      "D"
+    ],
+    "answer_candidates": [
+      "A"
+    ],
+    "note_ocr": "A",
+    "note_text": "",
+    "image_hash": "ed3e223ec84359494df19f4d2868d95b46eeec493d29b0ea64083315f4dbff23",
+    "text_hash": "99fac6052fc3988e92c4a8c38d45de9591868fa4df3af8e6f49650dd87adaf30",
+    "issues": []
+  },
+  {
+    "page": 89,
+    "crop": [
+      618,
+      327,
+      1687,
+      905
+    ],
+    "option_candidates": [
+      "A",
+      "B",
+      "C",
+      "D",
+      "E",
+      "F"
+    ],
+    "answer_candidates": [
+      "D"
+    ],
+    "note_ocr": "D",
+    "note_text": "",
+    "image_hash": "25476cc6bca8177eb1f6593ebf028f4dfed6a2251f1fed4c22eca12c8daa5909",
+    "text_hash": "2ea9434b7dd814aac8af91dd31f9fab5afea0ac719ec31d14bb0b8745054b4e2",
+    "issues": []
+  },
+  {
+    "page": 90,
+    "crop": [
+      618,
+      327,
+      1687,
+      905
+    ],
+    "option_candidates": [
+      "A",
+      "B",
+      "C",
+      "D"
+    ],
+    "answer_candidates": [
+      "D"
+    ],
+    "note_ocr": "D",
+    "note_text": "",
+    "image_hash": "3704ff415e4347518b9727d0f542dff493c5d466f218f719f300e6b8b4034f01",
+    "text_hash": "c5a64adc2947d04bb1e5e0a26e8c31e8f51c3890e0a520fd112a4e4f47d8bf84",
+    "issues": []
+  },
+  {
+    "page": 91,
+    "crop": [
+      618,
+      327,
+      1687,
+      905
+    ],
+    "option_candidates": [
+      "A",
+      "B",
+      "C",
+      "D"
+    ],
+    "answer_candidates": [
+      "A",
+      "D"
+    ],
+    "note_ocr": "AD",
+    "note_text": "",
+    "image_hash": "788f61a5319cdb7a6b337f627822e77c9c00c01e0d9e55311c47eb0d40f28b42",
+    "text_hash": "5d31d844ecd4826e7045e7eea6944215243ee28d9761144f3cea69ecf2c17534",
+    "issues": []
+  },
+  {
+    "page": 92,
+    "crop": [
+      618,
+      327,
+      1687,
+      905
+    ],
+    "option_candidates": [
+      "A",
+      "B",
+      "C",
+      "D"
+    ],
+    "answer_candidates": [
+      "A"
+    ],
+    "note_ocr": "A",
+    "note_text": "",
+    "image_hash": "92ddd60144c7d7eb0014e34a2c361ccb4076abda0465d55a28f9a897b6fa637d",
+    "text_hash": "a77fb200c4e48ecb2cf7d193d35b1ef7ae4b1c88e5c148e391e75d9ab8af5246",
+    "issues": []
+  },
+  {
+    "page": 93,
+    "crop": [
+      618,
+      327,
+      1687,
+      905
+    ],
+    "option_candidates": [
+      "A",
+      "B",
+      "C",
+      "D"
+    ],
+    "answer_candidates": [
+      "D"
+    ],
+    "note_ocr": "D",
+    "note_text": "",
+    "image_hash": "e496305a6e8a44c06add3a12db9d0be9e0227015d0fd27863a74b2899cbc7611",
+    "text_hash": "936fe4a2bc0b259ed5c11dc86b6db0e5fecb2d153fadf70ec078f0e4c2340290",
+    "issues": []
+  },
+  {
+    "page": 94,
+    "crop": [
+      618,
+      327,
+      1687,
+      905
+    ],
+    "option_candidates": [
+      "A",
+      "B",
+      "C",
+      "D"
+    ],
+    "answer_candidates": [
+      "A"
+    ],
+    "note_ocr": "A",
+    "note_text": "",
+    "image_hash": "2a15cd681b2c2638d59ddbbc9ac2a78f0373e096dcd8b93d0e9ffadb1a7b7046",
+    "text_hash": "1fb54e2f32fa4f5a31633c351e80f91006405a969ace97159025f6f128558215",
+    "issues": []
+  },
+  {
+    "page": 95,
+    "crop": [
+      618,
+      327,
+      1689,
+      905
+    ],
+    "option_candidates": [
+      "A",
+      "B",
+      "C",
+      "D"
+    ],
+    "answer_candidates": [
+      "A"
+    ],
+    "note_ocr": "A",
+    "note_text": "",
+    "image_hash": "5349c41571214476a285cf06656a1a64981ddbcd534bdc74af43031580e20d69",
+    "text_hash": "b57e82ab347414038a38e438c3815df03f58246352b37b6285bb29ed5d6ccc5b",
+    "issues": []
+  },
+  {
+    "page": 96,
+    "crop": [
+      618,
+      327,
+      1687,
+      905
+    ],
+    "option_candidates": [
+      "A",
+      "B",
+      "C",
+      "D"
+    ],
+    "answer_candidates": [
+      "A"
+    ],
+    "note_ocr": "A",
+    "note_text": "A",
+    "image_hash": "73f949204af24c1da5c6eb718825adcb21421028c656c61b49354e6014e9967c",
+    "text_hash": "0641635f8f59c0e06830b1d53cbf95b29d59c8451ba042dadbe0a1262bbb704b",
+    "issues": []
+  },
+  {
+    "page": 97,
+    "crop": [
+      618,
+      327,
+      1687,
+      905
+    ],
+    "option_candidates": [
+      "A",
+      "B",
+      "C",
+      "D"
+    ],
+    "answer_candidates": [
+      "C"
+    ],
+    "note_ocr": "C",
+    "note_text": "Cc",
+    "image_hash": "28ee7eca2b8194e3b7e746e29f8e113dfaaf60508841f043f83633281d91efe3",
+    "text_hash": "6e9d3b167ef8e4af8b8aede4f0d73dfd6086728b9f0850b424a0f2d97417a3ba",
+    "issues": []
+  },
+  {
+    "page": 98,
+    "crop": [
+      618,
+      327,
+      1687,
+      905
+    ],
+    "option_candidates": [
+      "A",
+      "B",
+      "C",
+      "D"
+    ],
+    "answer_candidates": [
+      "A"
+    ],
+    "note_ocr": "A",
+    "note_text": "",
+    "image_hash": "9cf46ba4d4a0f74b0664c96fdcc81ee1adfdb15d4116cb839d08773a4f0327f7",
+    "text_hash": "b7e0012f3a93eea01615ee5ff994dbba3d131adb2a63218a23ae7f3faa6973fc",
+    "issues": []
+  },
+  {
+    "page": 99,
+    "crop": [
+      618,
+      327,
+      1687,
+      905
+    ],
+    "option_candidates": [
+      "A",
+      "B",
+      "C",
+      "D"
+    ],
+    "answer_candidates": [
+      "C"
+    ],
+    "note_ocr": "C",
+    "note_text": "",
+    "image_hash": "21d3e720ae1fdc0c34c9b1800f166777e1e4b713b32b15424b2866eea2e0dd0b",
+    "text_hash": "e5dce6e8c5f59a8e836ddec30d3eaa3b5626e0ee634081c4571f63e04a54d8c3",
+    "issues": []
+  },
+  {
+    "page": 100,
+    "crop": [
+      618,
+      327,
+      1687,
+      905
+    ],
+    "option_candidates": [
+      "A",
+      "B",
+      "C",
+      "D"
+    ],
+    "answer_candidates": [
+      "B"
+    ],
+    "note_ocr": "B",
+    "note_text": "",
+    "image_hash": "3fcaa041a63af2ccd2ab91a3395ebdc0db41af360995ebc6a2e3a1d5a435fe67",
+    "text_hash": "d123332fc90773b963c3f076d81e371ba9e5212f14e999df739cdefaf5515d81",
+    "issues": []
+  },
+  {
+    "page": 101,
+    "crop": [
+      618,
+      327,
+      1687,
+      905
+    ],
+    "option_candidates": [
+      "A",
+      "B",
+      "C",
+      "D"
+    ],
+    "answer_candidates": [
+      "A"
+    ],
+    "note_ocr": "A",
+    "note_text": "",
+    "image_hash": "bbfaf558f9b2ef006e848b2d1d6f46789a3c461f26ecac193bf57abd2010a8b5",
+    "text_hash": "dd9a45c72312577bb8b34f0799f83c2eb2756c61fe2958cd38f690566452d6b1",
+    "issues": []
+  },
+  {
+    "page": 102,
+    "crop": [
+      618,
+      327,
+      1687,
+      905
+    ],
+    "option_candidates": [
+      "A",
+      "B",
+      "C",
+      "D"
+    ],
+    "answer_candidates": [
+      "D"
+    ],
+    "note_ocr": "D",
+    "note_text": "D",
+    "image_hash": "e34c4c547e34f10e3f9294d48991a9ad4a2796b2f6ac7a437bf37139a22003a8",
+    "text_hash": "c6dced2f125910129fc16492367d1c150b524fd68f33976546686efb0b996598",
+    "issues": []
+  },
+  {
+    "page": 103,
+    "crop": [
+      618,
+      327,
+      1687,
+      905
+    ],
+    "option_candidates": [
+      "A",
+      "B",
+      "C",
+      "D"
+    ],
+    "answer_candidates": [
+      "B"
+    ],
+    "note_ocr": "B",
+    "note_text": "",
+    "image_hash": "f4d5fad0ce1d4e2c187f1a7db797d3a1f287e0199ec09529f2b48497921d8e1a",
+    "text_hash": "3b18fdba9bd9d994fe4ece8f066b24472b19ea61570b49803c41f083f489ed0d",
+    "issues": []
+  },
+  {
+    "page": 104,
+    "crop": [
+      618,
+      327,
+      1687,
+      905
+    ],
+    "option_candidates": [
+      "A",
+      "B",
+      "C",
+      "D"
+    ],
+    "answer_candidates": [
+      "A"
+    ],
+    "note_ocr": "A",
+    "note_text": "",
+    "image_hash": "1b7a5c571a62e40faa494f882a989f3a454ee45971de39fd75487003518b5f4c",
+    "text_hash": "929fd4a5b9d82a2ec67818155df084b50e4819bf756b7abf5a6d338f599a62cf",
+    "issues": []
+  },
+  {
+    "page": 105,
+    "crop": [
+      618,
+      327,
+      1687,
+      905
+    ],
+    "option_candidates": [
+      "A",
+      "B",
+      "C",
+      "D"
+    ],
+    "answer_candidates": [
+      "C"
+    ],
+    "note_ocr": "C",
+    "note_text": "",
+    "image_hash": "40c933dbca4a633f9a0e793631a891e389b7ed0ae56cf7f7d87a6c254d7f61dc",
+    "text_hash": "0256cf06370324e4d80ce312b37c14cecc4a259841a226ed9665b6c6802aacff",
+    "issues": []
+  },
+  {
+    "page": 106,
+    "crop": [
+      618,
+      327,
+      1687,
+      905
+    ],
+    "option_candidates": [
+      "A",
+      "B",
+      "C",
+      "D"
+    ],
+    "answer_candidates": [
+      "C"
+    ],
+    "note_ocr": "C",
+    "note_text": "",
+    "image_hash": "21706951a57d6feb2ceb4d163e65cdec3740596eb97f451c9e9c3b4e2d22aa39",
+    "text_hash": "9b985f7e4500407324edf8e6678e0bd739ff55f1718e48ec04fd85f3c6291e42",
+    "issues": []
+  },
+  {
+    "page": 107,
+    "crop": [
+      618,
+      327,
+      1687,
+      905
+    ],
+    "option_candidates": [
+      "A",
+      "B",
+      "C",
+      "D"
+    ],
+    "answer_candidates": [
+      "C"
+    ],
+    "note_ocr": "C",
+    "note_text": "",
+    "image_hash": "cf3f4a202dd65aa152a67ba50c807e93753b5fb694d6cddf8e3a94110110606e",
+    "text_hash": "dee679978155bc9b90bd70fe6753d0d2017d248b1cb8cac2b42d9febb42786bf",
+    "issues": []
+  },
+  {
+    "page": 108,
+    "crop": [
+      618,
+      327,
+      1687,
+      905
+    ],
+    "option_candidates": [
+      "A",
+      "B",
+      "C",
+      "D"
+    ],
+    "answer_candidates": [
+      "A"
+    ],
+    "note_ocr": "A",
+    "note_text": "",
+    "image_hash": "7e173d5c661a0c975b4476230d7cf40ee39b8d7f5c57c2a844efcbeaadb50daa",
+    "text_hash": "c61cff19a98333605b7eb7b20265503129ae0b6988933675e15fab4951a7e734",
+    "issues": []
+  },
+  {
+    "page": 109,
+    "crop": [
+      618,
+      327,
+      1687,
+      905
+    ],
+    "option_candidates": [
+      "A",
+      "B",
+      "C",
+      "D"
+    ],
+    "answer_candidates": [
+      "C"
+    ],
+    "note_ocr": "C",
+    "note_text": "",
+    "image_hash": "99f2e129317e7cfa5471c17ebd4d02cea6115d04f91893e1a821a1098b6033ff",
+    "text_hash": "85bac5829f2da26bf9706c0c4d1f07f640fd84b214e2f2c93f818bad196e2731",
+    "issues": []
+  },
+  {
+    "page": 110,
+    "crop": [
+      618,
+      327,
+      1687,
+      905
+    ],
+    "option_candidates": [],
+    "answer_candidates": [
+      "C"
+    ],
+    "note_ocr": "C",
+    "note_text": "",
+    "image_hash": "953de61c0b853312b60e2702e49eca403a68b8e7c0498b8758d9d6a4ac5d0b2b",
+    "text_hash": "bf67d146fa38d907bebdb6d95f8ea46c89ad37fb9694bcdd68ab4032119bd396",
+    "issues": [
+      "missing_options",
+      "unconfirmed_answer"
+    ]
+  },
+  {
+    "page": 111,
+    "crop": [
+      618,
+      327,
+      1687,
+      905
+    ],
+    "option_candidates": [
+      "A",
+      "B",
+      "C",
+      "D"
+    ],
+    "answer_candidates": [
+      "B"
+    ],
+    "note_ocr": "B",
+    "note_text": "",
+    "image_hash": "fafa1ffc1dc91c0ea7ba1300cfb0c5e34df5702f04d748b6ed440f69bf0cc3a8",
+    "text_hash": "72d97c901c181e642a35285c755da9e9147d6060663b1ff60a1eda334f44129d",
+    "issues": []
+  },
+  {
+    "page": 112,
+    "crop": [
+      618,
+      327,
+      1687,
+      905
+    ],
+    "option_candidates": [
+      "A",
+      "B",
+      "C",
+      "D"
+    ],
+    "answer_candidates": [
+      "A"
+    ],
+    "note_ocr": "A",
+    "note_text": "",
+    "image_hash": "f93a27c2cae2962f9e67945eb90ad9b7da0e7ff7d8e2417012f3e8833fa04dc6",
+    "text_hash": "c5450977c2e98d2e79d97ac3b586571ffe85d9348e7b37efff3113c5a735f7b3",
+    "issues": []
+  },
+  {
+    "page": 113,
+    "crop": [
+      618,
+      327,
+      1687,
+      905
+    ],
+    "option_candidates": [
+      "A",
+      "B",
+      "C",
+      "D"
+    ],
+    "answer_candidates": [
+      "A"
+    ],
+    "note_ocr": "A",
+    "note_text": "",
+    "image_hash": "8b23d392658c296e5494bf2a9c545cfbb0cf851e9500b94a7dadf0f1a3fbf895",
+    "text_hash": "e22e19b00f9d69d3243bc2e9d19e5012d2bb4b46a34077237275393427e99b6b",
+    "issues": []
+  },
+  {
+    "page": 114,
+    "crop": [
+      618,
+      327,
+      1687,
+      905
+    ],
+    "reason": "blank_or_divider"
+  },
+  {
+    "page": 115,
+    "crop": [
+      618,
+      327,
+      1687,
+      905
+    ],
+    "option_candidates": [
+      "A",
+      "B",
+      "C",
+      "D"
+    ],
+    "answer_candidates": [
+      "D"
+    ],
+    "note_ocr": "D",
+    "note_text": "",
+    "image_hash": "08a9812a3244e98fe1531e1bdfeecc32969273eab5de85aa1cb252707554eb54",
+    "text_hash": "50efce235972485427d28f269b9fe4b411b855a9ec14f52843db08ecebb34af3",
+    "issues": []
+  },
+  {
+    "page": 116,
+    "crop": [
+      618,
+      327,
+      1687,
+      905
+    ],
+    "option_candidates": [
+      "A",
+      "B",
+      "C",
+      "D",
+      "E"
+    ],
+    "answer_candidates": [
+      "D"
+    ],
+    "note_ocr": "D",
+    "note_text": "",
+    "image_hash": "b13938f72c731a594e0e2e5d7611bd9ed2ba29f15abf0cce376ae866702ccc95",
+    "text_hash": "6e0f6aa8920f705375663daeea51a40effa081892734c76c9fe22f50b3d95b8d",
+    "issues": []
+  },
+  {
+    "page": 117,
+    "crop": [
+      618,
+      327,
+      1687,
+      905
+    ],
+    "option_candidates": [
+      "A",
+      "B",
+      "C",
+      "D"
+    ],
+    "answer_candidates": [
+      "A"
+    ],
+    "note_ocr": "A",
+    "note_text": "",
+    "image_hash": "ac263ab616f6d733c72059b4abbc29c1a19339e369e428040dd2eff72efd780b",
+    "text_hash": "ab9b322e40d642eb99f96d4562c8e729e1065c64aa4e4359c881204d4406b9ce",
+    "issues": []
+  },
+  {
+    "page": 118,
+    "crop": [
+      618,
+      327,
+      1687,
+      905
+    ],
+    "option_candidates": [
+      "A",
+      "B",
+      "C",
+      "D"
+    ],
+    "answer_candidates": [
+      "D"
+    ],
+    "note_ocr": "D",
+    "note_text": "",
+    "image_hash": "b40f727fa187fbfad6973da3b49f6a96ff317134f79b98e8dbf95013204053a3",
+    "text_hash": "3c656e47074bc8c40eff7f78eeca25a8c32f06f96d8ea5a76e51bfb9a2ec444f",
+    "issues": []
+  },
+  {
+    "page": 119,
+    "crop": [
+      618,
+      327,
+      1687,
+      905
+    ],
+    "option_candidates": [
+      "A",
+      "B",
+      "C",
+      "D"
+    ],
+    "answer_candidates": [
+      "D"
+    ],
+    "note_ocr": "D",
+    "note_text": "",
+    "image_hash": "4aaf62f85dad48d6e280a233fec1e3be571228ddb76816a6f2cc93f6f1083e55",
+    "text_hash": "2346eb31f9c10577398b3073b2c6be3fb8bbd5f028838be0c9eab7466ccea3a9",
+    "issues": []
+  },
+  {
+    "page": 120,
+    "crop": [
+      618,
+      327,
+      1687,
+      905
+    ],
+    "option_candidates": [
+      "A",
+      "B",
+      "C",
+      "D"
+    ],
+    "answer_candidates": [
+      "D"
+    ],
+    "note_ocr": "D",
+    "note_text": "",
+    "image_hash": "a1cc302742588c2032e0163b9704f92200523482564702e4634dda68bf126a7d",
+    "text_hash": "af0c82981a55eced099d9984fe86506d286d80ef57e134f3ba0d42d9b6959cfc",
+    "issues": []
+  },
+  {
+    "page": 121,
+    "crop": [
+      618,
+      327,
+      1687,
+      905
+    ],
+    "option_candidates": [
+      "A",
+      "B",
+      "C",
+      "D"
+    ],
+    "answer_candidates": [
+      "A"
+    ],
+    "note_ocr": "A",
+    "note_text": "",
+    "image_hash": "e8dafa252be375b399fdab28d9b72e8e9a088375650a75f9ca2e336b39147f3e",
+    "text_hash": "49cee91aea3f5619beff1df26a1ec1458451d064c2cea141714dfbfb27ec19f6",
+    "issues": []
+  },
+  {
+    "page": 122,
+    "crop": [
+      618,
+      327,
+      1687,
+      905
+    ],
+    "option_candidates": [
+      "A",
+      "B",
+      "C",
+      "D"
+    ],
+    "answer_candidates": [
+      "A"
+    ],
+    "note_ocr": "A",
+    "note_text": "",
+    "image_hash": "d1e6b1d90b9155bc9dddcc2c8b4cdf51489980194d1dc0a6a1fd3070e5d2dc38",
+    "text_hash": "df38847abc07493430939350b76e537450b71b939923eba290333f77e4aaedcd",
+    "issues": []
+  },
+  {
+    "page": 123,
+    "crop": [
+      618,
+      327,
+      1687,
+      905
+    ],
+    "option_candidates": [
+      "A",
+      "B",
+      "C",
+      "D"
+    ],
+    "answer_candidates": [
+      "D"
+    ],
+    "note_ocr": "D",
+    "note_text": "",
+    "image_hash": "8d8728d062a761d7ea0eafc00934742df982908857f96c894913a73e46d5dbf2",
+    "text_hash": "e948da4a2c6c0ae7f7997ca69fede938410b13fb68f3c72d8910a01217790e07",
+    "issues": []
+  },
+  {
+    "page": 124,
+    "crop": [
+      618,
+      327,
+      1687,
+      905
+    ],
+    "option_candidates": [
+      "A",
+      "B",
+      "C",
+      "D"
+    ],
+    "answer_candidates": [
+      "A"
+    ],
+    "note_ocr": "A",
+    "note_text": "",
+    "image_hash": "2e67b70b8977095d49316ccb916f3d30ffc28700086b4f150602b3ccd3c89ded",
+    "text_hash": "1df1b0d28976d5fdd245c72a96654e9529fb01a6cd389a388da2f6070487ff7c",
+    "issues": []
+  },
+  {
+    "page": 125,
+    "crop": [
+      618,
+      327,
+      1687,
+      905
+    ],
+    "option_candidates": [
+      "A",
+      "B",
+      "C",
+      "D"
+    ],
+    "answer_candidates": [
+      "B"
+    ],
+    "note_ocr": "B",
+    "note_text": "",
+    "image_hash": "97de12fdd691e1a1fa61163cef63f6b0bd9f49385f2bf2395622ec8318d8f309",
+    "text_hash": "7e72024cd139f58da3f1290cc55ffaaebec1cb6bc6f3a1fb79fc610366b5179d",
+    "issues": []
+  },
+  {
+    "page": 126,
+    "crop": [
+      618,
+      327,
+      1687,
+      905
+    ],
+    "option_candidates": [
+      "A",
+      "B",
+      "C",
+      "D"
+    ],
+    "answer_candidates": [
+      "D"
+    ],
+    "note_ocr": "D",
+    "note_text": "",
+    "image_hash": "4a9ef9f25e05518a3da0246962bdc74f4facbe25245743baf10b02e79402761e",
+    "text_hash": "26757c135af49a847507f57dc3177b0ad18f2cee2dc880d9a59c0ffb0e9cf3e3",
+    "issues": []
+  },
+  {
+    "page": 127,
+    "crop": [
+      618,
+      327,
+      1687,
+      905
+    ],
+    "option_candidates": [
+      "A",
+      "B",
+      "C",
+      "D"
+    ],
+    "answer_candidates": [
+      "B"
+    ],
+    "note_ocr": "B",
+    "note_text": "B",
+    "image_hash": "b8ed0fb6c921aab3bf4b7d5f11806684b0ed5d714d8aa959cdfa40f005b45ede",
+    "text_hash": "481d8968d7466a1a76f891c24922b35cf68c9363daa4500907c2feeb7671e476",
+    "issues": []
+  },
+  {
+    "page": 128,
+    "crop": [
+      618,
+      327,
+      1687,
+      905
+    ],
+    "option_candidates": [
+      "A",
+      "B",
+      "C",
+      "D"
+    ],
+    "answer_candidates": [
+      "B"
+    ],
+    "note_ocr": "B",
+    "note_text": "",
+    "image_hash": "c890bc41116ebcbb37dfae67cc06b08cced461a690d333e57a1249bc6d14ac27",
+    "text_hash": "720ccc0b153e058c97ba4663ffbba1b875333601b7884ffe3b63e77f393a5ec8",
+    "issues": []
+  },
+  {
+    "page": 129,
+    "crop": [
+      618,
+      327,
+      1687,
+      905
+    ],
+    "option_candidates": [
+      "A",
+      "B",
+      "C",
+      "D"
+    ],
+    "answer_candidates": [
+      "B"
+    ],
+    "note_ocr": "B",
+    "note_text": "",
+    "image_hash": "efdd11f415ae7c2439e0b5e0873bd3b7fa196d7aab17a04a626e7cb6fc080bf9",
+    "text_hash": "7c6179ad07008bac880fe2770b7db256a3059c9942e115b1d8ffe951aeb9c0c7",
+    "issues": []
+  },
+  {
+    "page": 130,
+    "crop": [
+      618,
+      327,
+      1687,
+      905
+    ],
+    "option_candidates": [
+      "A",
+      "B",
+      "C",
+      "D"
+    ],
+    "answer_candidates": [
+      "C"
+    ],
+    "note_ocr": "C",
+    "note_text": "",
+    "image_hash": "2149b672c7474f7fef9b747070407624e008e605b0bce649055887b81d2f80fb",
+    "text_hash": "3c7092107bef570ca1688a04b7a03741826c9d7ac2eccd2f7e71ebbaafcafb06",
+    "issues": []
+  },
+  {
+    "page": 131,
+    "crop": [
+      618,
+      327,
+      1687,
+      905
+    ],
+    "option_candidates": [
+      "A",
+      "B",
+      "C",
+      "D"
+    ],
+    "answer_candidates": [
+      "C"
+    ],
+    "note_ocr": "C",
+    "note_text": "",
+    "image_hash": "ff6bfcd324bad4f052254b2effce1a883b21229f8f341e971c9a72961f12f975",
+    "text_hash": "a3886892d23af5a20e97ca80e60b9d9fe3006b77d262d1fce6a199078fc40457",
+    "issues": []
+  },
+  {
+    "page": 132,
+    "crop": [
+      618,
+      327,
+      1687,
+      905
+    ],
+    "option_candidates": [
+      "A",
+      "B",
+      "C"
+    ],
+    "answer_candidates": [
+      "B"
+    ],
+    "note_ocr": "B",
+    "note_text": "",
+    "image_hash": "f15bdba5f18ea34dfbc6709058badfa31742b72ae668566f697c2851ccbfd4eb",
+    "text_hash": "7832f0a4d993545565c3f37d315a7921123a51342a3066dce786aae1ca4cc961",
+    "issues": []
+  },
+  {
+    "page": 133,
+    "crop": [
+      618,
+      327,
+      1687,
+      905
+    ],
+    "option_candidates": [
+      "A",
+      "B",
+      "C",
+      "D"
+    ],
+    "answer_candidates": [
+      "C"
+    ],
+    "note_ocr": "C",
+    "note_text": "",
+    "image_hash": "a4eef48395e93a371972bf68cac8c6659f8156d0d6bffde1ba025bdecaa8f063",
+    "text_hash": "647089285ca70dec7ab1b0e4b6a41d53876d166e9d42f568a7159d9972d3ac0f",
+    "issues": []
+  },
+  {
+    "page": 134,
+    "crop": [
+      618,
+      327,
+      1687,
+      905
+    ],
+    "option_candidates": [
+      "A",
+      "B",
+      "C",
+      "D",
+      "E"
+    ],
+    "answer_candidates": [
+      "E"
+    ],
+    "note_ocr": "E",
+    "note_text": "E",
+    "image_hash": "bdcfebcfb5bd9c11d1ae8c73db4d8d33657db76d3db63f64ffe9d3f946d00a65",
+    "text_hash": "a09ba5dad9744e7bdbfb7df28089adbb6c61ec6923dd91b5b8235fb41da2aac8",
+    "issues": []
+  },
+  {
+    "page": 135,
+    "crop": [
+      618,
+      327,
+      1687,
+      905
+    ],
+    "option_candidates": [
+      "A",
+      "B",
+      "C",
+      "D"
+    ],
+    "answer_candidates": [
+      "C"
+    ],
+    "note_ocr": "C",
+    "note_text": "",
+    "image_hash": "b851d388eb8972c93b28bf6f35ea6efe654885b9891e36def09a46f343c94eb6",
+    "text_hash": "283ed1835b346c3095d7e410c333e6ff7920e5429810d6828f3d91dbf23282a3",
+    "issues": []
+  },
+  {
+    "page": 136,
+    "crop": [
+      618,
+      327,
+      1687,
+      905
+    ],
+    "option_candidates": [
+      "A",
+      "B",
+      "C",
+      "D"
+    ],
+    "answer_candidates": [
+      "A"
+    ],
+    "note_ocr": "A",
+    "note_text": "",
+    "image_hash": "1b786f8f50accf55ba9519a12a85939a575d46308bd3d8d5369f0eeb9fe02a08",
+    "text_hash": "a1060089ee493b4bccddb70a1aa764a0d271828de78256f0e7f996859cab41f1",
+    "issues": []
+  },
+  {
+    "page": 137,
+    "crop": [
+      618,
+      327,
+      1687,
+      905
+    ],
+    "option_candidates": [
+      "A",
+      "B",
+      "C",
+      "D"
+    ],
+    "answer_candidates": [
+      "A"
+    ],
+    "note_ocr": "A",
+    "note_text": "",
+    "image_hash": "eb3ce7ec40621f685aa17e3c95247e1b14f75d9546711b0ed2afaae647a31a55",
+    "text_hash": "135bd51fc60b7f6e03a37c96890348c163c60c0279b3a78c5b8dc04541fed48d",
+    "issues": []
+  },
+  {
+    "page": 138,
+    "crop": [
+      618,
+      327,
+      1687,
+      905
+    ],
+    "option_candidates": [
+      "A",
+      "B",
+      "C",
+      "D"
+    ],
+    "answer_candidates": [
+      "D"
+    ],
+    "note_ocr": "D",
+    "note_text": "",
+    "image_hash": "67dda4db084075190a4c7cbe3feb840bd047678040e519698954455ca7023cda",
+    "text_hash": "5922c22fb6da01a03073ccced65f8ee69b69848d00002031246d61f618228015",
+    "issues": []
+  },
+  {
+    "page": 139,
+    "crop": [
+      618,
+      327,
+      1687,
+      905
+    ],
+    "option_candidates": [
+      "A",
+      "B",
+      "C",
+      "D"
+    ],
+    "answer_candidates": [
+      "A"
+    ],
+    "note_ocr": "A",
+    "note_text": "",
+    "image_hash": "179b2f85e5d1aaad97b728b0b216ef4800d3ae6e638d1019cea7ac45a23d6fb5",
+    "text_hash": "3fa7bd7fd0d4c1171f8c316a91b6f89fd43ea4ffc5ed6503c510bae8db0e9c1d",
+    "issues": []
+  },
+  {
+    "page": 140,
+    "crop": [
+      618,
+      327,
+      1687,
+      905
+    ],
+    "option_candidates": [
+      "A",
+      "B",
+      "C",
+      "D"
+    ],
+    "answer_candidates": [
+      "B"
+    ],
+    "note_ocr": "B",
+    "note_text": "",
+    "image_hash": "83f26de7323e4722e1376fa9df1af0f8b579101947911215875be7b3bfdf8c00",
+    "text_hash": "69b0d864b531a5a7a0eb181ccbdd31fa23e6c7e0c08296b068a68e719034fa7d",
+    "issues": []
+  },
+  {
+    "page": 141,
+    "crop": [
+      618,
+      327,
+      1687,
+      905
+    ],
+    "option_candidates": [
+      "A",
+      "B",
+      "C",
+      "D"
+    ],
+    "answer_candidates": [
+      "D"
+    ],
+    "note_ocr": "D",
+    "note_text": "D",
+    "image_hash": "3e219726627ef3c4cf1872350c121b0f509f19ffd945eb419c85d8bb911ff8c1",
+    "text_hash": "97a7440e2bcaa2a196d1f39bb7b87f35273f86cd824b9a8ee1ff2d19786e3c66",
+    "issues": []
+  },
+  {
+    "page": 142,
+    "crop": [
+      618,
+      327,
+      1687,
+      905
+    ],
+    "option_candidates": [
+      "A",
+      "B",
+      "C",
+      "D"
+    ],
+    "answer_candidates": [
+      "A"
+    ],
+    "note_ocr": "A",
+    "note_text": "",
+    "image_hash": "9463f3a847c078a506c8b6a3b4c29fada2a3c8ff1cd91bc522243b15570ab71b",
+    "text_hash": "3ef195b765b13fe871d64c704e26cd7f139ebd3224217f74be1363f090d5e314",
+    "issues": []
+  },
+  {
+    "page": 143,
+    "crop": [
+      618,
+      327,
+      1687,
+      905
+    ],
+    "option_candidates": [
+      "A",
+      "B",
+      "C",
+      "D"
+    ],
+    "answer_candidates": [
+      "B"
+    ],
+    "note_ocr": "B",
+    "note_text": "B",
+    "image_hash": "2af131e88ad97fce36dbcbb890ae35f2180cf2898dfeb293940375dafaf10516",
+    "text_hash": "806454a3563331babb86fc8ed063ccb2cf29e0ddaa9d93c3b7200ed2be26c3b9",
+    "issues": []
+  },
+  {
+    "page": 144,
+    "crop": [
+      618,
+      327,
+      1687,
+      905
+    ],
+    "option_candidates": [
+      "A",
+      "B",
+      "C",
+      "D"
+    ],
+    "answer_candidates": [
+      "B"
+    ],
+    "note_ocr": "B",
+    "note_text": "",
+    "image_hash": "aee64268f1db26b17652bd5be2aea63c21962379e9a82c1585328b2b3ce48e05",
+    "text_hash": "05ac1b14cfe53d038f408bc8cef45caa59867f9221c3c6cb1e37d272dfbc350a",
+    "issues": []
+  },
+  {
+    "page": 145,
+    "crop": [
+      618,
+      327,
+      1687,
+      905
+    ],
+    "option_candidates": [
+      "A",
+      "B",
+      "C",
+      "D"
+    ],
+    "answer_candidates": [
+      "A"
+    ],
+    "note_ocr": "A",
+    "note_text": "",
+    "image_hash": "d63a96b72fa261dd8a4b895e5eedafc9732b478fb3088741021f45f0ad2c574a",
+    "text_hash": "91e2578eb1a69083a26e5502f30937fac03fe4f05b8cc906c8906a52f4f2e39b",
+    "issues": []
+  },
+  {
+    "page": 146,
+    "crop": [
+      618,
+      327,
+      1687,
+      905
+    ],
+    "option_candidates": [
+      "A",
+      "B",
+      "C",
+      "D"
+    ],
+    "answer_candidates": [
+      "C"
+    ],
+    "note_ocr": "C",
+    "note_text": "c \nPeer Review con dug goi la gi?",
+    "image_hash": "2212178a2e603ddc940c89ecc441e39ace821155ac666893b047bddd0c8dc1f2",
+    "text_hash": "0f598d6d6dc920cb41b1a4fb32cde03c246c89ac9fae05d68b9d6018bbb1ced5",
+    "issues": []
+  },
+  {
+    "page": 147,
+    "crop": [
+      618,
+      327,
+      1687,
+      905
+    ],
+    "option_candidates": [
+      "A",
+      "B",
+      "C",
+      "D"
+    ],
+    "answer_candidates": [
+      "B"
+    ],
+    "note_ocr": "B",
+    "note_text": "B",
+    "image_hash": "5ce5c613afa21ab8700d101ec073df9e729808a58aa99437adfc37e7c8b4b61a",
+    "text_hash": "e4a3802adfe4ea35ceb32aedf9dbd400ba63cd8e3b2e1cd7bc805353f1d8a925",
+    "issues": []
+  },
+  {
+    "page": 148,
+    "crop": [
+      618,
+      327,
+      1687,
+      905
+    ],
+    "option_candidates": [
+      "A",
+      "B",
+      "C",
+      "D"
+    ],
+    "answer_candidates": [
+      "B"
+    ],
+    "note_ocr": "B",
+    "note_text": "",
+    "image_hash": "6c62004e57b7d5ee52372d4ac010e0af4e1893de7cee397a7b215edc2169a95a",
+    "text_hash": "34c020e2ab4c823080ae6150232fa8fa3e21efbe763ab1cbf59ed0849ee7cb03",
+    "issues": []
+  },
+  {
+    "page": 149,
+    "crop": [
+      618,
+      327,
+      1687,
+      905
+    ],
+    "option_candidates": [
+      "A",
+      "B",
+      "C",
+      "D"
+    ],
+    "answer_candidates": [
+      "A"
+    ],
+    "note_ocr": "A",
+    "note_text": "",
+    "image_hash": "4a039a7d4d9244fc058b1db7545b430b1311d560c0f8f3d4966a73735d334080",
+    "text_hash": "45780fb16b530e069c6e0aa0dc2f05647fd32f94aa148342fe0e975e417a7fce",
+    "issues": []
+  },
+  {
+    "page": 150,
+    "crop": [
+      618,
+      327,
+      1687,
+      905
+    ],
+    "option_candidates": [
+      "A",
+      "B",
+      "C",
+      "D"
+    ],
+    "answer_candidates": [
+      "C"
+    ],
+    "note_ocr": "C",
+    "note_text": "c",
+    "image_hash": "731d163fbc6a8226573a36b27aaf731c1115d2ad477f484ccf380c2e1b3e7e42",
+    "text_hash": "fc625f704a6830834c27146445fc332875c751d30e0d72e6c7929657685932d8",
+    "issues": []
+  },
+  {
+    "page": 151,
+    "crop": [
+      618,
+      327,
+      1687,
+      905
+    ],
+    "option_candidates": [
+      "A",
+      "B",
+      "C",
+      "D"
+    ],
+    "answer_candidates": [
+      "B"
+    ],
+    "note_ocr": "B",
+    "note_text": "",
+    "image_hash": "710b02db502b5bd758108bcc0e5e736dad7d8d51701489ea9478ca281bdb9b7b",
+    "text_hash": "3963a9448f0d7ee6047fcaf1175a380f1fe8ecbac2774844bff7a91c4f911c54",
+    "issues": []
+  },
+  {
+    "page": 152,
+    "crop": [
+      618,
+      327,
+      1687,
+      905
+    ],
+    "option_candidates": [
+      "A",
+      "B",
+      "C",
+      "D"
+    ],
+    "answer_candidates": [
+      "C"
+    ],
+    "note_ocr": "C",
+    "note_text": "",
+    "image_hash": "9eff8b21a450acb543832b9d91a6c0f5ba9234f5ca134aecd08f9b9a462a5c8c",
+    "text_hash": "249911f7a5e17caabc844c0fc3a9087c72b5cf0ccdf120b75eff4b01520be195",
+    "issues": []
+  },
+  {
+    "page": 153,
+    "crop": [
+      618,
+      327,
+      1687,
+      905
+    ],
+    "option_candidates": [],
+    "answer_candidates": [
+      "D"
+    ],
+    "note_ocr": "D",
+    "note_text": "",
+    "image_hash": "034986034d9a5555fc7c0b97c9222f96d3b97836b46894c1089b96199a271607",
+    "text_hash": "880c8641240fbaef741002e75e17c4e583dc1242360ccaac5ffca1977999b642",
+    "issues": [
+      "missing_options",
+      "unconfirmed_answer"
+    ]
+  },
+  {
+    "page": 154,
+    "crop": [
+      618,
+      327,
+      1687,
+      905
+    ],
+    "option_candidates": [
+      "A",
+      "B",
+      "C",
+      "D"
+    ],
+    "answer_candidates": [
+      "C"
+    ],
+    "note_ocr": "C",
+    "note_text": "",
+    "image_hash": "ceeaa4c2ad6a5828914a60dcff6ceb6a0324fee5a5e711dae1e071731afbc2de",
+    "text_hash": "f00c213829132c64d53fb4bd0e55865fb99af0f8bee2f4fd973a71be2b639df9",
+    "issues": []
+  },
+  {
+    "page": 155,
+    "crop": [
+      618,
+      327,
+      1687,
+      905
+    ],
+    "option_candidates": [
+      "A",
+      "B",
+      "C",
+      "D"
+    ],
+    "answer_candidates": [
+      "B"
+    ],
+    "note_ocr": "B",
+    "note_text": "",
+    "image_hash": "bea306937f79cb676ecbaaea2a0f561ef45b0ad6f5fad987c9812f3b391b1a01",
+    "text_hash": "2a7f95b9fa2c76f3c3db03e9378fa459a1150da43b5a17c45cbf5cafc4a19816",
+    "issues": []
+  },
+  {
+    "page": 156,
+    "crop": [
+      618,
+      327,
+      1687,
+      905
+    ],
+    "option_candidates": [
+      "A",
+      "B",
+      "C",
+      "D"
+    ],
+    "answer_candidates": [
+      "C"
+    ],
+    "note_ocr": "C",
+    "note_text": "",
+    "image_hash": "b9c99adc8d3a51872db0a1e8246b02b115268708a9c665b8e2ee632461cd40c1",
+    "text_hash": "96cd461235e0a4970912ca6db8e2a672345a646b87c1ef0b3a47604fd23e096f",
+    "issues": []
+  },
+  {
+    "page": 157,
+    "crop": [
+      618,
+      327,
+      1687,
+      905
+    ],
+    "option_candidates": [],
+    "answer_candidates": [
+      "C"
+    ],
+    "note_ocr": "C",
+    "note_text": "",
+    "image_hash": "42bcb195fa0e66524d8715ab527b4d0a9e2d72d868164ac0aa0ff6a0d8dbe1d1",
+    "text_hash": "da22cadb1c84ff863a2d2d998b7893eac90bfb3fda931612084ef7e76980b447",
+    "issues": [
+      "missing_options",
+      "unconfirmed_answer"
+    ]
+  },
+  {
+    "page": 158,
+    "crop": [
+      618,
+      327,
+      1687,
+      905
+    ],
+    "option_candidates": [],
+    "answer_candidates": [
+      "E"
+    ],
+    "note_ocr": "E",
+    "note_text": "",
+    "image_hash": "fc67eb80dc4d93572941250e8850492ea4f3168b909ef02cc7041718cf937d98",
+    "text_hash": "14dc2009318fec525d88570536ff2331d9402cc2ce9b1b14e95776921ae20d94",
+    "issues": [
+      "missing_options",
+      "unconfirmed_answer"
+    ]
+  },
+  {
+    "page": 159,
+    "crop": [
+      618,
+      327,
+      1687,
+      905
+    ],
+    "option_candidates": [
+      "A",
+      "B",
+      "C",
+      "D"
+    ],
+    "answer_candidates": [],
+    "note_ocr": "B We © #élén =)))",
+    "note_text": "",
+    "image_hash": "616514dc6e403e62dbaf19783b3ed0b886e015724b62c577ca60b5f9b3d78c89",
+    "text_hash": "b0ba4b396cbe82008879b2745bfa8adf1078a3929311f88958d8175e4b5fa3cb",
+    "issues": [
+      "unconfirmed_answer"
+    ]
+  },
+  {
+    "page": 160,
+    "crop": [
+      618,
+      327,
+      1687,
+      905
+    ],
+    "option_candidates": [
+      "A",
+      "B",
+      "C",
+      "D"
+    ],
+    "answer_candidates": [],
+    "note_ocr": "B We © #élén =)))",
+    "note_text": "",
+    "image_hash": "e08e6334c965a98d29f731ee827262ddfbdadcfef679967d61e4398c2bee1e21",
+    "text_hash": "5077c0c71ad5fd8c302a9fddeedcffab44b0cc692c31c3cf11f510b927737c9f",
+    "issues": [
+      "unconfirmed_answer"
+    ]
+  },
+  {
+    "page": 161,
+    "crop": [
+      618,
+      327,
+      1687,
+      905
+    ],
+    "option_candidates": [
+      "A",
+      "B",
+      "C",
+      "D"
+    ],
+    "answer_candidates": [],
+    "note_ocr": "C We © #élén =)))",
+    "note_text": "6 lén =))))",
+    "image_hash": "5b8a7b005940892cd99eb05e4a22e8eebc069721f497cd3800f8cb816167e946",
+    "text_hash": "0061a862157c77a232f9884acf9e382f74191baa25cd2ed833845b57fc8b8d96",
+    "issues": [
+      "unconfirmed_answer"
+    ]
+  },
+  {
+    "page": 162,
+    "crop": [
+      618,
+      327,
+      1687,
+      905
+    ],
+    "option_candidates": [
+      "A",
+      "B",
+      "C",
+      "D"
+    ],
+    "answer_candidates": [],
+    "note_ocr": "C We © #élén =)))",
+    "note_text": "6 lén =))))",
+    "image_hash": "cd5addd1dfa332d7bcfd0b097a8864e18e4cad7c02ced4255d84bd1326f48722",
+    "text_hash": "94c53f2e5e9ef50c62180341b87af005e4808c180ddaaa70760968cc929dae8b",
+    "issues": [
+      "unconfirmed_answer"
+    ]
+  },
+  {
+    "page": 163,
+    "crop": [
+      618,
+      327,
+      1687,
+      905
+    ],
+    "option_candidates": [
+      "A",
+      "B",
+      "C",
+      "D"
+    ],
+    "answer_candidates": [],
+    "note_ocr": "B We © #élén =)))",
+    "note_text": "2 \n5 \n&. \n= c6lén =))))",
+    "image_hash": "5d3b8a2367705e9995b6690135d79416479707d19c4053a743a888723be9b975",
+    "text_hash": "94e79de02ab8453364b29881e820204e5b6a656498b4a455f27fdc0ef07e4f34",
+    "issues": [
+      "unconfirmed_answer"
+    ]
+  },
+  {
+    "page": 164,
+    "crop": [
+      618,
+      327,
+      1687,
+      905
+    ],
+    "option_candidates": [
+      "A",
+      "B",
+      "C",
+      "D"
+    ],
+    "answer_candidates": [],
+    "note_ocr": "A We © #élén =)))",
+    "note_text": "2 \na \nE> ten =",
+    "image_hash": "992951a9d84ef306e06222a12345e4b85d8da188fdcf04e3ccf8479604b88e11",
+    "text_hash": "a6a52b973345ffa2af2d690ab7d0bc2b53b4e9daebe0d0cef5c096b3124b367e",
+    "issues": [
+      "unconfirmed_answer"
+    ]
+  },
+  {
+    "page": 165,
+    "crop": [
+      618,
+      327,
+      1687,
+      905
+    ],
+    "option_candidates": [
+      "A",
+      "B",
+      "C",
+      "D"
+    ],
+    "answer_candidates": [
+      "B"
+    ],
+    "note_ocr": "B",
+    "note_text": "",
+    "image_hash": "2d59735dc0e012b65046fe9d52a915aee2387c3517b4da7f590d57ca93f99cb1",
+    "text_hash": "1529d07818db21826abab49d6b94666a81b9809bfedbc2357f0e7ff9c4a688ab",
+    "issues": []
+  },
+  {
+    "page": 166,
+    "crop": [
+      618,
+      327,
+      1687,
+      905
+    ],
+    "option_candidates": [
+      "A",
+      "B",
+      "C"
+    ],
+    "answer_candidates": [
+      "A"
+    ],
+    "note_ocr": "A",
+    "note_text": "",
+    "image_hash": "69cf8579a6c509e1e0e8db8a1a70afaf66bc0de834d6c5009b8ff500138ded13",
+    "text_hash": "d8df5e47c9a94f2632509c0bfdb147c12205723391d3ff42269ab7af7a60be07",
+    "issues": []
+  },
+  {
+    "page": 167,
+    "crop": [
+      618,
+      327,
+      1687,
+      905
+    ],
+    "option_candidates": [
+      "A",
+      "B",
+      "C",
+      "D"
+    ],
+    "answer_candidates": [
+      "A"
+    ],
+    "note_ocr": "A",
+    "note_text": "",
+    "image_hash": "4aca08faa1b79bffa33879c2b9fa364b47ac9390d04f70b639f242fb472de973",
+    "text_hash": "683a0175d60ce3722ce83f6ee530e8f849425b4c15534bc6067449ee0791fa3e",
+    "issues": []
+  },
+  {
+    "page": 168,
+    "crop": [
+      618,
+      327,
+      1687,
+      905
+    ],
+    "option_candidates": [
+      "A",
+      "B",
+      "C",
+      "D",
+      "E"
+    ],
+    "answer_candidates": [
+      "E"
+    ],
+    "note_ocr": "E",
+    "note_text": "",
+    "image_hash": "655434d3b283b61cf2cfefafcf71dff716996fbc307a3ab45717cd2f7c78f9b3",
+    "text_hash": "93bfecde388d8000ac6552ba70f547b1ea6ff6acf3adf1d2116a8c9407add5a4",
+    "issues": []
+  },
+  {
+    "page": 169,
+    "crop": [
+      618,
+      327,
+      1687,
+      905
+    ],
+    "option_candidates": [
+      "A",
+      "B",
+      "C",
+      "D"
+    ],
+    "answer_candidates": [
+      "B"
+    ],
+    "note_ocr": "B",
+    "note_text": "",
+    "image_hash": "ee7a5b725ba7c27739aa2061f7a3e4c9cafaf4261ff8410b3016c9479dbd4ed2",
+    "text_hash": "046e10dc6c6914888eaba70b30e7cd1611d4d8f97103a56a39601efa715cac2a",
+    "issues": []
+  },
+  {
+    "page": 170,
+    "crop": [
+      618,
+      327,
+      1687,
+      905
+    ],
+    "option_candidates": [
+      "A",
+      "B",
+      "C",
+      "D"
+    ],
+    "answer_candidates": [
+      "B"
+    ],
+    "note_ocr": "B",
+    "note_text": "B",
+    "image_hash": "2cf94fba284a62c79669c797f24afc0d1f9d8c58199a711770500b72283360fc",
+    "text_hash": "c7584e2ac3c71bb5a28db6d21abef1f97643270b7a7d4620f18649bd9ac09c91",
+    "issues": []
+  },
+  {
+    "page": 171,
+    "crop": [
+      618,
+      327,
+      1687,
+      905
+    ],
+    "reason": "blank_or_divider"
+  },
+  {
+    "page": 172,
+    "crop": [
+      618,
+      327,
+      1687,
+      905
+    ],
+    "option_candidates": [
+      "A",
+      "B",
+      "C",
+      "D"
+    ],
+    "answer_candidates": [
+      "B"
+    ],
+    "note_ocr": "B",
+    "note_text": "",
+    "image_hash": "beed81e5329b01e68248b72e097111f393c53548d8e3ea2c0229fd88581f78e2",
+    "text_hash": "8a13d8fa9333a4b2e571db5f7ce21548fea2173037bae79eaf2a7a2c7cb42c18",
+    "issues": []
+  },
+  {
+    "page": 173,
+    "crop": [
+      618,
+      327,
+      1687,
+      905
+    ],
+    "option_candidates": [
+      "A",
+      "B",
+      "C",
+      "D"
+    ],
+    "answer_candidates": [
+      "D"
+    ],
+    "note_ocr": "D",
+    "note_text": "",
+    "image_hash": "f7b0dca232a672b9b493c18e4754491d0089404614d80068dd628dc47a4e3c29",
+    "text_hash": "9740eb87ece870ef4c00b328f5c242cb2a564c0f34744433544d34c1f202e3a1",
+    "issues": []
+  },
+  {
+    "page": 174,
+    "crop": [
+      618,
+      327,
+      1687,
+      905
+    ],
+    "option_candidates": [
+      "A",
+      "B",
+      "C",
+      "D"
+    ],
+    "answer_candidates": [
+      "A"
+    ],
+    "note_ocr": "A",
+    "note_text": "",
+    "image_hash": "4805c59c77237b0e8a4e82cc652af4c2c9439312baf10a6d5fc108cfd4133505",
+    "text_hash": "8985eefa2d323b38bd632cf4b435ac5408912bac9d18f72be6c2190ec58b72c1",
+    "issues": []
+  },
+  {
+    "page": 175,
+    "crop": [
+      618,
+      327,
+      1687,
+      905
+    ],
+    "option_candidates": [
+      "A",
+      "B",
+      "C",
+      "D"
+    ],
+    "answer_candidates": [
+      "A"
+    ],
+    "note_ocr": "A",
+    "note_text": "",
+    "image_hash": "5a4f7274498c80c159601a4f2da0a690688cbd1c30eba754b42fc72032746840",
+    "text_hash": "ac9f343a410f066fcb6cb638fb1182bd803c2b16bf33961a3ca8a350da96f69d",
+    "issues": []
+  },
+  {
+    "page": 176,
+    "crop": [
+      618,
+      327,
+      1687,
+      905
+    ],
+    "option_candidates": [
+      "A",
+      "B",
+      "C",
+      "D"
+    ],
+    "answer_candidates": [
+      "A"
+    ],
+    "note_ocr": "A",
+    "note_text": "",
+    "image_hash": "4f3a92b38bc360d96f69310a41b36a48ce9419852236e9b9ce269974afb73d65",
+    "text_hash": "4b7c83b566a54b839359e319402dbfa63618b559eb84ad4931bcfbe664def5e3",
+    "issues": []
+  },
+  {
+    "page": 177,
+    "crop": [
+      618,
+      327,
+      1687,
+      905
+    ],
+    "option_candidates": [
+      "A",
+      "B"
+    ],
+    "answer_candidates": [
+      "B"
+    ],
+    "note_ocr": "B > = > = ~ _",
+    "note_text": "B \nVoi viéc kiém tht ky Iuéng, cé thé loai bd hoan toan moi Idi cla chuong trinh truéc khi ban giao cho khach hang.",
+    "image_hash": "f6866acbd3497dbcff0e01d07b229e8b01d36fc362e4fcac95204ce77a051f60",
+    "text_hash": "2e36b18a3e04906d7b6044189f69785d70d21c0d4290394bc161e41c40b60dd0",
+    "issues": []
+  },
+  {
+    "page": 178,
+    "crop": [
+      618,
+      327,
+      1687,
+      905
+    ],
+    "option_candidates": [
+      "A",
+      "B",
+      "C",
+      "D"
+    ],
+    "answer_candidates": [
+      "A"
+    ],
+    "note_ocr": "A",
+    "note_text": "",
+    "image_hash": "86a2855896951521805aa5b9a14e710f7920fbe5936d1c7a1d457af8404a2c4b",
+    "text_hash": "f01d552af296d2971fd99f65e8fb2f16d215ef2bef9f118518ed1daa6dbc6fd3",
+    "issues": []
+  },
+  {
+    "page": 179,
+    "crop": [
+      618,
+      327,
+      1687,
+      905
+    ],
+    "option_candidates": [
+      "A",
+      "B",
+      "C",
+      "D"
+    ],
+    "answer_candidates": [
+      "D"
+    ],
+    "note_ocr": "D",
+    "note_text": "",
+    "image_hash": "75a3cda13a89e6ceb916982d5f131f9cbbe7b03fded2c8dfe6bcd40a6191c5e6",
+    "text_hash": "1e28e818b5a1e4c298618d904e6d28b57eff510b65e6078b873c03f31e70ef72",
+    "issues": []
+  },
+  {
+    "page": 180,
+    "crop": [
+      618,
+      327,
+      1687,
+      905
+    ],
+    "option_candidates": [
+      "A",
+      "B",
+      "C",
+      "D"
+    ],
+    "answer_candidates": [
+      "B"
+    ],
+    "note_ocr": "B",
+    "note_text": "",
+    "image_hash": "c67b85cbded63fb3e9f2b47dba01ca7f5672d0b0f044a761d523023de06db87f",
+    "text_hash": "5777d671fb0378ff1c9a66f57b101717f6f5ff32f1d5e257ed153b66a0ff2bc9",
+    "issues": []
+  },
+  {
+    "page": 181,
+    "crop": [
+      618,
+      327,
+      1687,
+      905
+    ],
+    "option_candidates": [
+      "A",
+      "B",
+      "C",
+      "D"
+    ],
+    "answer_candidates": [
+      "B"
+    ],
+    "note_ocr": "B",
+    "note_text": "",
+    "image_hash": "1f8f59f1706f0841586693f551d6c9b000ae5629cc3a01214e99c83f1582d4c2",
+    "text_hash": "c3fd9a9b1de9fadf4fafe182727114ea40e938ccab3ce53a6e095ef03e5138bc",
+    "issues": []
+  },
+  {
+    "page": 182,
+    "crop": [
+      618,
+      327,
+      1687,
+      905
+    ],
+    "option_candidates": [],
+    "answer_candidates": [
+      "C"
+    ],
+    "note_ocr": "C",
+    "note_text": "",
+    "image_hash": "b41de713405adf57a07a43d10b1aa7add93e0f176aa45fb232528b910837a1c5",
+    "text_hash": "54dc088ee0210b5d76183991a9c368b2dcae6bb20d36dde09dc5c11187c77129",
+    "issues": [
+      "missing_options",
+      "unconfirmed_answer"
+    ]
+  },
+  {
+    "page": 183,
+    "crop": [
+      618,
+      327,
+      1687,
+      905
+    ],
+    "option_candidates": [
+      "A",
+      "B",
+      "C",
+      "D",
+      "E"
+    ],
+    "answer_candidates": [
+      "C"
+    ],
+    "note_ocr": "C",
+    "note_text": "",
+    "image_hash": "08c5908bcd8bea781cfbb77c732c8cbfb6d2056d7599ba4f6d89c7531233896a",
+    "text_hash": "1c5e8ada278afdbbec30a22bcfb15a78b45facf9240bc1da1fb319b22ca4c90e",
+    "issues": []
+  },
+  {
+    "page": 184,
+    "crop": [
+      618,
+      327,
+      1687,
+      905
+    ],
+    "reason": "blank_or_divider"
+  },
+  {
+    "page": 185,
+    "crop": [
+      618,
+      327,
+      1687,
+      905
+    ],
+    "option_candidates": [
+      "A",
+      "B",
+      "C",
+      "D"
+    ],
+    "answer_candidates": [
+      "B"
+    ],
+    "note_ocr": "B",
+    "note_text": "",
+    "image_hash": "25828fe4162fa0dbd5da8a2a74d7551a5fe14b51964702e1a7e52563fca287c3",
+    "text_hash": "79d87cc5b0970909e98106db03bcd846b346ff9fd5a049b76fd18ddef4cace99",
+    "issues": []
+  },
+  {
+    "page": 186,
+    "crop": [
+      618,
+      327,
+      1687,
+      905
+    ],
+    "option_candidates": [],
+    "answer_candidates": [
+      "B"
+    ],
+    "note_ocr": "B",
+    "note_text": "",
+    "image_hash": "502026f31e731ece5ff20e99835d6a918d15e1e78213c06d6ce09f86e8826845",
+    "text_hash": "9ba0f010ed30b9b2f93d1add8140f206d8791877f50fa78ad204780fe567e1b9",
+    "issues": [
+      "missing_options",
+      "incomplete_source_image",
+      "unconfirmed_answer"
+    ]
+  },
+  {
+    "page": 187,
+    "crop": [
+      618,
+      327,
+      1687,
+      905
+    ],
+    "option_candidates": [
+      "A",
+      "B",
+      "C",
+      "D"
+    ],
+    "answer_candidates": [
+      "D"
+    ],
+    "note_ocr": "D",
+    "note_text": "",
+    "image_hash": "495e321afad5b9b8d81db24b5a84360d3e4aee0051bc9e1a83bc670705b795ec",
+    "text_hash": "c309ab9e75a24071628ad3d2c563f134042aeb1937854d387b45652a0a2c02f7",
+    "issues": []
+  },
+  {
+    "page": 188,
+    "crop": [
+      618,
+      327,
+      1687,
+      905
+    ],
+    "option_candidates": [
+      "A",
+      "B",
+      "C",
+      "D"
+    ],
+    "answer_candidates": [
+      "A"
+    ],
+    "note_ocr": "A",
+    "note_text": "",
+    "image_hash": "5d2ea05d6848f7060be7859dc9eccdc400837f360f1cb1991e61899d5fa4bc22",
+    "text_hash": "7c111dd8c5f29fef4fc0d9da4280818eef6c8a6243f630b269a5c039f3468bc5",
+    "issues": []
+  },
+  {
+    "page": 189,
+    "crop": [
+      618,
+      327,
+      1687,
+      905
+    ],
+    "option_candidates": [],
+    "answer_candidates": [
+      "B"
+    ],
+    "note_ocr": "B",
+    "note_text": "",
+    "image_hash": "082612130b2ea87170ce7f6abfedb58c1259d6823cf99afae534317d80d33234",
+    "text_hash": "6f2a87727fce085c8620f34dd03dc447d86e6710d8d27c5d09ade4854f368cad",
+    "issues": [
+      "missing_options",
+      "unconfirmed_answer"
+    ]
+  },
+  {
+    "page": 190,
+    "crop": [
+      618,
+      327,
+      1687,
+      905
+    ],
+    "option_candidates": [
+      "A",
+      "B",
+      "C",
+      "D"
+    ],
+    "answer_candidates": [
+      "D"
+    ],
+    "note_ocr": "D",
+    "note_text": "",
+    "image_hash": "f9f33afe9a4a636d39638c90ce9957430237cdb1db65df38e604a35bd236040b",
+    "text_hash": "e0f47265839c15c286d8b73a33428ea1eb57d3a274410c85e094e31a1c7c46ec",
+    "issues": []
+  },
+  {
+    "page": 191,
+    "crop": [
+      618,
+      327,
+      1687,
+      905
+    ],
+    "option_candidates": [],
+    "answer_candidates": [
+      "B"
+    ],
+    "note_ocr": "B",
+    "note_text": "B",
+    "image_hash": "d37943597faf9c41327e4d40551fc4de166a26a0df32e6298a3433b6665c7a38",
+    "text_hash": "2060b370a3db30e46e29e5ebc0d9b69e0270ec88fa250ffdc9903eabe186d8ba",
+    "issues": [
+      "missing_options",
+      "unconfirmed_answer"
+    ]
+  },
+  {
+    "page": 192,
+    "crop": [
+      618,
+      327,
+      1687,
+      905
+    ],
+    "option_candidates": [
+      "A",
+      "B",
+      "C",
+      "D"
+    ],
+    "answer_candidates": [
+      "C"
+    ],
+    "note_ocr": "C",
+    "note_text": "",
+    "image_hash": "1322fdfbf75c03b44bbe3834b2fb1b6ce962abf1372b4e74b6728bb504be0a4e",
+    "text_hash": "5da2fff69eb39e02a1deab37ef3fabd94283f114a94fc38ec7be30aa8aa3746d",
+    "issues": []
+  },
+  {
+    "page": 193,
+    "crop": [
+      618,
+      327,
+      1687,
+      905
+    ],
+    "option_candidates": [
+      "A",
+      "B",
+      "C",
+      "D"
+    ],
+    "answer_candidates": [
+      "A"
+    ],
+    "note_ocr": "A",
+    "note_text": "A",
+    "image_hash": "261ac339733de8e46ea89db35a4be5902d65bf83bf461a80bc3026173d6112f4",
+    "text_hash": "0916ba0f9266a61d5634a1503c5aa6bc63a9bbaa54d1a21203982828c6fe7b89",
+    "issues": []
+  },
+  {
+    "page": 194,
+    "crop": [
+      618,
+      327,
+      1687,
+      905
+    ],
+    "option_candidates": [
+      "A",
+      "B",
+      "C",
+      "D"
+    ],
+    "answer_candidates": [
+      "C"
+    ],
+    "note_ocr": "C",
+    "note_text": "",
+    "image_hash": "82b407501b2db108622c117d5e3ac6105ca41a139d04791df7282ef5bb17a1f3",
+    "text_hash": "87fe884734d33bd2298d9d5653df735720f2c5de7d265db7b50f79879046c414",
+    "issues": []
+  },
+  {
+    "page": 195,
+    "crop": [
+      618,
+      327,
+      1687,
+      905
+    ],
+    "option_candidates": [
+      "A",
+      "B",
+      "C",
+      "D"
+    ],
+    "answer_candidates": [
+      "B"
+    ],
+    "note_ocr": "B",
+    "note_text": "",
+    "image_hash": "653482a167f464866e887963b2410890d3756ef8940127a2ba18970c5ee20978",
+    "text_hash": "5a24c0544c245b5c8b10a748fa310113a21fc5a81485e441cceee0afd6f4c03f",
+    "issues": []
+  },
+  {
+    "page": 196,
+    "crop": [
+      618,
+      327,
+      1687,
+      905
+    ],
+    "option_candidates": [
+      "A",
+      "B",
+      "C",
+      "D"
+    ],
+    "answer_candidates": [
+      "B"
+    ],
+    "note_ocr": "B",
+    "note_text": "",
+    "image_hash": "ef991d7b96cf41735e60f9c48d6f8bdba074a354395a97bddbb84e98b4e6788b",
+    "text_hash": "5a00f3ed199cb0c31c28ba72ccf1a6d61ad0bac8a4ccb5bdc5a15d8b82422a92",
+    "issues": []
+  },
+  {
+    "page": 197,
+    "crop": [
+      618,
+      327,
+      1687,
+      905
+    ],
+    "option_candidates": [
+      "A",
+      "B",
+      "C",
+      "D"
+    ],
+    "answer_candidates": [
+      "C"
+    ],
+    "note_ocr": "C",
+    "note_text": "",
+    "image_hash": "3ffe573cb2fa2e23ce1bcd52e2f3f5928f7a542c25f58749589a647731962df6",
+    "text_hash": "f2be625fbb04f728b0e222f77860c03663de7c401b7a88298393a0c01aceaffa",
+    "issues": []
+  },
+  {
+    "page": 198,
+    "crop": [
+      618,
+      327,
+      1687,
+      905
+    ],
+    "option_candidates": [
+      "A",
+      "B",
+      "C",
+      "D"
+    ],
+    "answer_candidates": [
+      "A",
+      "B",
+      "C"
+    ],
+    "note_ocr": "ABC",
+    "note_text": "",
+    "image_hash": "e7ef626fa6e11486d236ba5c436d1d4ab1f6d3fce5c77515c5ce52a827cf133d",
+    "text_hash": "4a86c22140d0c0cebe11e9b8b9417a2f9824de3932ce615a564bc97679cb938c",
+    "issues": []
+  },
+  {
+    "page": 199,
+    "crop": [
+      618,
+      327,
+      1687,
+      905
+    ],
+    "option_candidates": [
+      "A",
+      "B",
+      "C",
+      "D",
+      "E"
+    ],
+    "answer_candidates": [
+      "C"
+    ],
+    "note_ocr": "C",
+    "note_text": "",
+    "image_hash": "9532c6d0300b7bbc4e0224b4c2cffb8f66c23a0711f8269edbf516d708e21646",
+    "text_hash": "dfce3f8f4cb2922f88fce35662c9f60b510f874851bd08a08d7cb4d2409dfe1d",
+    "issues": []
+  },
+  {
+    "page": 200,
+    "crop": [
+      618,
+      327,
+      1687,
+      905
+    ],
+    "option_candidates": [
+      "A",
+      "B",
+      "C",
+      "D"
+    ],
+    "answer_candidates": [
+      "C"
+    ],
+    "note_ocr": "C",
+    "note_text": "",
+    "image_hash": "510d1739d7a8e62d935d38f98962aca34beaa2b5ce45aa724b3a810af6824c79",
+    "text_hash": "531378113f365783bedff80667ee95806593836f2138e48ddcd6b1429c419f07",
+    "issues": []
+  },
+  {
+    "page": 201,
+    "crop": [
+      618,
+      327,
+      1687,
+      905
+    ],
+    "option_candidates": [
+      "A",
+      "B",
+      "C",
+      "D"
+    ],
+    "answer_candidates": [
+      "D"
+    ],
+    "note_ocr": "D",
+    "note_text": "",
+    "image_hash": "7f4d4971ba43ae74a286c5f28ff30f2df886914db0b48e6bd2ac2ffef83718e5",
+    "text_hash": "763644e8376bb186416eec154db4ceaa010c51f6fe064fdac348a9ecd3d3079a",
+    "issues": []
+  },
+  {
+    "page": 202,
+    "crop": [
+      618,
+      327,
+      1687,
+      905
+    ],
+    "option_candidates": [],
+    "answer_candidates": [],
+    "note_ocr": "AorB",
+    "note_text": "",
+    "image_hash": "a927c7818f01c11e38f5d61e18190e914e79a483ddf925e3d38b979205e8c532",
+    "text_hash": "e536a716ee970d7643eff9e4c0257df6b102785f32a3cfcb279e829350749a8d",
+    "issues": [
+      "missing_options",
+      "unconfirmed_answer"
+    ]
+  },
+  {
+    "page": 203,
+    "crop": [
+      618,
+      327,
+      1687,
+      905
+    ],
+    "option_candidates": [
+      "A",
+      "B",
+      "C",
+      "D"
+    ],
+    "answer_candidates": [
+      "A"
+    ],
+    "note_ocr": "A",
+    "note_text": "",
+    "image_hash": "2527c67516c686760123bbe7d0324338bc2a117550d0b700773e1a1375ad1bab",
+    "text_hash": "64e713196acf2f748fdbaa05fa7dd3aff3b94ed4e2dd610061e322d2577b7cf4",
+    "issues": []
+  },
+  {
+    "page": 204,
+    "crop": [
+      618,
+      327,
+      1687,
+      905
+    ],
+    "option_candidates": [],
+    "answer_candidates": [
+      "C"
+    ],
+    "note_ocr": "C",
+    "note_text": "",
+    "image_hash": "b47e142e91a0f2d35c3f3f1c159c3291411b162402095d94c9df4370dbc62e7f",
+    "text_hash": "8041225e007e5085f8cd184c294a0a76e7aeaa0258d04dddbc5aaf521da19451",
+    "issues": [
+      "missing_options",
+      "unconfirmed_answer"
+    ]
+  },
+  {
+    "page": 205,
+    "crop": [
+      618,
+      327,
+      1687,
+      905
+    ],
+    "option_candidates": [
+      "A",
+      "B",
+      "C",
+      "D"
+    ],
+    "answer_candidates": [
+      "D"
+    ],
+    "note_ocr": "D",
+    "note_text": "D",
+    "image_hash": "ed11fe1999aeb9b51b06db9a5f0001a7a976f201f727d6611a13463c00e8ef8a",
+    "text_hash": "f0448cd4d3c8ead4f46d5d2432d4e0f5ddacef276355b667e63d19f22351855f",
+    "issues": []
+  },
+  {
+    "page": 206,
+    "crop": [
+      618,
+      327,
+      1687,
+      905
+    ],
+    "option_candidates": [
+      "A",
+      "B",
+      "C",
+      "D"
+    ],
+    "answer_candidates": [
+      "C"
+    ],
+    "note_ocr": "C",
+    "note_text": "Cc",
+    "image_hash": "ed2b4c326e29252a8d279117f17392cfbf13db7a853d3b163cff175c0b23f512",
+    "text_hash": "1c0ea4a6d04e53e97185379b6b0adb2aa8ff8adbad7409b33cd5500381bc06de",
+    "issues": []
+  },
+  {
+    "page": 207,
+    "crop": [
+      618,
+      327,
+      1687,
+      905
+    ],
+    "option_candidates": [
+      "A",
+      "B",
+      "C",
+      "D"
+    ],
+    "answer_candidates": [
+      "B"
+    ],
+    "note_ocr": "B",
+    "note_text": "",
+    "image_hash": "7128eede5da2893f167e5dbfd1ac8b1e6b4134b12e84973960529a381c0d6f57",
+    "text_hash": "be5e90dac478b3217b629d2303a486cf1bfdb1f823906fb24a011a6eec1c9b69",
+    "issues": []
+  },
+  {
+    "page": 208,
+    "crop": [
+      618,
+      327,
+      1687,
+      905
+    ],
+    "option_candidates": [
+      "A",
+      "B",
+      "C",
+      "D"
+    ],
+    "answer_candidates": [
+      "B"
+    ],
+    "note_ocr": "B",
+    "note_text": "",
+    "image_hash": "896b9c57bda53d142e1d33d80cbd8438ae9844fe3be673c4107b3162a7251ca9",
+    "text_hash": "1fb06332542155430d566981b8432331afc75af763cccbd919421fcdce35cf42",
+    "issues": []
+  },
+  {
+    "page": 209,
+    "crop": [
+      618,
+      327,
+      1687,
+      905
+    ],
+    "option_candidates": [
+      "A",
+      "B",
+      "C",
+      "D"
+    ],
+    "answer_candidates": [
+      "A"
+    ],
+    "note_ocr": "A",
+    "note_text": "",
+    "image_hash": "c58537b144ea8af4f73e6a16c4243a7d8c0fdf405e6f6edc53ab967336f19330",
+    "text_hash": "956eda4ac40b076ec0c64236c4679b1f1695f88ae6c23c3c4de71e474ddfe161",
+    "issues": []
+  },
+  {
+    "page": 210,
+    "crop": [
+      618,
+      327,
+      1687,
+      905
+    ],
+    "option_candidates": [
+      "A",
+      "B",
+      "C",
+      "D"
+    ],
+    "answer_candidates": [
+      "D"
+    ],
+    "note_ocr": "D",
+    "note_text": "",
+    "image_hash": "a5a498896c147739e2033eb7a317dbc3526f8516a02ef922237d03bd16ea02d9",
+    "text_hash": "9ca4209edb1857e18aacef75461aa1dedffaa3e9e5ee439fe2b6a952b6997e1b",
+    "issues": []
+  },
+  {
+    "page": 211,
+    "crop": [
+      618,
+      327,
+      1687,
+      905
+    ],
+    "option_candidates": [
+      "A",
+      "B",
+      "C",
+      "D"
+    ],
+    "answer_candidates": [
+      "B"
+    ],
+    "note_ocr": "B",
+    "note_text": "",
+    "image_hash": "2203c37872cf84752fa9c0a607b6845e96319542d12dd9d15f6128dd6f31b782",
+    "text_hash": "781f5312108f0da9192bb064daeccca42fc24addeeadc25a6088546e62296a73",
+    "issues": []
+  },
+  {
+    "page": 212,
+    "crop": [
+      618,
+      327,
+      1687,
+      905
+    ],
+    "option_candidates": [
+      "A",
+      "B",
+      "C",
+      "D"
+    ],
+    "answer_candidates": [
+      "B"
+    ],
+    "note_ocr": "B",
+    "note_text": "",
+    "image_hash": "eee7fb4902ac95847c863f69cf08f622b72e3fc3f499a7968a2c5bf32e53bb69",
+    "text_hash": "0bedb80b651b562b69f0a3f635ec63b8965d86c66d41646273fef7ceaadb0199",
+    "issues": []
+  },
+  {
+    "page": 213,
+    "crop": [
+      618,
+      327,
+      1687,
+      905
+    ],
+    "option_candidates": [
+      "A",
+      "B",
+      "C",
+      "D"
+    ],
+    "answer_candidates": [
+      "B"
+    ],
+    "note_ocr": "B",
+    "note_text": "",
+    "image_hash": "e7eb5c80770357990ec4843e84ec9d84486139fe4c6cb8583146c790d3af9e1f",
+    "text_hash": "43fa6e540ee4a45b3f23a73d9f6aaf8fca38d00757a391a035ca167b23e4851a",
+    "issues": []
+  },
+  {
+    "page": 214,
+    "crop": [
+      618,
+      327,
+      1687,
+      905
+    ],
+    "option_candidates": [
+      "A",
+      "B",
+      "C",
+      "D"
+    ],
+    "answer_candidates": [
+      "B"
+    ],
+    "note_ocr": "B",
+    "note_text": "",
+    "image_hash": "97886ea0382373ec5ade82dc2ccacc178e6bb5947219658ee92b354262dbe16a",
+    "text_hash": "eeac15219c1620f2682d09b5f7a2250a873cd970a24393a29ac55d1981f5bfec",
+    "issues": []
+  },
+  {
+    "page": 215,
+    "crop": [
+      618,
+      327,
+      1687,
+      905
+    ],
+    "option_candidates": [
+      "A",
+      "B",
+      "C",
+      "D"
+    ],
+    "answer_candidates": [
+      "B"
+    ],
+    "note_ocr": "B",
+    "note_text": "",
+    "image_hash": "392fe832efbd134590c69026cea6f3283a4cb9fa845aa7a6aa1f22804fa4bbc0",
+    "text_hash": "2840c6fdaf43b21ce5829038720ef8b1a44d527ef5cc0b437238290f6db0ef15",
+    "issues": []
+  },
+  {
+    "page": 216,
+    "crop": [
+      618,
+      327,
+      1687,
+      905
+    ],
+    "option_candidates": [
+      "A",
+      "B",
+      "C",
+      "D",
+      "E"
+    ],
+    "answer_candidates": [
+      "A"
+    ],
+    "note_ocr": "A",
+    "note_text": "",
+    "image_hash": "a2c59d20fa96bf61b10900cd7666b02cad4fc276415d88c270e5246d9d625c37",
+    "text_hash": "af43f3b1149e99049e23e60b26bad7b1c702d8c3652bfb05f8bfe5f2033b578a",
+    "issues": []
+  },
+  {
+    "page": 217,
+    "crop": [
+      618,
+      327,
+      1687,
+      905
+    ],
+    "option_candidates": [
+      "A",
+      "B",
+      "C",
+      "D"
+    ],
+    "answer_candidates": [
+      "C"
+    ],
+    "note_ocr": "C",
+    "note_text": "c",
+    "image_hash": "474d6c756ed3749948d5a69fe78c233e8f9fd39944b335d1be50c0fc7da1e0ae",
+    "text_hash": "aed5a05b1eec82e4b39bc2435c5b2c7e56c2258913bc9b831726c8244643fe91",
+    "issues": []
+  },
+  {
+    "page": 218,
+    "crop": [
+      618,
+      327,
+      1687,
+      905
+    ],
+    "option_candidates": [
+      "A",
+      "B",
+      "C",
+      "D"
+    ],
+    "answer_candidates": [
+      "A"
+    ],
+    "note_ocr": "A",
+    "note_text": "",
+    "image_hash": "17ca0d71dab539c4dceb101601dc794d20b2d49f85078e133bb74d6725af4abe",
+    "text_hash": "489faea5013ef9a812a63d7311e5efa673e970da09652f17f11e06ed911081a3",
+    "issues": []
+  },
+  {
+    "page": 219,
+    "crop": [
+      618,
+      327,
+      1687,
+      905
+    ],
+    "option_candidates": [
+      "A",
+      "B",
+      "C",
+      "D"
+    ],
+    "answer_candidates": [
+      "B"
+    ],
+    "note_ocr": "B",
+    "note_text": "B",
+    "image_hash": "4343a4762bb83fb6eca43238d4df1d0b5a8f4f24879baa7e8a537710902f429d",
+    "text_hash": "5bd0806233649a440087bc2193973fc7aee24d33533d4c5bb1bbab73bd63a61c",
+    "issues": []
+  },
+  {
+    "page": 220,
+    "crop": [
+      618,
+      327,
+      1687,
+      905
+    ],
+    "option_candidates": [
+      "A",
+      "B",
+      "C",
+      "D"
+    ],
+    "answer_candidates": [
+      "C"
+    ],
+    "note_ocr": "C",
+    "note_text": "",
+    "image_hash": "9c08ce89e3c3a46daee20913b5b4e5cadd0a117d8e9c92f5cf385e6098c0807a",
+    "text_hash": "ba4eb833474ed0aa0f2beb84a1333cc690cd4950acdd6684c41849af14c57e2c",
+    "issues": []
+  },
+  {
+    "page": 221,
+    "crop": [
+      618,
+      327,
+      1687,
+      905
+    ],
+    "option_candidates": [
+      "A",
+      "B",
+      "C",
+      "D"
+    ],
+    "answer_candidates": [
+      "A"
+    ],
+    "note_ocr": "A",
+    "note_text": "",
+    "image_hash": "e4bc584f628484d336e0264ca0cd46d051db09c61253e07f40633e8b85031485",
+    "text_hash": "5f9561b7bda453df4f06c5cddd9a52e38c61a9c3b5dd22e3f32464dbf1f87ccb",
+    "issues": []
+  },
+  {
+    "page": 222,
+    "crop": [
+      618,
+      327,
+      1687,
+      905
+    ],
+    "option_candidates": [
+      "A",
+      "B",
+      "C",
+      "D"
+    ],
+    "answer_candidates": [
+      "D"
+    ],
+    "note_ocr": "D",
+    "note_text": "",
+    "image_hash": "a6835b6e53d61d62ae220e596c12a2db0a261252350f61272d91f78b32c80226",
+    "text_hash": "7dda24e0b0811f2dd9b39bffc173f86618fddfd7032e81c5b267fb0fcd31d916",
+    "issues": []
+  },
+  {
+    "page": 223,
+    "crop": [
+      618,
+      327,
+      1687,
+      905
+    ],
+    "option_candidates": [
+      "A",
+      "B",
+      "C",
+      "D"
+    ],
+    "answer_candidates": [
+      "B"
+    ],
+    "note_ocr": "B",
+    "note_text": "",
+    "image_hash": "063bca8aa3dc5e358a8687daa14162f9099163f8270621bd5cd9545dee302508",
+    "text_hash": "d61c85ca2c7c3cbcb039934cf821d576c6765848abfd68ad34801484cd30366d",
+    "issues": []
+  },
+  {
+    "page": 224,
+    "crop": [
+      618,
+      327,
+      1687,
+      905
+    ],
+    "option_candidates": [
+      "A",
+      "B",
+      "C",
+      "D"
+    ],
+    "answer_candidates": [
+      "A"
+    ],
+    "note_ocr": "A",
+    "note_text": "",
+    "image_hash": "17c67b5cbb266ced933869d058c2ffa06d68dac09846cf7a3f2da6023582dcf2",
+    "text_hash": "d56f51294c39e2bb7c4c4a6280ac8418f30387896c56c75c430a2a22d8405ee6",
+    "issues": []
+  },
+  {
+    "page": 225,
+    "crop": [
+      618,
+      327,
+      1687,
+      905
+    ],
+    "option_candidates": [
+      "A",
+      "B",
+      "C",
+      "D"
+    ],
+    "answer_candidates": [
+      "B"
+    ],
+    "note_ocr": "B",
+    "note_text": "",
+    "image_hash": "1688b80f1daac265e0cb537cb7c7cd4d8d9fc05c507cd19719babf35814128ce",
+    "text_hash": "ede01889167b2b268ab495ce799e10d2ac2024f71970f2a2b997ca0a649cb844",
+    "issues": []
+  },
+  {
+    "page": 226,
+    "crop": [
+      618,
+      327,
+      1687,
+      905
+    ],
+    "option_candidates": [
+      "A",
+      "B",
+      "C",
+      "D",
+      "E"
+    ],
+    "answer_candidates": [
+      "E"
+    ],
+    "note_ocr": "E",
+    "note_text": "",
+    "image_hash": "ad54ff8b5a0b5e8480841cf9e1a979efd01d5889095a611ed86c488d362ef3ff",
+    "text_hash": "f337427748850b497c4d67c0f4dd4c8a1375cb3c475e5fc1d4e640932b18a886",
+    "issues": []
+  },
+  {
+    "page": 227,
+    "crop": [
+      618,
+      327,
+      1687,
+      905
+    ],
+    "option_candidates": [
+      "A",
+      "B",
+      "C",
+      "D"
+    ],
+    "answer_candidates": [
+      "A"
+    ],
+    "note_ocr": "A",
+    "note_text": "",
+    "image_hash": "5b3ba4299fd4709b2d3d5d38e2c52a726c2a438fb187036187093d6ba1ff778b",
+    "text_hash": "09840a056c211a20de0fb4d4f7a074b07abd61e722f88ff531c84f009d311410",
+    "issues": []
+  },
+  {
+    "page": 228,
+    "crop": [
+      618,
+      327,
+      1687,
+      905
+    ],
+    "option_candidates": [
+      "A",
+      "B",
+      "C",
+      "D"
+    ],
+    "answer_candidates": [
+      "A"
+    ],
+    "note_ocr": "A",
+    "note_text": "A",
+    "image_hash": "6a6e341e9a6217b46c3e22d6f01ac039e743b55453870eabeaf045b25a042855",
+    "text_hash": "1b034040be657dc5a4b962f2249ec238cd4dd753fd5547618fdc27385469dcfa",
+    "issues": []
+  },
+  {
+    "page": 229,
+    "crop": [
+      618,
+      327,
+      1687,
+      905
+    ],
+    "option_candidates": [
+      "A",
+      "B"
+    ],
+    "answer_candidates": [
+      "A"
+    ],
+    "note_ocr": "A",
+    "note_text": "",
+    "image_hash": "da5a1fc7e4d5e570dc28aae51e3fea30189a9302d10396409ae1eec6b661a12b",
+    "text_hash": "034734a03636e725e05066e7bc9c9ee2f698c2a862655ad228f2196b0fd3384a",
+    "issues": []
+  },
+  {
+    "page": 230,
+    "crop": [
+      618,
+      327,
+      1687,
+      905
+    ],
+    "option_candidates": [
+      "A",
+      "B",
+      "C",
+      "D"
+    ],
+    "answer_candidates": [
+      "C"
+    ],
+    "note_ocr": "C",
+    "note_text": "",
+    "image_hash": "e04d843a98663ecc55ba116afb443c13107e647898f107a893c579a0209937ca",
+    "text_hash": "2f2178544751325e5cadca953417099e35523c480121433290c3a30d407e3108",
+    "issues": []
+  },
+  {
+    "page": 231,
+    "crop": [
+      618,
+      327,
+      1687,
+      905
+    ],
+    "option_candidates": [
+      "A",
+      "B",
+      "C",
+      "D"
+    ],
+    "answer_candidates": [
+      "A"
+    ],
+    "note_ocr": "A",
+    "note_text": "",
+    "image_hash": "3d2b3a431d8f6fab56ead631b7856d826b2e73fb43094edd4746926488f79556",
+    "text_hash": "e0cb9ba2e1bcdaee709a845aeefa59a624265948be6bc32dadf7b74d581aaf85",
+    "issues": []
+  },
+  {
+    "page": 232,
+    "crop": [
+      618,
+      327,
+      1687,
+      905
+    ],
+    "reason": "blank_or_divider"
+  },
+  {
+    "page": 233,
+    "crop": [
+      618,
+      327,
+      1687,
+      905
+    ],
+    "option_candidates": [
+      "A",
+      "B",
+      "C",
+      "D"
+    ],
+    "answer_candidates": [
+      "A"
+    ],
+    "note_ocr": "A",
+    "note_text": "A",
+    "image_hash": "2f01c02d0b159bf6da4e4889e03df3175e96b4b7513df1256b23a4cc88143182",
+    "text_hash": "5c2c911f845d6467c134544a4ecc968e813508e1f2945f0fb21246f5ad437554",
+    "issues": []
+  },
+  {
+    "page": 234,
+    "crop": [
+      618,
+      327,
+      1687,
+      905
+    ],
+    "option_candidates": [],
+    "answer_candidates": [
+      "A"
+    ],
+    "note_ocr": "A",
+    "note_text": "",
+    "image_hash": "6d9e2be9f42f01b2034db1deeadc237da3e468872067c818e3198bf0940ca9df",
+    "text_hash": "5a93a6056f4ca4eee717f7eac5db5edba654c67cee61ede98c7a14e0ddf8b928",
+    "issues": [
+      "missing_options",
+      "unconfirmed_answer"
+    ]
+  },
+  {
+    "page": 235,
+    "crop": [
+      618,
+      327,
+      1687,
+      905
+    ],
+    "option_candidates": [
+      "A",
+      "B",
+      "C",
+      "D",
+      "E"
+    ],
+    "answer_candidates": [
+      "E"
+    ],
+    "note_ocr": "E",
+    "note_text": "",
+    "image_hash": "4ea07fd22b467c512585d81ecd14debd755099844cb2546ac2070077c0ead8f4",
+    "text_hash": "24cc8e8e7b71ffd9c4d6d7f7ae3ca0f1aa66ec48d3761e51d64cf9e870cc5bbf",
+    "issues": []
+  },
+  {
+    "page": 236,
+    "crop": [
+      618,
+      327,
+      1687,
+      905
+    ],
+    "option_candidates": [
+      "A",
+      "B",
+      "C",
+      "D"
+    ],
+    "answer_candidates": [
+      "C"
+    ],
+    "note_ocr": "C",
+    "note_text": "",
+    "image_hash": "24443ac3bea7fda83eaf95283053866549b385bf84b2c1e28bbe5cddf2c8e5be",
+    "text_hash": "a071a950a0482f29e76a4bc44fb607ce0bc3895c82454c5a33ecbdff848b4603",
+    "issues": []
+  },
+  {
+    "page": 237,
+    "crop": [
+      618,
+      327,
+      1687,
+      905
+    ],
+    "option_candidates": [
+      "A",
+      "B",
+      "C",
+      "D"
+    ],
+    "answer_candidates": [
+      "A"
+    ],
+    "note_ocr": "A",
+    "note_text": "",
+    "image_hash": "1b43c9355293d1a02cefbea5de0b1a1e3f2fd5bc72e8b6728b9c984d4bae7d5f",
+    "text_hash": "de3af9db96bbacd3df36e3cc7125a9244e146d97a7b01ad94d742770d4e3c2b7",
+    "issues": []
+  },
+  {
+    "page": 238,
+    "crop": [
+      618,
+      327,
+      1687,
+      905
+    ],
+    "option_candidates": [],
+    "answer_candidates": [
+      "C"
+    ],
+    "note_ocr": "C",
+    "note_text": "",
+    "image_hash": "c02e521ca8b78765fe0cdd2333af12e742b304012841f80126dfbe9bd43a7545",
+    "text_hash": "ea02c916238a08a54ec39f70f569f06e9c36dd6a8981bc0ebd48737bc3a5cc7e",
+    "issues": [
+      "missing_options",
+      "unconfirmed_answer"
+    ]
+  },
+  {
+    "page": 239,
+    "crop": [
+      618,
+      327,
+      1687,
+      905
+    ],
+    "option_candidates": [
+      "A",
+      "B",
+      "C",
+      "D"
+    ],
+    "answer_candidates": [
+      "A"
+    ],
+    "note_ocr": "A",
+    "note_text": "",
+    "image_hash": "7c1844cdaf0ebeea59ab06047a23886f91eedbc07e72fc64bda614276a3a4c32",
+    "text_hash": "8ecce8ffa0efe485995e74cd93345d19df6e851c03b278c3f60c0621eb94f142",
+    "issues": []
+  },
+  {
+    "page": 240,
+    "crop": [
+      618,
+      327,
+      1687,
+      905
+    ],
+    "option_candidates": [
+      "A",
+      "B",
+      "C",
+      "D",
+      "E"
+    ],
+    "answer_candidates": [
+      "B"
+    ],
+    "note_ocr": "B",
+    "note_text": "",
+    "image_hash": "681ce9b38a89cd58ca132e6286d81e346560e5a2e606eb950ddc286ba4595e84",
+    "text_hash": "598d695d7e6c1d71279be9ea156e71404873897bb1e5d52871b775f777ca4a52",
+    "issues": []
+  },
+  {
+    "page": 241,
+    "crop": [
+      618,
+      327,
+      1687,
+      905
+    ],
+    "option_candidates": [
+      "A",
+      "B",
+      "C",
+      "D"
+    ],
+    "answer_candidates": [
+      "B"
+    ],
+    "note_ocr": "B",
+    "note_text": "",
+    "image_hash": "fa1646cf380f600c87db4661a60acb12d522d435d1c75492cef3e4a4bc46609f",
+    "text_hash": "a749164d0459396d90e55e644d383db59df8f2f28dbd7e06cce31c7289147ef5",
+    "issues": []
+  },
+  {
+    "page": 242,
+    "crop": [
+      618,
+      327,
+      1687,
+      905
+    ],
+    "option_candidates": [
+      "A",
+      "B",
+      "C",
+      "D",
+      "E"
+    ],
+    "answer_candidates": [
+      "B"
+    ],
+    "note_ocr": "B",
+    "note_text": "",
+    "image_hash": "2a0b8654df809f08500b0cf070281b7276e7274126ebcf6e99291e8bef8954ec",
+    "text_hash": "9851dd91c8a6e66d3e758f5aa6ea1936d23eae7ed15fc0bad4fb9266fbf83c2c",
+    "issues": []
+  },
+  {
+    "page": 243,
+    "crop": [
+      618,
+      327,
+      1687,
+      905
+    ],
+    "option_candidates": [
+      "A",
+      "B",
+      "C",
+      "D",
+      "E"
+    ],
+    "answer_candidates": [
+      "B"
+    ],
+    "note_ocr": "B",
+    "note_text": "",
+    "image_hash": "f0dfc936a3886d95a10bc20fd6c10d8fb06c31689969ac5971e9f716c7a882b4",
+    "text_hash": "90a2018b7d07159ecbddcfaacf5c5032c8a2cbff815247eba167a759e443ac31",
+    "issues": []
+  },
+  {
+    "page": 244,
+    "crop": [
+      618,
+      327,
+      1687,
+      905
+    ],
+    "option_candidates": [],
+    "answer_candidates": [
+      "C"
+    ],
+    "note_ocr": "C",
+    "note_text": "",
+    "image_hash": "1f052214e4be8b927bb2efb44179e11713fa61385e685de3a52faf506db79721",
+    "text_hash": "591f9a8fdd97ca2d4c6488cdba34795224eb85430aa552afa2186891f3d5be4b",
+    "issues": [
+      "missing_options",
+      "incomplete_source_image",
+      "unconfirmed_answer"
+    ]
+  },
+  {
+    "page": 245,
+    "crop": [
+      618,
+      327,
+      1687,
+      905
+    ],
+    "option_candidates": [
+      "A",
+      "B",
+      "C"
+    ],
+    "answer_candidates": [
+      "C"
+    ],
+    "note_ocr": "C",
+    "note_text": "",
+    "image_hash": "c0b7f19465f9a6dd7b658ce257ff8923787f5c932ec5f79ef93ac8f2e9161406",
+    "text_hash": "8019b58b38668fa5fe314f7449a3565a8c14abfd57b22e259ee990b9249d7d96",
+    "issues": []
+  },
+  {
+    "page": 246,
+    "crop": [
+      618,
+      327,
+      1687,
+      905
+    ],
+    "option_candidates": [
+      "A",
+      "B",
+      "C",
+      "D"
+    ],
+    "answer_candidates": [
+      "A"
+    ],
+    "note_ocr": "A",
+    "note_text": "",
+    "image_hash": "7e31ab0d364ac01dd3f63ded2b3c53e550554c6374b6bc4d48953e3819b89fc3",
+    "text_hash": "7b053395772f3f4dd9ed9e8d4ac6b1241735bb3aabba3104003ebcca8f1e9a99",
+    "issues": [
+      "incomplete_source_image"
+    ]
+  },
+  {
+    "page": 247,
+    "crop": [
+      618,
+      327,
+      1687,
+      905
+    ],
+    "option_candidates": [],
+    "answer_candidates": [
+      "D"
+    ],
+    "note_ocr": "D",
+    "note_text": "",
+    "image_hash": "f455d6fecc73e6d4b7c631e5b4eeff9b541cc457acd89b393dee1f994e49120b",
+    "text_hash": "d4dacdf49ebe4234beef281ef383afb65e6cf88f8f9feca9e61790b0d5b315f8",
+    "issues": [
+      "missing_options",
+      "unconfirmed_answer"
+    ]
+  },
+  {
+    "page": 248,
+    "crop": [
+      618,
+      327,
+      1687,
+      905
+    ],
+    "option_candidates": [
+      "A",
+      "B",
+      "C",
+      "D"
+    ],
+    "answer_candidates": [
+      "A"
+    ],
+    "note_ocr": "A",
+    "note_text": "",
+    "image_hash": "f7b768ebfa2e0540bdb1f676b25d11e11baf0b5c7ba01e77e02ffa28a4b7df01",
+    "text_hash": "e1af203b4e223b1ca8162880194324c85be5cd7a0729290d461a7f1f1fd18de7",
+    "issues": []
+  },
+  {
+    "page": 249,
+    "crop": [
+      618,
+      327,
+      1687,
+      905
+    ],
+    "option_candidates": [
+      "A",
+      "B",
+      "C",
+      "D"
+    ],
+    "answer_candidates": [
+      "C"
+    ],
+    "note_ocr": "C",
+    "note_text": "",
+    "image_hash": "b7b607d165c73783aed7ff9705b9c938c17cd34f3c1df3b08d878c6ec358e5c2",
+    "text_hash": "9ca09cfe247433e4843fda433ac139730560bbaee51854c828622bfc914612e5",
+    "issues": []
+  },
+  {
+    "page": 250,
+    "crop": [
+      618,
+      327,
+      1687,
+      905
+    ],
+    "option_candidates": [
+      "A",
+      "B",
+      "C",
+      "D"
+    ],
+    "answer_candidates": [
+      "C"
+    ],
+    "note_ocr": "C",
+    "note_text": "",
+    "image_hash": "950d8bf34a6646e9bcf507f316e7854cefe4adc2c3911f4d5b2a6911e105ce8f",
+    "text_hash": "db9f0a5b26c6540898190cbafe6e4e9386506bf880e5cc82a06f6dd8a650a28e",
+    "issues": []
+  },
+  {
+    "page": 251,
+    "crop": [
+      618,
+      327,
+      1687,
+      905
+    ],
+    "option_candidates": [
+      "A",
+      "B",
+      "C",
+      "D"
+    ],
+    "answer_candidates": [
+      "C"
+    ],
+    "note_ocr": "C",
+    "note_text": "",
+    "image_hash": "bb2bb72b85f80cd9def572d043ac453c6bfaf2be2f302d0732fbed7c47db3aa1",
+    "text_hash": "6e996e7951574a658e65569007516d2508b646536b3a2c07970a738be114c728",
+    "issues": []
+  },
+  {
+    "page": 252,
+    "crop": [
+      618,
+      327,
+      1687,
+      905
+    ],
+    "option_candidates": [
+      "A",
+      "B",
+      "C",
+      "D"
+    ],
+    "answer_candidates": [
+      "B"
+    ],
+    "note_ocr": "B",
+    "note_text": "",
+    "image_hash": "f4cee52d27c4de38a439ba4f08b1a322d26f9be943e75ea2717a3ecaaccd47d9",
+    "text_hash": "d12778a8bff83e1ecf95aa13985e161a22f061e78a9b7c5e7035f5a49eb50c25",
+    "issues": []
+  },
+  {
+    "page": 253,
+    "crop": [
+      618,
+      327,
+      1687,
+      905
+    ],
+    "option_candidates": [
+      "A",
+      "B",
+      "C",
+      "D"
+    ],
+    "answer_candidates": [
+      "C"
+    ],
+    "note_ocr": "C",
+    "note_text": "",
+    "image_hash": "96c7106dce864224eef0ae4390bc3ab82fdb6c83f700d36e8def7279255f1161",
+    "text_hash": "735859852fdedcbf9fa5eec31b0b31b7a3122e12504c9334a60f95e403426db4",
+    "issues": []
+  },
+  {
+    "page": 254,
+    "crop": [
+      618,
+      327,
+      1687,
+      905
+    ],
+    "reason": "blank_or_divider"
+  },
+  {
+    "page": 255,
+    "crop": [
+      618,
+      327,
+      1687,
+      905
+    ],
+    "option_candidates": [
+      "A",
+      "B",
+      "C",
+      "D"
+    ],
+    "answer_candidates": [
+      "B"
+    ],
+    "note_ocr": "B",
+    "note_text": "",
+    "image_hash": "bce54f8b61740881f497e6346aa6732780fa2889b822756afc4d2690f13185d1",
+    "text_hash": "6d7a340d8ceb917cb759324846c6b19d2ef0eb221fb5788e1a84a0e3f3144e91",
+    "issues": []
+  },
+  {
+    "page": 256,
+    "crop": [
+      618,
+      327,
+      1687,
+      905
+    ],
+    "option_candidates": [
+      "A",
+      "B",
+      "C",
+      "D"
+    ],
+    "answer_candidates": [
+      "B"
+    ],
+    "note_ocr": "B",
+    "note_text": "",
+    "image_hash": "78f2d188a9ac4b481e19aebee66249e35defd1f6a85baaace75b212cde159061",
+    "text_hash": "90289eb03cfe7af1f67f5e6e1d3fe031495f7558586f1d30a23640570d8bae32",
+    "issues": []
+  },
+  {
+    "page": 257,
+    "crop": [
+      618,
+      327,
+      1687,
+      905
+    ],
+    "option_candidates": [
+      "A",
+      "B",
+      "C",
+      "D"
+    ],
+    "answer_candidates": [
+      "A"
+    ],
+    "note_ocr": "A",
+    "note_text": "A",
+    "image_hash": "769cb6e3b86c407daffc45f2899ddadb362ac46f2d8c4e3c27ddf67f4ae02585",
+    "text_hash": "d7112fd60c99cf9ed2716f7c8f5fd34966b3cda796fd2908fa63cd9ce6c18426",
+    "issues": []
+  },
+  {
+    "page": 258,
+    "crop": [
+      618,
+      327,
+      1687,
+      905
+    ],
+    "option_candidates": [
+      "A",
+      "B",
+      "C",
+      "D"
+    ],
+    "answer_candidates": [
+      "A"
+    ],
+    "note_ocr": "A",
+    "note_text": "",
+    "image_hash": "0c0f8d60fafd80ca5603b42b97cb686ea45ef42634d757c1fc6bc6c7370981d0",
+    "text_hash": "eac8fb864ec94e158a249e9b07d28ad60ce1db94aa5cf77513b142cc772bc937",
+    "issues": []
+  },
+  {
+    "page": 259,
+    "crop": [
+      618,
+      327,
+      1687,
+      905
+    ],
+    "option_candidates": [
+      "A",
+      "B",
+      "C",
+      "D"
+    ],
+    "answer_candidates": [
+      "B"
+    ],
+    "note_ocr": "B",
+    "note_text": "",
+    "image_hash": "d6cc6d23192f1823b16a0c250bde41cd9e3babb2cc065a054287da349cc1c035",
+    "text_hash": "224ac93027e76b7b52401bcf7cc6bfb2348a43d35799390186461221b0ec865d",
+    "issues": []
+  },
+  {
+    "page": 260,
+    "crop": [
+      618,
+      327,
+      1687,
+      905
+    ],
+    "option_candidates": [
+      "A",
+      "B",
+      "C",
+      "D"
+    ],
+    "answer_candidates": [
+      "A"
+    ],
+    "note_ocr": "A",
+    "note_text": "",
+    "image_hash": "6da5079ef6ec56a53862178fc3d42cf986eab4eea8117ec181c2479c70e1ef15",
+    "text_hash": "f735ecb0d1c3eb449d4bbca78274807422575c76f811adeaf8734c4cca535fb9",
+    "issues": []
+  },
+  {
+    "page": 261,
+    "crop": [
+      618,
+      327,
+      1687,
+      905
+    ],
+    "option_candidates": [
+      "A",
+      "B",
+      "C",
+      "D"
+    ],
+    "answer_candidates": [
+      "B"
+    ],
+    "note_ocr": "B",
+    "note_text": "",
+    "image_hash": "968ea11bf640359ec162487f67ffead20ebc245f857b009c953ff63bda3c7a33",
+    "text_hash": "1687325e22e892cafb8725a9b6575b208c62637602dba0172e92854e9e2744f3",
+    "issues": []
+  },
+  {
+    "page": 262,
+    "crop": [
+      618,
+      327,
+      1687,
+      905
+    ],
+    "option_candidates": [
+      "A",
+      "B",
+      "C",
+      "D"
+    ],
+    "answer_candidates": [
+      "C"
+    ],
+    "note_ocr": "C",
+    "note_text": "",
+    "image_hash": "a218e1de9ccc7106f84d5ef4a6b98e6b7a2f513fae6bad5ed8e88f7b05899fc2",
+    "text_hash": "68ba0a2d6cf76bcfaf00e9132d4affade1e3c54c039237bc3a94681958ef87c5",
+    "issues": []
+  },
+  {
+    "page": 263,
+    "crop": [
+      618,
+      327,
+      1687,
+      905
+    ],
+    "option_candidates": [
+      "A",
+      "B",
+      "C",
+      "D"
+    ],
+    "answer_candidates": [
+      "A"
+    ],
+    "note_ocr": "A",
+    "note_text": "",
+    "image_hash": "7383ea1407234aaab6f647c5ea2a36759debcee689e12059d75bd5e9ab15dd00",
+    "text_hash": "a0d47a09d902ab8b6479d09f22041cb9deb0ad1c353b856cec5a63f07c6454b7",
+    "issues": []
+  },
+  {
+    "page": 264,
+    "crop": [
+      618,
+      327,
+      1687,
+      905
+    ],
+    "option_candidates": [
+      "A",
+      "B",
+      "C",
+      "D"
+    ],
+    "answer_candidates": [
+      "B"
+    ],
+    "note_ocr": "B",
+    "note_text": "",
+    "image_hash": "5f43300cda54eb0581cee1167312bd18cebef82d2d2663084591b005c66bd7cf",
+    "text_hash": "b8a03990a04d51cfcda1e3329519ccac75d623b0b958d48f12ea5bc1e1dd7345",
+    "issues": []
+  },
+  {
+    "page": 265,
+    "crop": [
+      618,
+      327,
+      1687,
+      905
+    ],
+    "option_candidates": [
+      "A",
+      "B",
+      "C",
+      "D"
+    ],
+    "answer_candidates": [
+      "B"
+    ],
+    "note_ocr": "B",
+    "note_text": "",
+    "image_hash": "3a351dd0287fbbd40e47a4bda56ac5d831d9ede22ba4260b93d79b34730fe3f2",
+    "text_hash": "5c93251e276aa3c8df8d7f86bc8546c9325249ebf167309eb0fc8512e5f80738",
+    "issues": []
+  },
+  {
+    "page": 266,
+    "crop": [
+      618,
+      327,
+      1687,
+      905
+    ],
+    "option_candidates": [
+      "A",
+      "B",
+      "C",
+      "D"
+    ],
+    "answer_candidates": [
+      "B"
+    ],
+    "note_ocr": "B",
+    "note_text": "",
+    "image_hash": "28dd2115f3677d9501fe28e8972891e1e6c0075bc210bc0c1e87063ed6723a9f",
+    "text_hash": "1d02286cca43b73e82ba7d250ea738180f37a3378f7054f88b0c09e03ffeae3d",
+    "issues": []
+  },
+  {
+    "page": 267,
+    "crop": [
+      618,
+      327,
+      1687,
+      905
+    ],
+    "option_candidates": [
+      "A",
+      "B",
+      "C",
+      "D"
+    ],
+    "answer_candidates": [
+      "B"
+    ],
+    "note_ocr": "B",
+    "note_text": "",
+    "image_hash": "631ca0782aa17b34230519d3d4da7940f5107dee52c9b2601994a6c3df3a5a12",
+    "text_hash": "a374973b1e078580fc0939e942e825132275f2ec17568ec6c99cb3713e37002f",
+    "issues": []
+  },
+  {
+    "page": 268,
+    "crop": [
+      618,
+      327,
+      1687,
+      905
+    ],
+    "option_candidates": [
+      "A",
+      "B",
+      "C",
+      "D"
+    ],
+    "answer_candidates": [
+      "B"
+    ],
+    "note_ocr": "B",
+    "note_text": "",
+    "image_hash": "7a8ae11846eb9de87393c19d7f0dd4d8d49872b5ce088de01dc431989065fa6f",
+    "text_hash": "c45a544dd4069287dd33a63790d4008535fad134b314e1547d3c68be550cc75c",
+    "issues": []
+  },
+  {
+    "page": 269,
+    "crop": [
+      618,
+      327,
+      1687,
+      905
+    ],
+    "option_candidates": [
+      "A",
+      "B",
+      "C",
+      "D"
+    ],
+    "answer_candidates": [
+      "C"
+    ],
+    "note_ocr": "C",
+    "note_text": "",
+    "image_hash": "a5d7898dbe3cc6b89e3dea8d4d5fe5f9944ff3390b801b3d0f28bac7d0823464",
+    "text_hash": "b760f1edd7bbd5cc47fbad290ac26280389dc2f733aa6a2d1f259237cde3c414",
+    "issues": []
+  },
+  {
+    "page": 270,
+    "crop": [
+      618,
+      327,
+      1687,
+      905
+    ],
+    "option_candidates": [
+      "A",
+      "B",
+      "C",
+      "D"
+    ],
+    "answer_candidates": [
+      "A"
+    ],
+    "note_ocr": "A",
+    "note_text": "",
+    "image_hash": "97a0d88cbf0fcb12c36d9066de6f27297f27a348d48b60a1f20b4d537a43d6cb",
+    "text_hash": "7282840c793beacb07d569cabc5be940e01b20d09031cebd811d1252aa7b34d1",
+    "issues": []
+  },
+  {
+    "page": 271,
+    "crop": [
+      618,
+      327,
+      1687,
+      905
+    ],
+    "option_candidates": [
+      "A",
+      "B",
+      "C",
+      "D"
+    ],
+    "answer_candidates": [
+      "A"
+    ],
+    "note_ocr": "A",
+    "note_text": "",
+    "image_hash": "f850b9b0aaff8a32b853ab187e432ddd7410605aaf363a6aa2e2767b503ec206",
+    "text_hash": "a188f179b069f87606a8f6d72ef2b2887fa0f28359eee42ff1521e8897a88c2c",
+    "issues": []
+  },
+  {
+    "page": 272,
+    "crop": [
+      618,
+      327,
+      1687,
+      905
+    ],
+    "option_candidates": [
+      "A",
+      "B",
+      "C",
+      "D"
+    ],
+    "answer_candidates": [
+      "B"
+    ],
+    "note_ocr": "B",
+    "note_text": "B",
+    "image_hash": "39d7acf2669299b68cf5691e3b7842dd83be53db87438415896e939d81c3389b",
+    "text_hash": "fceab8aa93ad653058912bec24b8cbde0417e534641bd58ddf06bb92c888ddf6",
+    "issues": []
+  },
+  {
+    "page": 273,
+    "crop": [
+      618,
+      327,
+      1687,
+      905
+    ],
+    "option_candidates": [
+      "A",
+      "B",
+      "C",
+      "D"
+    ],
+    "answer_candidates": [
+      "B"
+    ],
+    "note_ocr": "B",
+    "note_text": "",
+    "image_hash": "c5323c7d067006b6fcabfddfafeda8c9172bfe0df4b3cdd5656c8933509e3bc3",
+    "text_hash": "74efd471017914098979ceea1362a794ac59b3b948477c5fa8e59cdff73a5448",
+    "issues": []
+  },
+  {
+    "page": 274,
+    "crop": [
+      618,
+      327,
+      1687,
+      905
+    ],
+    "option_candidates": [
+      "A",
+      "B",
+      "C",
+      "D"
+    ],
+    "answer_candidates": [
+      "B"
+    ],
+    "note_ocr": "B",
+    "note_text": "",
+    "image_hash": "9ba007cc48710ea7075ea1ef3326b0a5f044028a961746eb4c7b955dee5025c2",
+    "text_hash": "56a97d243973c859e00dfb48f87a2ebdc40d4014a6dd324ed80d5f326c900a2f",
+    "issues": []
+  },
+  {
+    "page": 275,
+    "crop": [
+      618,
+      327,
+      1687,
+      905
+    ],
+    "option_candidates": [
+      "A",
+      "B",
+      "C",
+      "D"
+    ],
+    "answer_candidates": [
+      "B"
+    ],
+    "note_ocr": "B",
+    "note_text": "",
+    "image_hash": "309b45a77801ea30b91042dcaffa685d48cb30d763963a7891ac47f04720553c",
+    "text_hash": "05ff6a17a8cb27dd01461f0fcf64f9626ee1e1180b40a05cb854b7348a0cd132",
+    "issues": []
+  },
+  {
+    "page": 276,
+    "crop": [
+      618,
+      327,
+      1687,
+      905
+    ],
+    "option_candidates": [
+      "A",
+      "B",
+      "C",
+      "D"
+    ],
+    "answer_candidates": [
+      "A"
+    ],
+    "note_ocr": "A",
+    "note_text": "",
+    "image_hash": "8e2b45c5188af83839b743b3684135b6612e0ac9066023ad430932b1da447e6f",
+    "text_hash": "92fda4a78eb30c7533ce5300ab1af8902d58f0517670ae2405fd5dfa8e3680c8",
+    "issues": []
+  },
+  {
+    "page": 277,
+    "crop": [
+      618,
+      327,
+      1687,
+      905
+    ],
+    "option_candidates": [
+      "A",
+      "B",
+      "C",
+      "D"
+    ],
+    "answer_candidates": [
+      "B"
+    ],
+    "note_ocr": "B",
+    "note_text": "",
+    "image_hash": "a1fb77434064c5df95da8b6e500226c1c0dae3b078bffd3ea4798e70aebdb8e9",
+    "text_hash": "fc12713cf96c334870167c72531c584646e3be2c6dbeca5c0332c8ba27de3b3a",
+    "issues": []
+  },
+  {
+    "page": 278,
+    "crop": [
+      618,
+      327,
+      1687,
+      905
+    ],
+    "option_candidates": [
+      "A",
+      "B",
+      "C",
+      "D"
+    ],
+    "answer_candidates": [
+      "A"
+    ],
+    "note_ocr": "A",
+    "note_text": "",
+    "image_hash": "e882bb117f6529bfd3297800e68377dc95886ff9642e8595889597f6f790b494",
+    "text_hash": "2d748013180cae8988e00ba8ec8a9d6faba79ab21b9741967d6541e8cf71635b",
+    "issues": []
+  },
+  {
+    "page": 279,
+    "crop": [
+      618,
+      327,
+      1687,
+      905
+    ],
+    "option_candidates": [
+      "A",
+      "B",
+      "C",
+      "D"
+    ],
+    "answer_candidates": [
+      "B"
+    ],
+    "note_ocr": "B",
+    "note_text": "",
+    "image_hash": "89e784ac6616a969438c09831f0b78881b5e1ad87e2c0f229b07da7822b79bdc",
+    "text_hash": "220a93f65ba9ecafc4e83dfea34e0f71f514c39896e26942766c09173ea2be71",
+    "issues": []
+  },
+  {
+    "page": 280,
+    "crop": [
+      618,
+      327,
+      1687,
+      905
+    ],
+    "option_candidates": [
+      "A",
+      "B",
+      "C",
+      "D"
+    ],
+    "answer_candidates": [
+      "D"
+    ],
+    "note_ocr": "> > = a a",
+    "note_text": "D \nLy do chinh dé kiém tht phan mém truéc khi phat hanh [a gi?",
+    "image_hash": "ec8325b217b1817db8d3e1e83db467b1d778952d0383866629d7e358953cf474",
+    "text_hash": "b48324b095eeae14d11b3641e1b98fb86a5fdfb62c2a6471f4a1d404b6fd34f4",
+    "issues": []
+  },
+  {
+    "page": 281,
+    "crop": [
+      618,
+      327,
+      1687,
+      905
+    ],
+    "option_candidates": [
+      "A",
+      "B",
+      "C",
+      "D",
+      "E"
+    ],
+    "answer_candidates": [
+      "E"
+    ],
+    "note_ocr": "E",
+    "note_text": "",
+    "image_hash": "f4f7cc9cad8931345e67f05b9cd02a0ded0f8bd2cec2fb67359821c35592065b",
+    "text_hash": "17c9ff3b64710bef81cfd49de20fd169a0c6cf9c96ce8a69a44ea89422f3e1f0",
+    "issues": []
+  },
+  {
+    "page": 282,
+    "crop": [
+      618,
+      327,
+      1687,
+      905
+    ],
+    "option_candidates": [
+      "A",
+      "B",
+      "C",
+      "D"
+    ],
+    "answer_candidates": [
+      "B"
+    ],
+    "note_ocr": "B",
+    "note_text": "",
+    "image_hash": "7e7fb84702cd6acc9e584b9bd0eeafc1221f03f3760fbb353aae2e7f6768d5ea",
+    "text_hash": "b5bf837c97f6796efb055071d40a6085a6d882f554fde543ef3af5b999723ad4",
+    "issues": []
+  },
+  {
+    "page": 283,
+    "crop": [
+      618,
+      327,
+      1687,
+      905
+    ],
+    "option_candidates": [
+      "A",
+      "B",
+      "C",
+      "D"
+    ],
+    "answer_candidates": [
+      "B"
+    ],
+    "note_ocr": "B",
+    "note_text": "",
+    "image_hash": "db6f3de249048d569a7f03ae4b5a48a051f5ba53b030055a8efe6cc1a697682e",
+    "text_hash": "058c4889d750db7979e94c7c9361d80065e0a0879bd51beb805001d3b8d41611",
+    "issues": []
+  },
+  {
+    "page": 284,
+    "crop": [
+      618,
+      327,
+      1687,
+      905
+    ],
+    "option_candidates": [
+      "A",
+      "B",
+      "C",
+      "D"
+    ],
+    "answer_candidates": [
+      "B"
+    ],
+    "note_ocr": "B",
+    "note_text": "",
+    "image_hash": "6c6e3c591866f432ef90e830ea1813943beb319a55573575b10d2ea68fa96955",
+    "text_hash": "070c74b42e8dd3d478016f1395c57d1df16c0171493f3302f390cdb9ab9a246c",
+    "issues": []
+  },
+  {
+    "page": 285,
+    "crop": [
+      618,
+      327,
+      1687,
+      905
+    ],
+    "option_candidates": [
+      "A",
+      "B",
+      "C",
+      "D"
+    ],
+    "answer_candidates": [
+      "B"
+    ],
+    "note_ocr": "B",
+    "note_text": "",
+    "image_hash": "875c3d59277a1ee97b3b5be652855423a22b3ef2aa75ff8c464e460fa919ee2e",
+    "text_hash": "02cc0e15f28dd0fe1915759ea60e2fc1f85ad561747371a8a0a1a0f77b547d44",
+    "issues": []
+  },
+  {
+    "page": 286,
+    "crop": [
+      618,
+      327,
+      1687,
+      905
+    ],
+    "option_candidates": [
+      "A",
+      "B",
+      "C",
+      "D"
+    ],
+    "answer_candidates": [
+      "C"
+    ],
+    "note_ocr": "C",
+    "note_text": "",
+    "image_hash": "c9b3aab64969b29cc838cc2f00065ba27b7937bd919e919616579d2cd6c29254",
+    "text_hash": "7e8a05010e515adff9f37545ea7e9d208de186997a7339bbdcc6363926f9d6e6",
+    "issues": []
+  },
+  {
+    "page": 287,
+    "crop": [
+      618,
+      327,
+      1687,
+      905
+    ],
+    "option_candidates": [
+      "A",
+      "B",
+      "C",
+      "D"
+    ],
+    "answer_candidates": [
+      "B"
+    ],
+    "note_ocr": "B",
+    "note_text": "B",
+    "image_hash": "9e82eb1a593904f84e3fab40beee660192a30bd158409671eaccacf68e84ee0f",
+    "text_hash": "2ee62a165888b7aef16e597eff0482e41d258ef21984b70d953c8c5e3f077f5a",
+    "issues": []
+  },
+  {
+    "page": 288,
+    "crop": [
+      618,
+      327,
+      1687,
+      905
+    ],
+    "option_candidates": [
+      "A",
+      "B",
+      "C",
+      "D"
+    ],
+    "answer_candidates": [
+      "D"
+    ],
+    "note_ocr": "D",
+    "note_text": "",
+    "image_hash": "7497ea91c4be8aa397e9424fa1f837237373302db17cc595bcc957aad3ffba98",
+    "text_hash": "f1f40bed4736a4a5d7f9687c96a3720aca8660cd137aeb9a790081c3cd4a156f",
+    "issues": []
+  },
+  {
+    "page": 289,
+    "crop": [
+      618,
+      327,
+      1687,
+      905
+    ],
+    "option_candidates": [
+      "A",
+      "B",
+      "C",
+      "D"
+    ],
+    "answer_candidates": [
+      "A"
+    ],
+    "note_ocr": "A",
+    "note_text": "",
+    "image_hash": "ca9a6ab49e81d1c5924f04d7f95e45ed9fc615a9a34d4494d75581ec5faf4109",
+    "text_hash": "216ecda83130f897eaf762dc5b7ff37289f486734b73a66f7a5584c803f61c8f",
+    "issues": []
+  },
+  {
+    "page": 290,
+    "crop": [
+      618,
+      327,
+      1687,
+      905
+    ],
+    "option_candidates": [
+      "A",
+      "B",
+      "C",
+      "D"
+    ],
+    "answer_candidates": [
+      "D"
+    ],
+    "note_ocr": "D",
+    "note_text": "",
+    "image_hash": "37f8f2b42228150cd7c9557819e41da1c374ed585c8faf71c3f8034a61dc393b",
+    "text_hash": "c25faaacc2b99cfe0e47bcf7d114187370ab7cdf814bfd2b892a5282cc38dd89",
+    "issues": []
+  },
+  {
+    "page": 291,
+    "crop": [
+      618,
+      327,
+      1687,
+      905
+    ],
+    "option_candidates": [
+      "A",
+      "B",
+      "C",
+      "D"
+    ],
+    "answer_candidates": [
+      "C"
+    ],
+    "note_ocr": "C",
+    "note_text": "",
+    "image_hash": "26d32bcec922ab83f88b135dc981d24a9b2904d32783a2812acd9d2afcc75270",
+    "text_hash": "269c389b3733884c489b72967f38e3835e097ba166c26de687b3c2c00f9ac61e",
+    "issues": []
+  },
+  {
+    "page": 292,
+    "crop": [
+      618,
+      327,
+      1687,
+      905
+    ],
+    "option_candidates": [
+      "A",
+      "B",
+      "C",
+      "D"
+    ],
+    "answer_candidates": [
+      "A"
+    ],
+    "note_ocr": "A",
+    "note_text": "",
+    "image_hash": "f997b8f987ce657b4f2238cbd722141f93ada709be23dd0cccbdaf0c732dadc1",
+    "text_hash": "f9667b926110400e42c049ba2f4d2ff7e1461f11a24d870d2b7bd9890379ed1a",
+    "issues": []
+  },
+  {
+    "page": 293,
+    "crop": [
+      618,
+      327,
+      1687,
+      905
+    ],
+    "option_candidates": [
+      "A",
+      "B",
+      "C",
+      "D"
+    ],
+    "answer_candidates": [
+      "D"
+    ],
+    "note_ocr": "D",
+    "note_text": "",
+    "image_hash": "df5bfbe9647e5578b3f343f8ab82a06c33f101f0ac7919ae361f193d5f40989f",
+    "text_hash": "968039fc86a286719e313404a9539d1716603ef9bb0e2e75d39fdd807a81bf6d",
+    "issues": []
+  },
+  {
+    "page": 294,
+    "crop": [
+      618,
+      327,
+      1687,
+      905
+    ],
+    "option_candidates": [
+      "A",
+      "B",
+      "C",
+      "D"
+    ],
+    "answer_candidates": [
+      "D"
+    ],
+    "note_ocr": "D",
+    "note_text": "",
+    "image_hash": "1ec471ebec1a83e7660938212604bf4c2a42ef071a0efdd0a13d3c28e383ede1",
+    "text_hash": "ced2ed97cedcfc7ff239cdfa73d52a0bc271537daa2ab61f9dba25f47737133d",
+    "issues": []
+  },
+  {
+    "page": 295,
+    "crop": [
+      618,
+      327,
+      1687,
+      905
+    ],
+    "option_candidates": [
+      "A",
+      "B",
+      "C",
+      "D"
+    ],
+    "answer_candidates": [
+      "D"
+    ],
+    "note_ocr": "D",
+    "note_text": "",
+    "image_hash": "673a7b757267198c8b2ff6842ba29f03fa48898c9c931faefd1db5e6fc1cd22f",
+    "text_hash": "1f1dd6fa6137df9084971cd8e5dc2d6a716767fa0325d9647a21581a4b36d902",
+    "issues": []
+  },
+  {
+    "page": 296,
+    "crop": [
+      618,
+      327,
+      1687,
+      905
+    ],
+    "option_candidates": [
+      "A",
+      "B",
+      "C",
+      "D"
+    ],
+    "answer_candidates": [
+      "C"
+    ],
+    "note_ocr": "C",
+    "note_text": "",
+    "image_hash": "355ab9aee8047d5ac8824d27828e042ae2e71a54b493e327701ef26d853a3c0d",
+    "text_hash": "b00c9323c060dfa8a19cb99184b0638726ec542cc0f43a76c01d8071064bc3d8",
+    "issues": []
+  },
+  {
+    "page": 297,
+    "crop": [
+      618,
+      327,
+      1687,
+      905
+    ],
+    "option_candidates": [
+      "A",
+      "B",
+      "C",
+      "D"
+    ],
+    "answer_candidates": [
+      "B"
+    ],
+    "note_ocr": "B",
+    "note_text": "",
+    "image_hash": "57c3a17de88ac6296d2d35d46266608a4171ff6779b6ae0e9f464b7d6b83e463",
+    "text_hash": "6f68d11f8022d2370c16fc2e66ce07a95242750afd33fa10ab0fe57650b30f57",
+    "issues": []
+  },
+  {
+    "page": 298,
+    "crop": [
+      618,
+      327,
+      1687,
+      905
+    ],
+    "option_candidates": [
+      "A",
+      "B",
+      "C",
+      "D"
+    ],
+    "answer_candidates": [
+      "B"
+    ],
+    "note_ocr": "B",
+    "note_text": "",
+    "image_hash": "677ac8de2c2c97328475001f4cdd05f2910529b680a06c1c84d365c145f4438d",
+    "text_hash": "7467fefb54b778a1a4ea5efc2be476cf7c976681713bbb505b7184a5aa8247b6",
+    "issues": []
+  },
+  {
+    "page": 299,
+    "crop": [
+      618,
+      327,
+      1687,
+      905
+    ],
+    "option_candidates": [
+      "A",
+      "B",
+      "C",
+      "D"
+    ],
+    "answer_candidates": [
+      "A"
+    ],
+    "note_ocr": "A",
+    "note_text": "",
+    "image_hash": "3c23be50e52d92cccf78e7c9fd0b98ab7c279484feb1d97b8904dc43f7aca8e6",
+    "text_hash": "46f47b91ac5aad8b8ffe7979be492a2734a310d53ace9c30ccaedd322bc4ab50",
+    "issues": []
+  },
+  {
+    "page": 300,
+    "crop": [
+      618,
+      327,
+      1687,
+      905
+    ],
+    "option_candidates": [
+      "A",
+      "B",
+      "C",
+      "D"
+    ],
+    "answer_candidates": [
+      "C"
+    ],
+    "note_ocr": "C",
+    "note_text": "",
+    "image_hash": "4554a55dff64b8401b76128f8e0cfbe11edfc11d174b8a7d78f44dd8c5e11b03",
+    "text_hash": "5b258182bcba21360c93eccfca5274940895efef57a2c6fdb30cb9434b9ec2ba",
+    "issues": []
+  },
+  {
+    "page": 301,
+    "crop": [
+      618,
+      327,
+      1687,
+      905
+    ],
+    "option_candidates": [
+      "A",
+      "B",
+      "C",
+      "D"
+    ],
+    "answer_candidates": [
+      "C"
+    ],
+    "note_ocr": "C",
+    "note_text": "",
+    "image_hash": "07dba01bc494c595a98ab7c1af91b1f19e2654a011b00c4f3b0f0f4543687864",
+    "text_hash": "7585c8db8b3deb650738698ee75cab46e6dc132141a5ec0366d68721ff281c01",
+    "issues": []
+  },
+  {
+    "page": 302,
+    "crop": [
+      618,
+      327,
+      1687,
+      905
+    ],
+    "option_candidates": [
+      "A",
+      "B",
+      "C",
+      "D"
+    ],
+    "answer_candidates": [
+      "C"
+    ],
+    "note_ocr": "C",
+    "note_text": "",
+    "image_hash": "61695b72c5487f41c7b6c5794cde19097d50873c480db1aa9a8051181fbab248",
+    "text_hash": "6020c9deee70fcfcdda5ef21b3fe37c80f7b87ddfed2cfc138ce973dee599cc5",
+    "issues": []
+  },
+  {
+    "page": 303,
+    "crop": [
+      618,
+      327,
+      1687,
+      905
+    ],
+    "option_candidates": [
+      "A",
+      "B",
+      "C",
+      "D"
+    ],
+    "answer_candidates": [
+      "C"
+    ],
+    "note_ocr": "C",
+    "note_text": "",
+    "image_hash": "b0c4ad722f77da0b94f74db3d01ee719cb362a9d84d734385acf1453c775b638",
+    "text_hash": "0b901826005f59b17ba4f5fd51f753a264621a571f5fc621d4b8e9ba251b00e6",
+    "issues": []
+  },
+  {
+    "page": 304,
+    "crop": [
+      618,
+      327,
+      1687,
+      905
+    ],
+    "option_candidates": [
+      "A",
+      "B",
+      "C",
+      "D"
+    ],
+    "answer_candidates": [
+      "B"
+    ],
+    "note_ocr": "B",
+    "note_text": "",
+    "image_hash": "69bb830c768ed3236d73b9cf8a1843283b1e7b86aa3718ae37c3f4a172af94f2",
+    "text_hash": "cb309f53cdac29319c17d5690c8da9d30506ba1bc792cd240db0de865c22acd1",
+    "issues": []
+  },
+  {
+    "page": 305,
+    "crop": [
+      618,
+      327,
+      1687,
+      905
+    ],
+    "option_candidates": [
+      "A",
+      "B",
+      "C",
+      "D"
+    ],
+    "answer_candidates": [
+      "A",
+      "B",
+      "D"
+    ],
+    "note_ocr": "ABD",
+    "note_text": "",
+    "image_hash": "97a49beca8fdecd1567ceda0ac6bba7c672996b08616b1b6370ae4b4f1047ea7",
+    "text_hash": "b2920805ac754151d86d3ea516609279c9bad65ef338b850458da208dd88e3d4",
+    "issues": []
+  },
+  {
+    "page": 306,
+    "crop": [
+      618,
+      327,
+      1687,
+      905
+    ],
+    "option_candidates": [
+      "A",
+      "B",
+      "C",
+      "D"
+    ],
+    "answer_candidates": [
+      "D"
+    ],
+    "note_ocr": "D",
+    "note_text": "",
+    "image_hash": "29cec6bd5f1ad03cf325c11397df449419c901a3ab3293debdbb511b51f8cc59",
+    "text_hash": "045f28bb20a8f1eb4b7145953e2e7e71d0ee46b0a708e0c2f0345b312c447b33",
+    "issues": []
+  },
+  {
+    "page": 307,
+    "crop": [
+      618,
+      327,
+      1687,
+      905
+    ],
+    "option_candidates": [
+      "A",
+      "B",
+      "C",
+      "D",
+      "E"
+    ],
+    "answer_candidates": [
+      "C"
+    ],
+    "note_ocr": "C",
+    "note_text": "",
+    "image_hash": "0ef19e72fe0ca1fd73a9592e69b12233081409f1c83e1baaf5c65a5ba9ec99cb",
+    "text_hash": "228236d3d6999c499a57f7679d20c8341e515f516c840e891d1dcc607792fd23",
+    "issues": []
+  },
+  {
+    "page": 308,
+    "crop": [
+      618,
+      327,
+      1687,
+      905
+    ],
+    "option_candidates": [
+      "A",
+      "B",
+      "C",
+      "D"
+    ],
+    "answer_candidates": [
+      "A"
+    ],
+    "note_ocr": "A",
+    "note_text": "",
+    "image_hash": "80f40934202b4baffc9bc330a4ed176c32c32eed078d0f7d7fbec9d03a77b07d",
+    "text_hash": "4443696f48bb12a5246373b25751c365ffe9418ad202f6a83535bdb7be03cfd6",
+    "issues": []
+  },
+  {
+    "page": 309,
+    "crop": [
+      618,
+      327,
+      1687,
+      905
+    ],
+    "option_candidates": [
+      "A",
+      "B",
+      "C",
+      "D"
+    ],
+    "answer_candidates": [
+      "C"
+    ],
+    "note_ocr": "C",
+    "note_text": "",
+    "image_hash": "85083e75f57993ec1fa51c4d7e3b81a55cf79e5dd8e32b1df68253e40b0b805d",
+    "text_hash": "fa78f2d43e32afce1c5b7f73b5b1a0a373ea188e32e461a935772e17647161b5",
+    "issues": []
+  },
+  {
+    "page": 310,
+    "crop": [
+      618,
+      327,
+      1687,
+      905
+    ],
+    "option_candidates": [
+      "A",
+      "B",
+      "C",
+      "D"
+    ],
+    "answer_candidates": [
+      "C"
+    ],
+    "note_ocr": "C",
+    "note_text": "",
+    "image_hash": "58809ee7e48425bfdfa21267ebd749efc8cbd1c78ef3af18dd0c4227764dc6e2",
+    "text_hash": "25d5da0fd41d42b97e9e3ce9b764870f807e69a90743d4eb32af8850c1adebb2",
+    "issues": []
+  },
+  {
+    "page": 311,
+    "crop": [
+      618,
+      327,
+      1687,
+      905
+    ],
+    "option_candidates": [],
+    "answer_candidates": [
+      "C"
+    ],
+    "note_ocr": "C",
+    "note_text": "",
+    "image_hash": "dfdfe7762809cd9c4a9a0f2f777c19a36f6c0862a2f698de2917ccd5c71f8d25",
+    "text_hash": "ff91e6d8f62c39bd1467307fe528111b27b30bccbe9f9a51c438f65f27e454aa",
+    "issues": [
+      "missing_options",
+      "unconfirmed_answer"
+    ]
+  },
+  {
+    "page": 312,
+    "crop": [
+      618,
+      327,
+      1687,
+      905
+    ],
+    "option_candidates": [
+      "A",
+      "B",
+      "C",
+      "D"
+    ],
+    "answer_candidates": [
+      "A"
+    ],
+    "note_ocr": "A",
+    "note_text": "A",
+    "image_hash": "61b82a6fc316aa42c9abf43e505bd58b46596e7c6c8cd300bc9e87976be9c953",
+    "text_hash": "576dd0b84c4e1573e4a6adf5f8668864e1a2e0a573d5c99e744751cafcc05674",
+    "issues": []
+  },
+  {
+    "page": 313,
+    "crop": [
+      618,
+      327,
+      1687,
+      905
+    ],
+    "option_candidates": [
+      "A",
+      "B",
+      "C",
+      "D"
+    ],
+    "answer_candidates": [
+      "D"
+    ],
+    "note_ocr": "D",
+    "note_text": "",
+    "image_hash": "d9a3d5a8c5f8b5fa1b4cc764a7cf287043de62358a0c384311b9d3fec3035d95",
+    "text_hash": "0a690850e0f098653b6ee2607b5982892178a5c40af4273f2908ba7d8572bc85",
+    "issues": []
+  },
+  {
+    "page": 314,
+    "crop": [
+      618,
+      327,
+      1687,
+      905
+    ],
+    "option_candidates": [
+      "A",
+      "B",
+      "C",
+      "D"
+    ],
+    "answer_candidates": [
+      "A"
+    ],
+    "note_ocr": "A",
+    "note_text": "",
+    "image_hash": "3a0074ae30f6924b5842311b086140f6f6f9e84b3af5721452c4b12c7f6a43c5",
+    "text_hash": "b5596bcab8e41d57a1a86bb8fb824d5a5f913e5d04317c70de5b1c8ad7163e12",
+    "issues": []
+  },
+  {
+    "page": 315,
+    "crop": [
+      618,
+      327,
+      1687,
+      905
+    ],
+    "option_candidates": [
+      "A",
+      "B",
+      "C",
+      "D"
+    ],
+    "answer_candidates": [
+      "D"
+    ],
+    "note_ocr": "D",
+    "note_text": "",
+    "image_hash": "8194deaba06f6a7ea9237915d5075a1ea06003653a936a288b7db6b0bade90ca",
+    "text_hash": "255e992236a8f43e6bdc274fbf8d5ddc4a2353bd8c6c83d3cac453fb1cbf1e64",
+    "issues": []
+  },
+  {
+    "page": 316,
+    "crop": [
+      618,
+      327,
+      1687,
+      905
+    ],
+    "option_candidates": [
+      "A",
+      "B",
+      "C",
+      "D"
+    ],
+    "answer_candidates": [
+      "A"
+    ],
+    "note_ocr": "A",
+    "note_text": "A",
+    "image_hash": "c92c88795fac81fd3a81e97f4cffdb35d3185c6eec4b249f15048fb46565356e",
+    "text_hash": "ac5c5158c6d8a7d07aa413b9b7fdf9615f5c71e8c2304a2bdc8bb6717249e6b9",
+    "issues": []
+  },
+  {
+    "page": 317,
+    "crop": [
+      618,
+      327,
+      1687,
+      905
+    ],
+    "option_candidates": [
+      "A",
+      "B",
+      "C",
+      "D",
+      "E"
+    ],
+    "answer_candidates": [
+      "A"
+    ],
+    "note_ocr": "A",
+    "note_text": "",
+    "image_hash": "c1d2e5869d905399e2c57db5e84ccfaf1b82f2c63f640fa0fb985ed3e6b7748e",
+    "text_hash": "5ad1f723a5d74b4fdbaf115b79856ab6e796d8bb640a7584f17a3749e5f27036",
+    "issues": []
+  },
+  {
+    "page": 318,
+    "crop": [
+      618,
+      327,
+      1687,
+      905
+    ],
+    "option_candidates": [
+      "A",
+      "B",
+      "C",
+      "D"
+    ],
+    "answer_candidates": [
+      "C"
+    ],
+    "note_ocr": "C",
+    "note_text": "",
+    "image_hash": "c00a7a7781bfa778848c78663d3d89e81d6c26ef72762a8fe29b6509c9fdecb2",
+    "text_hash": "a38bbb538930ecdeb1fdbc90d5d39e6dc1075b26b09102f04eb10fbe74d81865",
+    "issues": []
+  },
+  {
+    "page": 319,
+    "crop": [
+      618,
+      327,
+      1687,
+      905
+    ],
+    "option_candidates": [
+      "A",
+      "B",
+      "C",
+      "D"
+    ],
+    "answer_candidates": [
+      "C"
+    ],
+    "note_ocr": "C",
+    "note_text": "",
+    "image_hash": "bcd6a61df2b3048376e54a36eeb9caf6fa71baa629667a63e55ea7adcbbcfea4",
+    "text_hash": "d3eb04e7d5020e07213b20d2f3fe2ab79e497dfc832f920e46db72ade85c804b",
+    "issues": []
+  },
+  {
+    "page": 320,
+    "crop": [
+      618,
+      327,
+      1687,
+      905
+    ],
+    "option_candidates": [
+      "A",
+      "B",
+      "C",
+      "D"
+    ],
+    "answer_candidates": [
+      "B"
+    ],
+    "note_ocr": "B",
+    "note_text": "",
+    "image_hash": "b603b22eaf724a33bd45aaf6d0e7426958bebddfbb5c863377030cfa8be93c19",
+    "text_hash": "86ed72e3e18a0137bd408072efeae4730325a47cac0e64460e78e351794341a5",
+    "issues": []
+  },
+  {
+    "page": 321,
+    "crop": [
+      618,
+      327,
+      1687,
+      905
+    ],
+    "option_candidates": [
+      "A",
+      "B",
+      "C",
+      "D"
+    ],
+    "answer_candidates": [
+      "C"
+    ],
+    "note_ocr": "C",
+    "note_text": "",
+    "image_hash": "bc179f73a9658c052c5ed066548714d676ff1ee9d88b5f7ecd4a0be71b219165",
+    "text_hash": "9f9fd8ef235cf24e3552e7566f0935254f82b48505ed3308a963556308e2bcaf",
+    "issues": []
+  },
+  {
+    "page": 322,
+    "crop": [
+      618,
+      327,
+      1687,
+      905
+    ],
+    "option_candidates": [
+      "A",
+      "B",
+      "C",
+      "D"
+    ],
+    "answer_candidates": [
+      "C"
+    ],
+    "note_ocr": "C",
+    "note_text": "",
+    "image_hash": "3d15310dc7d8818049d4db7b3eaefb276f76af28e14fa277186d6bb3b94f1d40",
+    "text_hash": "de8c623da023ab5f876572af330e5b6827bdf2498cbe18222e44300a27c48731",
+    "issues": []
+  },
+  {
+    "page": 323,
+    "crop": [
+      618,
+      327,
+      1687,
+      905
+    ],
+    "option_candidates": [
+      "A",
+      "B",
+      "C"
+    ],
+    "answer_candidates": [
+      "C"
+    ],
+    "note_ocr": "C",
+    "note_text": "",
+    "image_hash": "defc58a2aa79bbe1208963c16c8b2ec276c153686d418c341cfbc2ae14535ce7",
+    "text_hash": "990e56e726d4dc70bd0ec62fbd001f5ff04c713e3501983340a2b8e7a2c94bad",
+    "issues": []
+  },
+  {
+    "page": 324,
+    "crop": [
+      618,
+      327,
+      1687,
+      905
+    ],
+    "option_candidates": [
+      "A",
+      "B",
+      "C",
+      "D"
+    ],
+    "answer_candidates": [
+      "B"
+    ],
+    "note_ocr": "B",
+    "note_text": "",
+    "image_hash": "f3ce329cf81949b9004f5ecbfa02d33dcbec904e381d048823e64b631028b46a",
+    "text_hash": "ccde25407db9b3eee301c610009da0117025d2782ea767ce7d129beba2bb0d76",
+    "issues": []
+  },
+  {
+    "page": 325,
+    "crop": [
+      618,
+      327,
+      1687,
+      905
+    ],
+    "option_candidates": [
+      "A",
+      "B",
+      "C",
+      "D"
+    ],
+    "answer_candidates": [
+      "C"
+    ],
+    "note_ocr": "C",
+    "note_text": "",
+    "image_hash": "0a58eb534dcef91d00173a8ebbbc3294bbd7661e892e6ab8b60ed771f3bcc28a",
+    "text_hash": "1fff90bfd4bd23dd2e78b23c09c3869489d53cecd215499c9ff2eb986606bdb1",
+    "issues": []
+  },
+  {
+    "page": 326,
+    "crop": [
+      618,
+      327,
+      1687,
+      905
+    ],
+    "option_candidates": [
+      "A",
+      "B",
+      "C",
+      "D"
+    ],
+    "answer_candidates": [
+      "D"
+    ],
+    "note_ocr": "D",
+    "note_text": "",
+    "image_hash": "254d169313ca2ff0e280b7b0d8a932a8c851a586a42b4292308d87c5a88b4eae",
+    "text_hash": "b8d2a7f010a6167586d0bde60c541f2ed480c5e68b07cefebeee7ab30518c2eb",
+    "issues": []
+  },
+  {
+    "page": 327,
+    "crop": [
+      618,
+      327,
+      1687,
+      905
+    ],
+    "option_candidates": [
+      "A",
+      "B",
+      "C",
+      "D"
+    ],
+    "answer_candidates": [
+      "C"
+    ],
+    "note_ocr": "C",
+    "note_text": "",
+    "image_hash": "8d1e004f97b9d89b7533c895020777afee8ef52acb795516948200ee87742e4e",
+    "text_hash": "d7dffb70388ca7b8b6d9270b620d1801226afe4f5818981dd71acd161454f9a3",
+    "issues": []
+  },
+  {
+    "page": 328,
+    "crop": [
+      618,
+      327,
+      1687,
+      905
+    ],
+    "option_candidates": [
+      "A",
+      "B",
+      "C",
+      "D"
+    ],
+    "answer_candidates": [
+      "D"
+    ],
+    "note_ocr": "D",
+    "note_text": "D",
+    "image_hash": "d48217aa3f15e50dd5676aa5fda5aead26d09d5efaf6be111a9ebd7fbd2d5164",
+    "text_hash": "5fb6cb760c7ac6d735039612cd6a7ae2c26ca77d789c3afbea63c4162075fe25",
+    "issues": []
+  },
+  {
+    "page": 329,
+    "crop": [
+      618,
+      327,
+      1687,
+      905
+    ],
+    "option_candidates": [
+      "A",
+      "B",
+      "C",
+      "D"
+    ],
+    "answer_candidates": [
+      "B"
+    ],
+    "note_ocr": "B",
+    "note_text": "",
+    "image_hash": "fbbe08b574d64633437bfa8a98c6ed625afc9fa1e19311bdf63368808f65f8c3",
+    "text_hash": "a362b0b1e8e7d547517518ad1c203015898f604ab01abf6744756813ea65184a",
+    "issues": []
+  },
+  {
+    "page": 330,
+    "crop": [
+      618,
+      327,
+      1687,
+      905
+    ],
+    "option_candidates": [
+      "A",
+      "B",
+      "C",
+      "D"
+    ],
+    "answer_candidates": [
+      "B"
+    ],
+    "note_ocr": "B",
+    "note_text": "",
+    "image_hash": "ce5a036fc222a4efe82568905b96c5cbee37a135edccc96ee767fa643247c750",
+    "text_hash": "43e33c0d205959e3f5a6d8dc0df73324dca85ab3efc2826c9df213611e036124",
+    "issues": []
+  },
+  {
+    "page": 331,
+    "crop": [
+      618,
+      327,
+      1687,
+      905
+    ],
+    "reason": "blank_or_divider"
+  },
+  {
+    "page": 332,
+    "crop": [
+      618,
+      327,
+      1687,
+      905
+    ],
+    "option_candidates": [
+      "A",
+      "B",
+      "C",
+      "D"
+    ],
+    "answer_candidates": [
+      "B"
+    ],
+    "note_ocr": "B",
+    "note_text": "",
+    "image_hash": "dc3991f0394cb612086f90a0aea4cf2d04a472629bd5217ff498f5558e5aecb9",
+    "text_hash": "97b4557285a980c22f934999395f19917d6ac9d446778974971b1fe1846842de",
+    "issues": []
+  },
+  {
+    "page": 333,
+    "crop": [
+      618,
+      327,
+      1687,
+      905
+    ],
+    "option_candidates": [
+      "A",
+      "B",
+      "C",
+      "D"
+    ],
+    "answer_candidates": [
+      "A"
+    ],
+    "note_ocr": "A",
+    "note_text": "A",
+    "image_hash": "872d8850de3e1b36ec6ea6b739ec663598bdb677d198e1f6e48c6052ed286231",
+    "text_hash": "19886decc482452dbda5167aeeabd092752747af2690951c84addf24af12fcd6",
+    "issues": []
+  },
+  {
+    "page": 334,
+    "crop": [
+      618,
+      327,
+      1687,
+      905
+    ],
+    "option_candidates": [
+      "A",
+      "B",
+      "C",
+      "D"
+    ],
+    "answer_candidates": [
+      "A"
+    ],
+    "note_ocr": "A",
+    "note_text": "",
+    "image_hash": "d11f84e7b47015323ffc13930d03bc4fc2a07d82304c9191e8e93d46ee39ada7",
+    "text_hash": "3c657692cbe6a7f8875d9f3ccdb1d917b4de9eb8bb405cfc623202adda5c5bc7",
+    "issues": []
+  },
+  {
+    "page": 335,
+    "crop": [
+      618,
+      327,
+      1687,
+      905
+    ],
+    "option_candidates": [
+      "A",
+      "B",
+      "C",
+      "D"
+    ],
+    "answer_candidates": [
+      "A"
+    ],
+    "note_ocr": "A",
+    "note_text": "",
+    "image_hash": "e44d1f54103b0c8468c9521e3cacd0da9480730bdccc9d8cc3feec24267ac84d",
+    "text_hash": "f98142e2c04aa963413c3836aaa0ec862d89dfd59a84adcbae6bd445ffd3ef97",
+    "issues": []
+  },
+  {
+    "page": 336,
+    "crop": [
+      618,
+      327,
+      1687,
+      905
+    ],
+    "option_candidates": [
+      "A",
+      "B",
+      "C",
+      "D"
+    ],
+    "answer_candidates": [
+      "C"
+    ],
+    "note_ocr": "C",
+    "note_text": "",
+    "image_hash": "1222c8b88020619f4bbfd02e1373d161a3618f63771a0a3efc290d5c0007f32e",
+    "text_hash": "57047ac02b9606a879cd0f2cfd6a87df5bee9d13a18fd3c201132e6945867d54",
+    "issues": []
+  },
+  {
+    "page": 337,
+    "crop": [
+      618,
+      327,
+      1687,
+      905
+    ],
+    "option_candidates": [
+      "A",
+      "B",
+      "C",
+      "D"
+    ],
+    "answer_candidates": [
+      "B"
+    ],
+    "note_ocr": "B",
+    "note_text": "",
+    "image_hash": "1e2456ec3db29f19cbf43b867120e60bee0b12e613b8a1238255881ef160f6c0",
+    "text_hash": "80af142e2d974a73e31635c3c01efe34d00998981eec99f8f1c5839df7b38cfa",
+    "issues": []
+  },
+  {
+    "page": 338,
+    "crop": [
+      618,
+      327,
+      1687,
+      905
+    ],
+    "option_candidates": [
+      "A",
+      "B",
+      "C",
+      "D"
+    ],
+    "answer_candidates": [
+      "B"
+    ],
+    "note_ocr": "B",
+    "note_text": "",
+    "image_hash": "1c452e1fd48eda0498f7a83c1885b864a9cb1a68781c5ebdb8d80cd4c5a2cc5d",
+    "text_hash": "d54e8fd4283d9ae42db7c76ce53cbaa921a05bf7c1949536ccbfc88f3c79c7ad",
+    "issues": []
+  },
+  {
+    "page": 339,
+    "crop": [
+      618,
+      327,
+      1687,
+      905
+    ],
+    "option_candidates": [
+      "A",
+      "B",
+      "C",
+      "D"
+    ],
+    "answer_candidates": [
+      "C"
+    ],
+    "note_ocr": "C",
+    "note_text": "",
+    "image_hash": "0c3449bb126cec3b82ff46ef6039690e4f92472ca73545bc01fa5bdf42dc1fdf",
+    "text_hash": "a0060e357fc01cffad5574d3be9b75e66f592a744f9c1bbc14278896ee253507",
+    "issues": []
+  },
+  {
+    "page": 340,
+    "crop": [
+      618,
+      327,
+      1687,
+      905
+    ],
+    "option_candidates": [
+      "A",
+      "B",
+      "C",
+      "D"
+    ],
+    "answer_candidates": [
+      "A"
+    ],
+    "note_ocr": "A",
+    "note_text": "",
+    "image_hash": "b6027dd22cf8017c1badf82574027f409ffd1e6e8cd3c9352ee9470eb3a80ec9",
+    "text_hash": "e267dd5978f800aaf77662f93eb9ca414cab754a69eba32657becbbc807ec8ca",
+    "issues": []
+  },
+  {
+    "page": 341,
+    "crop": [
+      618,
+      327,
+      1687,
+      905
+    ],
+    "option_candidates": [
+      "A",
+      "B",
+      "C",
+      "D",
+      "E"
+    ],
+    "answer_candidates": [
+      "B"
+    ],
+    "note_ocr": "B",
+    "note_text": "",
+    "image_hash": "a8123b9ab08461422f2a2b7b7577376e0bc58aaf0aa78770fbff2718d1ce9a11",
+    "text_hash": "ecc2b9fd6616a454099892ee58555ce8e540c63ff06712f4122e55a46d4b1a10",
+    "issues": []
+  },
+  {
+    "page": 342,
+    "crop": [
+      618,
+      327,
+      1687,
+      905
+    ],
+    "option_candidates": [
+      "A",
+      "B",
+      "C",
+      "D",
+      "E"
+    ],
+    "answer_candidates": [
+      "D"
+    ],
+    "note_ocr": "D",
+    "note_text": "",
+    "image_hash": "f99b272859eb54b138764f88d7380459b06ecda9a39f97260e357e573dcf10b5",
+    "text_hash": "47c4ca1abd2f5d2d7becccf6974d284d756328d8745db02aa112ece37f47b1a2",
+    "issues": []
+  },
+  {
+    "page": 343,
+    "crop": [
+      618,
+      327,
+      1687,
+      905
+    ],
+    "option_candidates": [
+      "A",
+      "B",
+      "C",
+      "D"
+    ],
+    "answer_candidates": [
+      "C"
+    ],
+    "note_ocr": "C",
+    "note_text": "",
+    "image_hash": "f35dd711f49ad90ce0f4748130444ae1fe332cb3f7cdab9e289678d798a32553",
+    "text_hash": "f0c977ac26e4af1718f8f10f96a6ed60081851f7895f0bc119e2c6e944ce7605",
+    "issues": []
+  },
+  {
+    "page": 344,
+    "crop": [
+      618,
+      327,
+      1687,
+      905
+    ],
+    "option_candidates": [
+      "A",
+      "B",
+      "C",
+      "D"
+    ],
+    "answer_candidates": [
+      "D"
+    ],
+    "note_ocr": "D",
+    "note_text": "",
+    "image_hash": "9faa3acd549ed872e574b7fe954175d9ced268a3f663a8f79b7ea5aab30522e0",
+    "text_hash": "1653963e6954973c4f026e67f468c2c47d129642daea9c9a54cbf00ae6ada178",
+    "issues": []
+  },
+  {
+    "page": 345,
+    "crop": [
+      618,
+      327,
+      1687,
+      905
+    ],
+    "option_candidates": [
+      "A",
+      "B",
+      "C",
+      "D"
+    ],
+    "answer_candidates": [
+      "B"
+    ],
+    "note_ocr": "B",
+    "note_text": "",
+    "image_hash": "2531bd5b9d7d4d9beb8a1234415ea4e599b33ca90bd42687500a46564b912bda",
+    "text_hash": "747b25dcb8976aa74ff847a2009863a0dae730dd5d6cbe55d51662ae915e5669",
+    "issues": []
+  },
+  {
+    "page": 346,
+    "crop": [
+      618,
+      327,
+      1687,
+      905
+    ],
+    "option_candidates": [
+      "A",
+      "B",
+      "C",
+      "D"
+    ],
+    "answer_candidates": [
+      "A"
+    ],
+    "note_ocr": "A",
+    "note_text": "",
+    "image_hash": "46291bb4354e149adc108a88631be3b4419bd03482f15246ce125e340b4ccdcd",
+    "text_hash": "31ae6049c67e748e87d7f5068055b8f12ba777cb36fb57526cbdd4f9a06e5cf4",
+    "issues": []
+  },
+  {
+    "page": 347,
+    "crop": [
+      618,
+      327,
+      1687,
+      905
+    ],
+    "option_candidates": [
+      "A",
+      "B",
+      "C",
+      "D"
+    ],
+    "answer_candidates": [
+      "D"
+    ],
+    "note_ocr": "D",
+    "note_text": "",
+    "image_hash": "257ec16b8a2456d55b56d8208c231a23a30d75ae4e06e53eaf16b85a322c656c",
+    "text_hash": "1c550b0061b7de0f1e43e879a50cc46f8e39b66bcb1c68652c3b234d934dfdf7",
+    "issues": []
+  },
+  {
+    "page": 348,
+    "crop": [
+      618,
+      327,
+      1687,
+      905
+    ],
+    "option_candidates": [
+      "A",
+      "B",
+      "C",
+      "D"
+    ],
+    "answer_candidates": [
+      "A"
+    ],
+    "note_ocr": "A",
+    "note_text": "",
+    "image_hash": "b2dd817c4c0a423d4e629ec40ae2e2733b16444e0f5b0e83c546be53dc731c1a",
+    "text_hash": "9467f19d42ce4409ec306a26d09427684e647cd8fdf11b664ac774d3fa129478",
+    "issues": []
+  },
+  {
+    "page": 349,
+    "crop": [
+      618,
+      327,
+      1687,
+      905
+    ],
+    "option_candidates": [
+      "A",
+      "B",
+      "C",
+      "D"
+    ],
+    "answer_candidates": [
+      "A"
+    ],
+    "note_ocr": "A",
+    "note_text": "",
+    "image_hash": "51fffa572b735496bcb2165f066175f176a91dad3024f4e65c1c96326a4cb5e5",
+    "text_hash": "3f23a39fbfcb11d34a138e8334bbaf686e9ed18b0fe1bd92d191423feb13334c",
+    "issues": []
+  },
+  {
+    "page": 350,
+    "crop": [
+      618,
+      327,
+      1687,
+      905
+    ],
+    "option_candidates": [
+      "A",
+      "B",
+      "C",
+      "D"
+    ],
+    "answer_candidates": [
+      "A"
+    ],
+    "note_ocr": "A",
+    "note_text": "",
+    "image_hash": "c52878061b54621c7bf4f1e0a2af117cab0362f76cedd00d1567f7f39abf3b0f",
+    "text_hash": "d745917ef6aad5a19d6665bb9179ef0b34d4e74d7edc7ced56d726c7efdd3b7c",
+    "issues": []
+  },
+  {
+    "page": 351,
+    "crop": [
+      618,
+      327,
+      1687,
+      905
+    ],
+    "option_candidates": [
+      "A",
+      "B",
+      "C",
+      "D"
+    ],
+    "answer_candidates": [
+      "A"
+    ],
+    "note_ocr": "A",
+    "note_text": "",
+    "image_hash": "1a94b82cd8751f257219321e7e23b3aac5da6b9b9af4e0a0700d98fe35bf6a44",
+    "text_hash": "3cd05abfdc26cd74cd2a6aa769fa2101384d7be90c18155dc00685598e51f197",
+    "issues": []
+  },
+  {
+    "page": 352,
+    "crop": [
+      618,
+      327,
+      1687,
+      905
+    ],
+    "option_candidates": [
+      "A",
+      "B",
+      "C",
+      "D"
+    ],
+    "answer_candidates": [
+      "B"
+    ],
+    "note_ocr": "B",
+    "note_text": "",
+    "image_hash": "6ff248f6f51b2c659c0af1aa94d8a9a5cf9b80f5c4ae8849c6ccd9dbdfffe5c0",
+    "text_hash": "27021f6c46dc4e2a11e8eb2ec8a479596365adbcacd3f277d608a8c37196c47e",
+    "issues": []
+  },
+  {
+    "page": 353,
+    "crop": [
+      618,
+      327,
+      1687,
+      905
+    ],
+    "option_candidates": [
+      "A",
+      "B",
+      "C",
+      "D"
+    ],
+    "answer_candidates": [
+      "D"
+    ],
+    "note_ocr": "D",
+    "note_text": "",
+    "image_hash": "b988649b190b9c9c2ceab04e5f6b16d8c6c2c7f1e522e94264e2b34dcadd5c9b",
+    "text_hash": "de5d53ee8bfe40cd13f892d7f80199cf07b26a33812d0d02b5af210c8dd6d521",
+    "issues": []
+  },
+  {
+    "page": 354,
+    "crop": [
+      618,
+      327,
+      1687,
+      905
+    ],
+    "option_candidates": [
+      "A",
+      "B",
+      "C",
+      "D"
+    ],
+    "answer_candidates": [
+      "A"
+    ],
+    "note_ocr": "A",
+    "note_text": "",
+    "image_hash": "293756607138a84c4d1c40afeafcf8b339b701513e44fffcb334fde5c729571f",
+    "text_hash": "78a3e30cae37a18d56f5c23d14d11abce194b3f2d5505ee82d717ba689fa8ed6",
+    "issues": []
+  },
+  {
+    "page": 355,
+    "crop": [
+      618,
+      327,
+      1687,
+      905
+    ],
+    "option_candidates": [
+      "A",
+      "B",
+      "C",
+      "D"
+    ],
+    "answer_candidates": [
+      "D"
+    ],
+    "note_ocr": "D",
+    "note_text": "",
+    "image_hash": "35470805c51249dbce41d961eae85604bd9b66d4738fa59154b01fa0bb0c4ce0",
+    "text_hash": "1d1daa95d26a84f5d8e006e05bfaf5c0d8bac4f8c95ccd73dab6316b1fc83f6f",
+    "issues": []
+  },
+  {
+    "page": 356,
+    "crop": [
+      618,
+      327,
+      1687,
+      905
+    ],
+    "option_candidates": [
+      "A",
+      "B",
+      "C",
+      "D"
+    ],
+    "answer_candidates": [
+      "C"
+    ],
+    "note_ocr": "C",
+    "note_text": "",
+    "image_hash": "534d9113d08edf86fd901a875ffe60d7c95a29c1e02a650750cfd99d2bb190bf",
+    "text_hash": "9268ce27220527c875a64f6d34dd5956496a4ebf2bab29672421ad35d425723b",
+    "issues": []
+  },
+  {
+    "page": 357,
+    "crop": [
+      618,
+      327,
+      1687,
+      905
+    ],
+    "option_candidates": [
+      "A",
+      "B",
+      "C",
+      "D"
+    ],
+    "answer_candidates": [
+      "A"
+    ],
+    "note_ocr": "A",
+    "note_text": "",
+    "image_hash": "3703dd6ea6e4753747bd400b4c91c5c6199d7b440ffe3ba6cecfb4395242f66d",
+    "text_hash": "270c4e59a3c347948eb81f80791ee457c299052c6030d78901b0dba715ac8f43",
+    "issues": []
+  },
+  {
+    "page": 358,
+    "crop": [
+      618,
+      327,
+      1687,
+      905
+    ],
+    "option_candidates": [
+      "A",
+      "B",
+      "C",
+      "D"
+    ],
+    "answer_candidates": [
+      "D"
+    ],
+    "note_ocr": "D",
+    "note_text": "",
+    "image_hash": "71d090282fdb7cd51edf88908b1b17512e7591f2b2202a70b917b74c197ed6dc",
+    "text_hash": "c86af7f80d7049eba8087f5fe77e0f1e034da639771402361b6cd1812636d50a",
+    "issues": []
+  },
+  {
+    "page": 359,
+    "crop": [
+      618,
+      327,
+      1687,
+      905
+    ],
+    "option_candidates": [
+      "A",
+      "B",
+      "C",
+      "D"
+    ],
+    "answer_candidates": [
+      "C"
+    ],
+    "note_ocr": "C",
+    "note_text": "",
+    "image_hash": "f85c01326e8cbd1704e0ee983a849cc53e75a5d5f876f91521a316a7379b663a",
+    "text_hash": "bb22a2419bd1e51f3251c7a902d6c714044d6e4929b348421d3b8ad424346c97",
+    "issues": []
+  },
+  {
+    "page": 360,
+    "crop": [
+      618,
+      327,
+      1687,
+      905
+    ],
+    "option_candidates": [],
+    "answer_candidates": [
+      "C"
+    ],
+    "note_ocr": "C",
+    "note_text": "",
+    "image_hash": "4154bf4cecb5584be98ef33904a668186b5989d331b92efd01f24c5282cc649b",
+    "text_hash": "54db31206e2eb1cb367dc1f817ddf8d37819f38e683c438cebab7946f299d490",
+    "issues": [
+      "missing_options",
+      "unconfirmed_answer"
+    ]
+  },
+  {
+    "page": 361,
+    "crop": [
+      618,
+      327,
+      1687,
+      905
+    ],
+    "option_candidates": [
+      "A",
+      "B",
+      "C",
+      "D"
+    ],
+    "answer_candidates": [
+      "D"
+    ],
+    "note_ocr": "D",
+    "note_text": "",
+    "image_hash": "a78042442e98ba5cb2c84897a6677ec9658937856d164dd0d5d08016ba65b4ca",
+    "text_hash": "511e0fba89c5138ddeafffc1bf94b440a2d579271031fc22c55ae80613901ac2",
+    "issues": []
+  },
+  {
+    "page": 362,
+    "crop": [
+      618,
+      327,
+      1687,
+      905
+    ],
+    "option_candidates": [
+      "A",
+      "B",
+      "C",
+      "D"
+    ],
+    "answer_candidates": [
+      "C"
+    ],
+    "note_ocr": "C",
+    "note_text": "",
+    "image_hash": "e2c4a2efe0a1820128ebbf23bb25c1a9786101b571d7d12d4da0b48e5a2c62d4",
+    "text_hash": "8e444806a040af439c1e8ff6f72cce69e44c3799860f0819071b4d38e3d60fa8",
+    "issues": []
+  },
+  {
+    "page": 363,
+    "crop": [
+      618,
+      327,
+      1687,
+      905
+    ],
+    "option_candidates": [
+      "A",
+      "B",
+      "C",
+      "D"
+    ],
+    "answer_candidates": [
+      "C"
+    ],
+    "note_ocr": "C",
+    "note_text": "",
+    "image_hash": "726d50420592ab1c82b2af3ab0b1ba06c434202c663e4554844419d061e0f109",
+    "text_hash": "2adb754537b54597243c08d21a09e6d9467edcd86101f91624049894a035b45c",
+    "issues": []
+  },
+  {
+    "page": 364,
+    "crop": [
+      618,
+      327,
+      1687,
+      905
+    ],
+    "option_candidates": [
+      "A",
+      "B",
+      "C",
+      "D"
+    ],
+    "answer_candidates": [
+      "B"
+    ],
+    "note_ocr": "B",
+    "note_text": "",
+    "image_hash": "419264ab78b535e54ff9366cf247967e9d7cfdbaacb0e4c2b83a664d5ea4367d",
+    "text_hash": "e244a7b24a4c90f8ada4818c3b2f120aa16721a4bec6eb0156f221294fa05084",
+    "issues": []
+  },
+  {
+    "page": 365,
+    "crop": [
+      618,
+      327,
+      1687,
+      905
+    ],
+    "option_candidates": [
+      "A",
+      "B",
+      "C",
+      "D"
+    ],
+    "answer_candidates": [
+      "D"
+    ],
+    "note_ocr": "D",
+    "note_text": "",
+    "image_hash": "015d82499ddcc878dd365034535f72ebc1b00900c42a901a5846811cf9579d88",
+    "text_hash": "c1002ee2b5f27e7ea893b4dee2845f59a2cdf249812a369ae7d01f81ef24d00d",
+    "issues": []
+  },
+  {
+    "page": 366,
+    "crop": [
+      618,
+      327,
+      1687,
+      905
+    ],
+    "option_candidates": [
+      "A",
+      "B",
+      "C",
+      "D"
+    ],
+    "answer_candidates": [
+      "A"
+    ],
+    "note_ocr": "A",
+    "note_text": "",
+    "image_hash": "fd08a436e39f28c3860f2879b10619ea7aca65c47d4339c130b029e9e6ee5abd",
+    "text_hash": "5b8b7ae4209676bb39a86d25794fb3ef2e86e026acc40b6f146a7428a27c4775",
+    "issues": []
+  },
+  {
+    "page": 367,
+    "crop": [
+      618,
+      327,
+      1687,
+      905
+    ],
+    "option_candidates": [
+      "A",
+      "B",
+      "C",
+      "D"
+    ],
+    "answer_candidates": [
+      "D"
+    ],
+    "note_ocr": "D",
+    "note_text": "",
+    "image_hash": "fc8ae06660c05ee73e216c437fee0a19b6207414bc42848061d38ef5b0677f20",
+    "text_hash": "d9aadf7c56d09ecad89386a24ccdaace2de0f91ff658ca536c9927a51ced6ea1",
+    "issues": []
+  },
+  {
+    "page": 368,
+    "crop": [
+      618,
+      327,
+      1687,
+      905
+    ],
+    "option_candidates": [
+      "A",
+      "B",
+      "C",
+      "D",
+      "E"
+    ],
+    "answer_candidates": [
+      "B"
+    ],
+    "note_ocr": "B",
+    "note_text": "",
+    "image_hash": "ed8ae30704bc85a47884bbae2259018572fee982658d55e99a206ca8df5d414c",
+    "text_hash": "c33e7eae25f7e6ef6471085c732c8821a9c851a38db09f93fe9592e6a61b8643",
+    "issues": []
+  },
+  {
+    "page": 369,
+    "crop": [
+      618,
+      327,
+      1687,
+      905
+    ],
+    "option_candidates": [
+      "A",
+      "B",
+      "C",
+      "D",
+      "E"
+    ],
+    "answer_candidates": [
+      "A"
+    ],
+    "note_ocr": "A",
+    "note_text": "",
+    "image_hash": "92184581ecff83c6ccf5b457438f5fdf3619bceaa3f1c062446cdfaf7b1dd2e1",
+    "text_hash": "cc14e51e734ebac883fbb0cc4e0692a65296ed2f08f0713915d94e97abcdd376",
+    "issues": []
+  },
+  {
+    "page": 370,
+    "crop": [
+      618,
+      327,
+      1687,
+      905
+    ],
+    "option_candidates": [
+      "A",
+      "B",
+      "C",
+      "D"
+    ],
+    "answer_candidates": [
+      "A"
+    ],
+    "note_ocr": "A",
+    "note_text": "",
+    "image_hash": "a50b15729b8422ce7928af526c85c8f46e5a8ce2c699b97ceaf05bd7de2bc27a",
+    "text_hash": "a041bad1c1ce201c49aa3a85e523d84906d16596bcf502026192474978893b90",
+    "issues": []
+  },
+  {
+    "page": 371,
+    "crop": [
+      618,
+      327,
+      1687,
+      905
+    ],
+    "option_candidates": [
+      "A",
+      "B",
+      "C",
+      "D"
+    ],
+    "answer_candidates": [
+      "C"
+    ],
+    "note_ocr": "C",
+    "note_text": "",
+    "image_hash": "86b91ac1f67af73d80367889979aaf78243f0e0c600ea249cff7f82ba5a3ce72",
+    "text_hash": "53b19536685228b9458fb4f63cfdf3a283fdc96e197bc32f952933b3b017d31d",
+    "issues": []
+  },
+  {
+    "page": 372,
+    "crop": [
+      618,
+      327,
+      1687,
+      905
+    ],
+    "option_candidates": [
+      "A",
+      "B",
+      "C",
+      "D"
+    ],
+    "answer_candidates": [
+      "C"
+    ],
+    "note_ocr": "C",
+    "note_text": "",
+    "image_hash": "b39a6cf8d42859fe20a66470065c91122f1efbf9c0d178ef3ea1ba3e2ebe57e4",
+    "text_hash": "fd75361854cc0fbdf8e2748f01ab6760cc6ef7d9f5e1f222567356ede4a9824b",
+    "issues": []
+  },
+  {
+    "page": 373,
+    "crop": [
+      618,
+      327,
+      1687,
+      905
+    ],
+    "reason": "blank_or_divider"
+  },
+  {
+    "page": 374,
+    "crop": [
+      618,
+      327,
+      1687,
+      905
+    ],
+    "option_candidates": [
+      "A",
+      "B",
+      "C",
+      "D"
+    ],
+    "answer_candidates": [
+      "B"
+    ],
+    "note_ocr": "B",
+    "note_text": "",
+    "image_hash": "8f595ba8029c3ffc44738f721edfc958115cb1ef9f6fa2cfa884fda90de01c45",
+    "text_hash": "892bb6a39cae14308bd88aa2eb84f2520aefa166b039c6a3a6ae940e90d092c2",
+    "issues": []
+  },
+  {
+    "page": 375,
+    "crop": [
+      618,
+      327,
+      1687,
+      905
+    ],
+    "option_candidates": [
+      "A",
+      "B",
+      "C",
+      "D"
+    ],
+    "answer_candidates": [
+      "B",
+      "C"
+    ],
+    "note_ocr": "BC",
+    "note_text": "",
+    "image_hash": "19e6724f07c9deaab7a9560ab7cd883dd275ef75687dad9063effac148b15443",
+    "text_hash": "f09273dbbde52d33e28c1708a9c659722ebf4146fc527846a97a20d902e8c806",
+    "issues": []
+  },
+  {
+    "page": 376,
+    "crop": [
+      618,
+      327,
+      1687,
+      905
+    ],
+    "option_candidates": [],
+    "answer_candidates": [
+      "D"
+    ],
+    "note_ocr": "D",
+    "note_text": "",
+    "image_hash": "1b0f82c626afa90efeb6ffbf6782e49159b742557eb990b3bb62cc2e0b97335b",
+    "text_hash": "c41b130967d4a56dca3944dd22754f720ce35f643f44145db8558ecc644e39e0",
+    "issues": [
+      "missing_options",
+      "unconfirmed_answer"
+    ]
+  },
+  {
+    "page": 377,
+    "crop": [
+      618,
+      327,
+      1691,
+      905
+    ],
+    "option_candidates": [
+      "A",
+      "B",
+      "C",
+      "D"
+    ],
+    "answer_candidates": [
+      "A"
+    ],
+    "note_ocr": "A",
+    "note_text": "A",
+    "image_hash": "7be592b316dd253955258a9152a2e6ed9ee929bbfb9b4b7d7dbfab90cbed1cf9",
+    "text_hash": "044a728d4372a3f4f18d2fb1cb128b4636decaab1550bac6fc5479c777dbbb58",
+    "issues": []
+  },
+  {
+    "page": 378,
+    "crop": [
+      618,
+      327,
+      1687,
+      905
+    ],
+    "option_candidates": [
+      "A",
+      "B",
+      "C",
+      "D"
+    ],
+    "answer_candidates": [
+      "D"
+    ],
+    "note_ocr": "D",
+    "note_text": "",
+    "image_hash": "7cd6aa68b7bfe2c7eb28c46b257feb5c7c4cf7965b0ca2bd273d0658b50b7ada",
+    "text_hash": "e750e0e64aedefe00f40e1189bf985b21cb896bc011b491345c054d65dcd895b",
+    "issues": []
+  },
+  {
+    "page": 379,
+    "crop": [
+      618,
+      327,
+      1687,
+      905
+    ],
+    "option_candidates": [
+      "A",
+      "B",
+      "C",
+      "D"
+    ],
+    "answer_candidates": [
+      "D"
+    ],
+    "note_ocr": "D",
+    "note_text": "D",
+    "image_hash": "871a10d3473318c0986abd0addaa7f49c698bee2710169811026995f257b5241",
+    "text_hash": "d53010830f37bff704d21e34c5cc5e42ae6f38e0ba7173bc6407728e98bf055a",
+    "issues": []
+  },
+  {
+    "page": 380,
+    "crop": [
+      618,
+      327,
+      1687,
+      905
+    ],
+    "option_candidates": [
+      "A",
+      "B",
+      "C",
+      "D"
+    ],
+    "answer_candidates": [
+      "C"
+    ],
+    "note_ocr": "C",
+    "note_text": "",
+    "image_hash": "71827067c6e952cd3d11068ef0ddc441ef9f0a98e846d99a5dbadb28c905b3cc",
+    "text_hash": "7b26f06a529e30a1ca9391d85f7a121ba65a4dd759bdd3a785eced3199c9dff4",
+    "issues": []
+  },
+  {
+    "page": 381,
+    "crop": [
+      618,
+      327,
+      1687,
+      905
+    ],
+    "option_candidates": [
+      "A",
+      "B",
+      "C",
+      "D"
+    ],
+    "answer_candidates": [
+      "B"
+    ],
+    "note_ocr": "B",
+    "note_text": "",
+    "image_hash": "37dc544c023994547e7ac00b5680f4cb9e53910524c509c8d0543aebc6cf60db",
+    "text_hash": "2181d26b6888f2f0afc08ca096d34d2d3e9d20e9b7f84fafe2ee0ddde6137219",
+    "issues": []
+  },
+  {
+    "page": 382,
+    "crop": [
+      618,
+      327,
+      1687,
+      905
+    ],
+    "option_candidates": [
+      "A",
+      "B",
+      "C",
+      "D"
+    ],
+    "answer_candidates": [
+      "D"
+    ],
+    "note_ocr": "D",
+    "note_text": "",
+    "image_hash": "defe89c4f8950faa666e50aee0ece480d693abee852045761ec6abf5f1fe2270",
+    "text_hash": "53de217a5e2196e19350ca942855a6ff44d400656f19c6b5fe179456a15fa9f2",
+    "issues": []
+  },
+  {
+    "page": 383,
+    "crop": [
+      618,
+      327,
+      1687,
+      905
+    ],
+    "option_candidates": [
+      "A",
+      "B",
+      "C",
+      "D"
+    ],
+    "answer_candidates": [],
+    "note_ocr": "C > _",
+    "note_text": "Cc) \nKhi nao ban nén dirng kiém tht?",
+    "image_hash": "38eb62f37522b773c9c7c1540c6e4318f0f824d41b594fecaa1777363e872ed3",
+    "text_hash": "d5ed772db4f2b6f6e64b5e6da5f236f027c879522c8418ddb612161b1e7b3be1",
+    "issues": [
+      "unconfirmed_answer"
+    ]
+  },
+  {
+    "page": 384,
+    "crop": [
+      618,
+      327,
+      1687,
+      905
+    ],
+    "option_candidates": [
+      "A",
+      "B",
+      "C",
+      "D"
+    ],
+    "answer_candidates": [
+      "A"
+    ],
+    "note_ocr": "A",
+    "note_text": "",
+    "image_hash": "0d311316399a2d43af285066b029b10e262ddc3192f6dfd220696ea0e31dbee1",
+    "text_hash": "a8739dfc0ceab641658fd746fd85fe1f08265913e0d0f609600283cbb285d629",
+    "issues": []
+  },
+  {
+    "page": 385,
+    "crop": [
+      618,
+      327,
+      1687,
+      905
+    ],
+    "option_candidates": [
+      "A",
+      "B",
+      "C",
+      "D"
+    ],
+    "answer_candidates": [
+      "C"
+    ],
+    "note_ocr": "C",
+    "note_text": "",
+    "image_hash": "7dfcbd50e45e515379e69ba0803ab57892e63ac6c529cf247da700a7693ed41a",
+    "text_hash": "7643fec5c2f4a11dfbe830f94beca79b0211005309a2f6bc1d39b8e15fb2f814",
+    "issues": []
+  },
+  {
+    "page": 386,
+    "crop": [
+      618,
+      327,
+      1687,
+      905
+    ],
+    "option_candidates": [
+      "A",
+      "B",
+      "C",
+      "D"
+    ],
+    "answer_candidates": [
+      "D"
+    ],
+    "note_ocr": "D",
+    "note_text": "",
+    "image_hash": "fe9680233d6674eb32bfedf268f23d0ccc2a2d0bbd4fd3eceb5de76d0cbfec8d",
+    "text_hash": "f07b41ad090ef6f61b789c90189d6d93caf8ed102cf2a3c701e4c6f9a59103ca",
+    "issues": []
+  }
+]

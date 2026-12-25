@@ -1,0 +1,39 @@
+{
+  "source": "https://dantri.com.vn/",
+  "checkedAt": "2026-10-18T05:18:15.208Z",
+  "minimumRequestedPerCategory": 10,
+  "counts": {
+    "tin-moi-nhat": 220,
+    "the-gioi": 10,
+    "thoi-su": 10,
+    "phap-luat": 10,
+    "suc-khoe": 10,
+    "doi-song": 10,
+    "du-lich": 10,
+    "kinh-doanh": 10,
+    "bat-dong-san": 10,
+    "the-thao": 10,
+    "giai-tri": 10,
+    "giao-duc": 10,
+    "o-to-xe-may": 10,
+    "noi-vu": 10,
+    "tam-long-nhan-ai": 10,
+    "cong-nghe": 10,
+    "lao-dong-viec-lam": 10,
+    "tinh-yeu-gioi-tinh": 10,
+    "khoa-hoc": 10,
+    "tam-diem": 10,
+    "ban-doc": 10,
+    "thoi-tiet": 10,
+    "dt360": 0
+  },
+  "failures": [],
+  "note": "Các mục trong belowTarget chưa đạt 10 bài; không tạo nội dung thay thế. Dữ liệu lưu là nội dung được trích xuất công khai từ HTML nguồn.",
+  "belowTarget": [
+    {
+      "category": "dt360",
+      "currentCount": 0,
+      "missing": 10
+    }
+  ]
+}

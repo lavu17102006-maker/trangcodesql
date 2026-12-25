@@ -1,0 +1,10 @@
+{% extends "base.html" %}{% block view %}quiz{% endblock %}{% block content %}
+<div class="layout"><section class="card" aria-labelledby="question">
+<div class="row"><h1 id="question"></h1><span id="kind" class="pill"></span></div>
+<button class="image" id="enlarge" aria-label="Phóng to ảnh câu hỏi"><img id="slide" alt="Câu hỏi từ tài liệu SWT301"></button>
+<fieldset><legend>Chọn đáp án</legend><div id="options"></div></fieldset>
+<nav class="row"><button id="prev">← Previous</button><button id="next">Next →</button></nav></section>
+<aside class="card"><h2>Điều hướng câu hỏi</h2><div id="grid"></div><p id="counts"></p>
+<p class="legend">● Đang xem <span>● Đã trả lời</span> <small>● Chưa trả lời</small></p>
+<button class="primary full" id="submit">Submit Test</button></aside></div>
+{% endblock %}

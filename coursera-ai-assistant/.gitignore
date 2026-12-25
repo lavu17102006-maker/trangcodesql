@@ -1,0 +1,5 @@
+node_modules/
+.env
+data/browser-data/
+data/logs/
+.DS_Store

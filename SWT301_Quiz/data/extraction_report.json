@@ -1,0 +1,335 @@
+{
+  "total_pages": 386,
+  "valid_questions": 360,
+  "excluded_pages": 21,
+  "duplicate_questions": 1,
+  "single": 356,
+  "multiple": 4,
+  "missing_answers": [
+    48,
+    186,
+    202,
+    244
+  ],
+  "missing_options": [
+    186,
+    202,
+    244
+  ],
+  "exclusion_reasons": {
+    "unrecognized_layout": 2,
+    "intro_or_capture": 5,
+    "blank_or_divider": 12,
+    "not_question": 1,
+    "duplicate": 1
+  },
+  "excluded": [
+    {
+      "page": 1,
+      "reason": "unrecognized_layout"
+    },
+    {
+      "page": 2,
+      "reason": "unrecognized_layout"
+    },
+    {
+      "page": 3,
+      "crop": [
+        618,
+        327,
+        1687,
+        905
+      ],
+      "reason": "intro_or_capture"
+    },
+    {
+      "page": 4,
+      "crop": [
+        618,
+        327,
+        1687,
+        905
+      ],
+      "reason": "intro_or_capture"
+    },
+    {
+      "page": 5,
+      "crop": [
+        618,
+        327,
+        1687,
+        905
+      ],
+      "reason": "intro_or_capture"
+    },
+    {
+      "page": 6,
+      "crop": [
+        618,
+        327,
+        1687,
+        905
+      ],
+      "reason": "intro_or_capture"
+    },
+    {
+      "page": 7,
+      "crop": [
+        618,
+        327,
+        1687,
+        905
+      ],
+      "reason": "intro_or_capture"
+    },
+    {
+      "page": 17,
+      "crop": [
+        618,
+        327,
+        1687,
+        905
+      ],
+      "reason": "blank_or_divider"
+    },
+    {
+      "page": 19,
+      "crop": [
+        618,
+        327,
+        1687,
+        905
+      ],
+      "reason": "not_question"
+    },
+    {
+      "page": 43,
+      "reason": "duplicate",
+      "duplicate_of": 24
+    },
+    {
+      "page": 52,
+      "crop": [
+        618,
+        327,
+        1687,
+        905
+      ],
+      "reason": "blank_or_divider"
+    },
+    {
+      "page": 60,
+      "crop": [
+        618,
+        327,
+        1687,
+        905
+      ],
+      "reason": "blank_or_divider"
+    },
+    {
+      "page": 66,
+      "crop": [
+        618,
+        327,
+        1687,
+        905
+      ],
+      "reason": "blank_or_divider"
+    },
+    {
+      "page": 69,
+      "crop": [
+        618,
+        327,
+        1687,
+        905
+      ],
+      "reason": "blank_or_divider"
+    },
+    {
+      "page": 114,
+      "crop": [
+        618,
+        327,
+        1687,
+        905
+      ],
+      "reason": "blank_or_divider"
+    },
+    {
+      "page": 171,
+      "crop": [
+        618,
+        327,
+        1687,
+        905
+      ],
+      "reason": "blank_or_divider"
+    },
+    {
+      "page": 184,
+      "crop": [
+        618,
+        327,
+        1687,
+        905
+      ],
+      "reason": "blank_or_divider"
+    },
+    {
+      "page": 232,
+      "crop": [
+        618,
+        327,
+        1687,
+        905
+      ],
+      "reason": "blank_or_divider"
+    },
+    {
+      "page": 254,
+      "crop": [
+        618,
+        327,
+        1687,
+        905
+      ],
+      "reason": "blank_or_divider"
+    },
+    {
+      "page": 331,
+      "crop": [
+        618,
+        327,
+        1687,
+        905
+      ],
+      "reason": "blank_or_divider"
+    },
+    {
+      "page": 373,
+      "crop": [
+        618,
+        327,
+        1687,
+        905
+      ],
+      "reason": "blank_or_divider"
+    }
+  ],
+  "pending_review": 5,
+  "manual_review": [
+    {
+      "page": 48,
+      "crop": [
+        618,
+        327,
+        1687,
+        905
+      ],
+      "option_candidates": [
+        "A",
+        "B",
+        "C",
+        "D"
+      ],
+      "answer_candidates": [],
+      "note_ocr": "Tat ca déu la dap an sai, néu tuan theo cau hdi cia ngan hang dé géc clla tiéu chuan ISTQB",
+      "note_text": "TAt ca déu la dap an sai, néu tun theo cau hdi cla ngan hang dé géc ciia tiéu chuan ISTQB",
+      "image_hash": "a9cef4ee30183dc9ab476b2c3baba5cd1bbf18de1d97137ab8700d0a8368556d",
+      "text_hash": "a2c4e517dd3e03ad0d31c9bbe122a296f189950aa20ac244fe786e7abee0ae38",
+      "issues": [
+        "unconfirmed_answer"
+      ]
+    },
+    {
+      "page": 186,
+      "crop": [
+        618,
+        327,
+        1687,
+        905
+      ],
+      "option_candidates": [],
+      "answer_candidates": [
+        "B"
+      ],
+      "note_ocr": "B",
+      "note_text": "",
+      "image_hash": "502026f31e731ece5ff20e99835d6a918d15e1e78213c06d6ce09f86e8826845",
+      "text_hash": "9ba0f010ed30b9b2f93d1add8140f206d8791877f50fa78ad204780fe567e1b9",
+      "issues": [
+        "missing_options",
+        "incomplete_source_image",
+        "unconfirmed_answer"
+      ]
+    },
+    {
+      "page": 202,
+      "crop": [
+        618,
+        327,
+        1687,
+        905
+      ],
+      "option_candidates": [],
+      "answer_candidates": [],
+      "note_ocr": "AorB",
+      "note_text": "",
+      "image_hash": "a927c7818f01c11e38f5d61e18190e914e79a483ddf925e3d38b979205e8c532",
+      "text_hash": "e536a716ee970d7643eff9e4c0257df6b102785f32a3cfcb279e829350749a8d",
+      "issues": [
+        "missing_options",
+        "unconfirmed_answer"
+      ]
+    },
+    {
+      "page": 244,
+      "crop": [
+        618,
+        327,
+        1687,
+        905
+      ],
+      "option_candidates": [],
+      "answer_candidates": [
+        "C"
+      ],
+      "note_ocr": "C",
+      "note_text": "",
+      "image_hash": "1f052214e4be8b927bb2efb44179e11713fa61385e685de3a52faf506db79721",
+      "text_hash": "591f9a8fdd97ca2d4c6488cdba34795224eb85430aa552afa2186891f3d5be4b",
+      "issues": [
+        "missing_options",
+        "incomplete_source_image",
+        "unconfirmed_answer"
+      ]
+    },
+    {
+      "page": 246,
+      "crop": [
+        618,
+        327,
+        1687,
+        905
+      ],
+      "option_candidates": [
+        "A",
+        "B",
+        "C",
+        "D"
+      ],
+      "answer_candidates": [
+        "A"
+      ],
+      "note_ocr": "A",
+      "note_text": "",
+      "image_hash": "7e31ab0d364ac01dd3f63ded2b3c53e550554c6374b6bc4d48953e3819b89fc3",
+      "text_hash": "7b053395772f3f4dd9ed9e8d4ac6b1241735bb3aabba3104003ebcca8f1e9a99",
+      "issues": [
+        "incomplete_source_image"
+      ]
+    }
+  ]
+}

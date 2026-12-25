@@ -1,0 +1,23 @@
+<!doctype html>
+<html lang="vi">
+<head>
+  <meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1"><meta name="theme-color" content="#10345a">
+  <title>Công cụ thu thập | Tin Mạch</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Be+Vietnam+Pro:wght@400;500;600;700;800&family=Literata:opsz,wght@7..72,600;7..72,700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="css/style.css"><link rel="stylesheet" href="css/responsive.css"><script type="module" src="js/crawler.js"></script>
+</head>
+<body data-page="crawler"><div id="site-header"></div>
+  <main class="page-shell crawler-page"><div class="section-heading"><div><p class="eyebrow">CÔNG CỤ BIÊN TẬP</p><h1>Thu thập bài viết</h1></div></div>
+    <section class="crawler-panel"><form id="crawler-form"><label for="article-url">URL bài viết trên Dân trí</label><div class="crawler-input-row"><input id="article-url" name="url" type="url" placeholder="https://dantri.com.vn/..." required autocomplete="url"><button class="button button-primary" type="submit">Thu thập bài viết</button></div></form>
+      <p id="crawler-status" class="status-line" role="status" aria-live="polite">Chỉ chấp nhận URL bài viết công khai thuộc dantri.com.vn.</p>
+      <div class="json-heading"><h2>Dữ liệu trích xuất</h2><div class="button-row"><button class="button button-secondary" id="save-post" type="button" disabled>Lưu bài viết</button><button class="button button-quiet" id="view-post" type="button" disabled>Xem bài viết</button></div></div>
+      <pre id="crawler-result" class="json-output" aria-label="JSON đã trích xuất">Chưa có dữ liệu.</pre>
+    </section>
+    <section class="crawler-panel import-panel">
+      <h2>Nhập dữ liệu JSON</h2>
+      <div class="crawler-input-row"><label class="file-label" for="posts-file">Tệp bài viết JSON</label><input id="posts-file" type="file" accept="application/json,.json"><button class="button button-secondary" id="import-posts" type="button" disabled>Nhập dữ liệu</button></div>
+      <p id="import-status" class="status-line" role="status" aria-live="polite">Chưa chọn tệp.</p>
+    </section>
+  </main><div id="site-footer"></div>
+</body></html>

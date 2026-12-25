@@ -1,0 +1,80 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>TikTok Auto Scroll</title>
+  <link rel="stylesheet" href="popup.css">
+</head>
+<body>
+  <main class="panel">
+    <header class="header">
+      <div>
+        <p class="eyebrow">TikTok utility</p>
+        <h1>TikTok Auto Scroll</h1>
+      </div>
+      <span id="statusDot" class="status-dot stopped" aria-hidden="true"></span>
+    </header>
+
+    <section class="status-card" aria-live="polite">
+      <div class="status-line"><span>Status</span><strong id="statusText">Stopped</strong></div>
+      <div class="progress-line"><span>Scrolled</span><strong id="progressText">0 / 20</strong></div>
+      <div class="progress-line"><span>Next scroll in</span><strong><span id="countdownText">-</span> <small>seconds</small></strong></div>
+    </section>
+
+    <form id="settingsForm" novalidate>
+      <label class="field">
+        <span>Scroll Mode</span>
+        <select id="mode">
+          <option value="down">Scroll Down</option>
+          <option value="up">Scroll Up</option>
+          <option value="alternate">Alternate Up / Down</option>
+        </select>
+      </label>
+
+      <div class="field-row">
+        <label class="field">
+          <span>Interval <em>seconds</em></span>
+          <input id="interval" type="number" min="1" step="1" value="10" required>
+        </label>
+        <label class="toggle-field">
+          <span>Random Interval</span>
+          <input id="randomEnabled" type="checkbox">
+          <span class="toggle" aria-hidden="true"></span>
+        </label>
+      </div>
+
+      <div id="randomFields" class="field-row hidden">
+        <label class="field"><span>Minimum Seconds</span><input id="minInterval" type="number" min="1" step="1" value="7"></label>
+        <label class="field"><span>Maximum Seconds</span><input id="maxInterval" type="number" min="1" step="1" value="15"></label>
+      </div>
+
+      <label class="field">
+        <span>Number of Scrolls <em>0 = unlimited</em></span>
+        <input id="maxScrolls" type="number" min="0" step="1" value="20" required>
+      </label>
+
+      <div class="break-header">
+        <label class="toggle-field compact">
+          <span>Enable Break</span>
+          <input id="breakEnabled" type="checkbox">
+          <span class="toggle" aria-hidden="true"></span>
+        </label>
+      </div>
+      <div id="breakFields" class="field-row hidden">
+        <label class="field"><span>After scrolls</span><input id="breakAfter" type="number" min="1" step="1" value="10"></label>
+        <label class="field"><span>Rest seconds</span><input id="breakDuration" type="number" min="1" step="1" value="30"></label>
+      </div>
+
+      <p id="errorMessage" class="error" role="alert"></p>
+      <div class="controls">
+        <button id="startButton" class="button start" type="button">START</button>
+        <button id="pauseButton" class="button pause" type="button">PAUSE</button>
+        <button id="stopButton" class="button stop" type="button">STOP</button>
+      </div>
+    </form>
+    <p class="hint">Open a TikTok video before starting.</p>
+  </main>
+  <script src="popup.js"></script>
+</body>
+</html>

@@ -1,0 +1,25 @@
+{
+  "manifest_version": 3,
+  "name": "TikTok Auto Scroll Controller",
+  "version": "1.0.0",
+  "description": "Automatically scroll TikTok videos based on user settings.",
+  "permissions": [
+    "storage",
+    "activeTab",
+    "scripting"
+  ],
+  "host_permissions": [
+    "https://www.tiktok.com/*"
+  ],
+  "action": {
+    "default_title": "TikTok Auto Scroll",
+    "default_popup": "popup.html"
+  },
+  "content_scripts": [
+    {
+      "matches": ["https://www.tiktok.com/*"],
+      "js": ["content.js"],
+      "run_at": "document_idle"
+    }
+  ]
+}

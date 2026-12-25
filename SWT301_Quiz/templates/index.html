@@ -1,0 +1,7 @@
+{% extends "base.html" %}{% block view %}index{% endblock %}{% block content %}
+<section class="hero"><p class="eyebrow">SWT301 · SOFTWARE TESTING</p><h1>Luyện thi trắc nghiệm</h1>
+<p>Mỗi đề gồm 60 câu được chọn ngẫu nhiên từ ngân hàng SWT301.</p>
+<div class="actions"><button class="primary" data-start="new">Bắt đầu làm bài</button><a class="button" id="resume" href="/quiz" hidden>Tiếp tục làm bài</a></div>
+<div class="facts"><div><strong>{{ count }}</strong><span>Câu đã xác minh</span></div><div><strong>60</strong><span>Câu mỗi đề</span></div><div><strong>10</strong><span>Điểm tối đa</span></div></div></section>
+<section class="card history"><h2>Lịch sử làm bài</h2><div id="history"></div></section>
+{% endblock %}

@@ -1,0 +1,12 @@
+<!doctype html>
+<html lang="vi"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+<title>SWT301 Practice Test</title><link rel="stylesheet" href="/static/css/style.css">
+<script defer src="/static/js/quiz.js"></script></head>
+<body data-view="{% block view %}{% endblock %}">
+<header><div class="bar"><a class="brand" href="/"><span>SW</span>SWT301 PRACTICE TEST</a>
+<div id="live" hidden><time id="timer">00:00</time> <strong id="progressText"></strong></div></div>
+<progress id="progress" hidden></progress></header>
+<main>{% block content %}{% endblock %}<p id="error" role="alert" hidden></p></main>
+<dialog id="zoom"><form method="dialog"><button aria-label="Đóng">Đóng</button></form><img id="zoomImage" alt="Ảnh câu hỏi phóng to"></dialog>
+<dialog id="confirm"><h2>Nộp bài</h2><p id="confirmText"></p><form method="dialog"><button value="cancel">Làm tiếp</button> <button class="primary" value="submit">Xác nhận nộp bài</button></form></dialog>
+</body></html>

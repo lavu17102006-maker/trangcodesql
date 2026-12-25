@@ -1,0 +1,7 @@
+{% extends "base.html" %}{% block view %}result{% endblock %}{% block content %}
+<section class="card result"><div><h1>Kết quả làm bài</h1><div id="score"></div><p id="metrics"></p><div class="actions"><button class="primary" data-start="new">Làm đề mới</button><button data-start="retry">Làm lại đề này</button><button id="wrong" data-start="wrong">Ôn lại câu sai</button></div></div><div id="chart" role="img"></div></section>
+<div class="layout"><section class="card"><div class="row"><h2 id="question"></h2><span id="kind" class="pill"></span></div>
+<button class="image" id="enlarge" aria-label="Phóng to ảnh câu hỏi"><img id="slide" alt="Câu hỏi từ tài liệu SWT301"></button>
+<p id="review"></p><div id="options"></div></section>
+<aside class="card"><h2>Xem lại bài làm</h2><label for="filter">Lọc câu hỏi</label><select id="filter"><option value="">Tất cả câu hỏi</option><option value="correct">Câu đúng</option><option value="incorrect">Câu sai</option><option value="unanswered">Câu chưa trả lời</option></select><div id="grid"></div></aside></div>
+{% endblock %}

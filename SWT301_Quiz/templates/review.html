@@ -1,0 +1,50 @@
+<!doctype html>
+<html lang="vi"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1"><title>SWT301 · Kiểm tra dữ liệu</title><link rel="stylesheet" href="/static/css/style.css"></head>
+<body><main><section class="card"><h1>Kiểm tra dữ liệu SWT301</h1>
+<p>Đối chiếu ảnh cắt, trang gốc, thứ tự phương án và đáp án trước khi xác nhận.</p>
+<label><input type="checkbox" id="pending" checked> Chỉ hiện trang cần kiểm tra</label>
+<label>Trang PDF <select id="page"></select></label><p id="issues"></p>
+<form id="form" class="actions"><label>Phương án <input id="labels" placeholder="A,B,C,D" required></label>
+<label>Đáp án <input id="answers" placeholder="A,C" required></label><button class="primary">Xác nhận</button></form><p id="message" role="status"></p></section>
+<div class="layout"><section class="card"><h2>Ảnh đã cắt</h2><img id="cropped" alt="Ảnh cắt" width="100%"></section>
+<section class="card"><h2>Trang gốc</h2><a id="originalLink" target="_blank" rel="noopener"><img id="original" alt="Trang PDF gốc" width="100%"></a></section></div></main>
+<script>
+const el = id => document.getElementById(id);
+let rows = [];
+const csv = value => value.toUpperCase().split(/[\s,]+/).filter(Boolean);
+function show() {
+    const row = rows.find(item => item.page === Number(el("page").value));
+    el("form").hidden = !row;
+    if (!row) { el("issues").textContent = "Không có trang phù hợp."; return; }
+    el("issues").textContent = (row.issues.join(", ") || "Đạt kiểm tra tự động") +
+        " · Ghi chú đọc được: " + (row.note_text || row.note_ocr || "—");
+    el("labels").value = (row.override?.options ?? row.option_candidates).join(",");
+    el("answers").value = (row.override?.answers ?? row.answer_candidates).join(",");
+    el("cropped").src = "/crop/" + row.page;
+    el("original").src = el("originalLink").href = "/original/" + row.page;
+}
+async function load() {
+    const current = el("page").value;
+    rows = await fetch("/api/pages").then(r => r.json());
+    el("page").replaceChildren(...rows.filter(row => !el("pending").checked ||
+        (row.issues.length && !row.override)).map(row => new Option(row.page, row.page)));
+    if ([...el("page").options].some(option => option.value === current)) el("page").value = current;
+    show();
+}
+el("pending").onchange = load;
+el("page").onchange = show;
+el("form").onsubmit = async event => {
+    event.preventDefault();
+    try {
+        const response = await fetch("/api/confirm/" + el("page").value, {
+            method:"POST", headers:{"Content-Type":"application/json"},
+            body:JSON.stringify({options:csv(el("labels").value), answers:csv(el("answers").value)})
+        });
+        const outcome = await response.json();
+        if (!response.ok) throw Error(outcome.error || "Dữ liệu không hợp lệ.");
+        await load();
+        el("message").textContent = "Đã lưu · " + outcome.valid + " câu trong ngân hàng.";
+    } catch (error) { el("message").textContent = error.message; }
+};
+load().catch(error => el("message").textContent = error.message);
+</script></body></html>
